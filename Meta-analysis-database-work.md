@@ -2,7 +2,7 @@
 
 Working with the new meta-analysis dataset, the order of operations is as follows:
  - Pull / Sync
- - Open _growthchambers_litreview.csv_; this is the 'data_detailed' from the Excel version of the file. Use the Excel version as read-only.
+ - Open **`growthchambers_litreview.csv`**; this is the 'data_detailed' from the Excel version of the file. Use the Excel version as read-only.
  - Make edits here, adding rows as necessary to the bottom. Do not change order of columns!
  - Push / Sync
 
