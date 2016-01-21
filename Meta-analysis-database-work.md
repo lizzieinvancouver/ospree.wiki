@@ -6,6 +6,13 @@ Working with the new meta-analysis dataset, the order of operations is as follow
  - Make edits here, adding rows as necessary to the bottom. Do not change order of columns!
  - Push / Sync
 
+Things to make sure to add now:
+
+Entered By
+Year
+Continent
+Chill units (if reported in the paper)
+
 For editing of specific cells (spelling or lat/long mistakes), make an 'issue' here and assign it to Dan or Tim to fix directly in the database file
 
 *Scraping*
