@@ -6,6 +6,22 @@ Responses in
 Experimental
 Environments
 
+## other ideas
+
+buds
+chill
+phenology
+
+photoperiod
+
+forcing
+
+warming
+
+dormancy
+
+bank
+
 Acronym for database: brainstorming some key words
 
 Budburst
