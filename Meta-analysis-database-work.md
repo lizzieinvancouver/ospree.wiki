@@ -6,6 +6,9 @@ Working with the new meta-analysis dataset, the order of operations is as follow
  - Make edits here, adding rows as necessary to the bottom. Do not change order of columns!
  - Push / Sync
 
+*Merge issues Feb 2016*
+After some cleaning, we are back on track. Needed to manually delete some with non-unicode characters and a few other quirks.
+
 Things to make sure to add now:
 
 - Entered By
