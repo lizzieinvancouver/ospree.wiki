@@ -10,7 +10,8 @@ To understand how:
 affects phenology -- specifically, days to budburst and percent budburst
 
 # Subquestions
-## Subquestion 1 (SQ1): Do any answers we find vary by the method (i.e., controlling chilling or using Weinberger, JH, 1950. Chilling requirements of peach varieties. PNAS.)
+## Subquestion 1 (SQ1): Do any answers we find vary by the method 
+That is, controlling chilling completely or using Weinberger 1950 (ref below) to estimate it
 
 Prediction: Weinberger methods may overestimate chilling effect and underestimate photo and forcing effects compared to controlling all completely.
 
@@ -36,3 +37,6 @@ Instead we decided to create a labgroup variable that will be trying to combine 
 We will then add labgroup to the model as a random intercept.
 
 We should probably worry about whether it will be confounded with latitude!
+
+refs! 
+Weinberger, JH, 1950. Chilling requirements of peach varieties. PNAS.
