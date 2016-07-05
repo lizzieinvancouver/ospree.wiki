@@ -1,0 +1,1 @@
+1. Go through species list, make sure we're only working on woody plants
