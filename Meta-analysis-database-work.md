@@ -2,7 +2,7 @@
 
 Working with the new meta-analysis dataset, the order of operations is as follows:
  - Pull / Sync
- - Open **`growthchambers_litreview-DATE.xls`**; Edit the 'data_detailed' sheet.
+ - Open **`ospree.xls`**; Edit the 'data_detailed' sheet.
  - Make edits here, adding rows as necessary to the bottom. Do not change order of columns!
  - Push / Sync
 
