@@ -1,0 +1,6 @@
+# We predict that ...
+
+## Notes ...
+< means fewer, and the more << you see, then the bigger the effect!
+
+> means greater (or more), and the more >> you see, then the bigger the effect!
