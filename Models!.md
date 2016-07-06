@@ -15,6 +15,10 @@ days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) +
 4. Force is daytime forcing temperature (this ignores any thermoperiodicity)
 5. Photo is daytime photoperiod during the forcing (ignoring all photoperiods during dormancy induction etc.)
 
-## Some more important details:
+# Model 2 (M2):
+
+percent budburst model: needs some thinking -- we would need days to be a major predictor, and we would probably need studyID or StudyID*expID because for many studies (that I can think of) we have many, many observations within each experiment
+
+# Some more important details:
 1. We study dormant buds only (as much as possible; we're not reporting results of dormancy induction studies etc.)
 2. I am sure there should be more here!
