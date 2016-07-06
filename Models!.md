@@ -1,6 +1,9 @@
 # Model 1 (M1):
 
-days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) + (chill x force/sp) + (chill x photo/sp) + (force x photo/sp) + (lat x chill /sp) + (lat x force/sp) + (lat x photo/sp) + (chill x photo x force /sp) + (1/labgroup)
+days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) + 
+(chill x force/sp) + (chill x photo/sp) + (force x photo/sp) + (lat x chill /sp) + (lat x force/sp) + (lat x photo/sp) + 
+(chill x photo x force /sp) + 
+(1/labgroup)
 
 ## Some important details on M1:
 1. What to do about species vs. taxon? Ignore variety for now and just use genus_species (otherwise we end up pulling the data too much toward well studied cultivars and such!).
