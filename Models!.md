@@ -1,4 +1,4 @@
-# Model 1 (M1):
+# Model 1 (M1): Days to budburst
 
 days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) + 
 
