@@ -15,9 +15,25 @@ days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) +
 4. Force is daytime forcing temperature (this ignores any thermoperiodicity)
 5. Photo is daytime photoperiod during the forcing (ignoring all photoperiods during dormancy induction etc.)
 
-# Model 2 (M2):
+# Model 2 (M2): Percent budburst model
 
-percent budburst model: needs some thinking -- we would need days to be a major predictor, and we would probably need studyID or StudyID*expID because for many studies (that I can think of) we have many, many observations within each experiment
+We would need days to be a major predictor, and we would probably need studyID or StudyID*expID because for many studies (that I can think of) we have many, many observations within each experiment.
+
+How would we model study and species together?
+* days|study/sp
+* days|study x sp
+* days|study_sp (make some new variable that concatenates both study and species)
+ 
+
+We need to do some work before finalizing a model, specifically we should:
+1. table(studyID, species) to get an idea of how unique species is within study
+2. exploratory analysis of %budburst~days ... plots for each study.
+
+Current model idea:
+
+% budburst ~ (days|study/sp)+(days*force|study/sp)+(photo|study/sp)+(chill|study/sp)
+
+% budburst should be a beta distribution (we think); some links on this [here](http://stats.stackexchange.com/questions/41536/how-can-i-model-a-proportion-with-bugs-jags-stan)
 
 # Some more important details:
 1. We study dormant buds only (as much as possible; we're not reporting results of dormancy induction studies etc.)
