@@ -4,7 +4,7 @@
 2. Check that days to budburst is a fairly equivalent measure (**CC is leading**).
 3. Calculate chilling, a 3 part process: (a: Calculate field chilling (from climate data we have); b: Calculate experimental chilling (from chilldays and chilltemp); c: Combine these two things into one column of total chilling (so we end up with three new columns)) ... **Ailene is leading ... VERY CLOSE!**
 4. How much new data -- including how many new studies -- would we have if we added in days to flowering and other related flowering metrics? -- **NOT MUCH, but why not add it?**
-5. Make up a new labgroup variable -- **Dan**
+5. Make up a new labgroup variable -- **Dan** see authors.R
 6. Agree on common columns we'll use in paper; exclude worry on other columns. **Dan, check our work, we think it's ... Close to DONE!** -- see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc.. **Dan?**
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Ailene**
