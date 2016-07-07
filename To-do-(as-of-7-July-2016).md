@@ -8,7 +8,8 @@
 6. Agree on common columns we'll use in paper; exclude worry on other columns. **Close to DONE** -- see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc.. **Dan?**
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'?
-8. Clean all common columns, see next list
+9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout.
+10. Clean all common columns, see next list
 
 * Chilling has some final issues (incl. chilltemp, chilldays)
 * Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv
@@ -32,5 +33,26 @@ And we should summarize the above results. Which study designs are common or rar
 * Build and refine model M3. (Run on fake data, run on cleaned real data, change model as needed)
 
 NOTE! These model ideas are based on the fact that for woody species only, respvar.simple numbers:
+
+percentbudburst: 3371
+
+daystobudburst: 2827
+
+growth: 1782
+
+Less compelling numbers:
+
+daystoflower: 227
+
+flowernumber: 490
+
+notsureabout: 688
+
+other: 150
+
+othernums: 64
+
+otherpercents: 20
+
 
 
