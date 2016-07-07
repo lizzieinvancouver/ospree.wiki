@@ -6,7 +6,7 @@
 4. How much new data -- including how many new studies -- would we have if we added in days to flowering and other related flowering metrics? -- **NOT MUCH, but why not add it?**
 5. Make up a new labgroup variable -- **Dan** see authors.R
 6. Agree on common columns we'll use in paper; exclude worry on other columns. **Dan, check our work, we think it's ... Close to DONE!** -- see source/commoncols.R.
-7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc.. **Dan?**
+7. Create a common subset of the rows for the paper -- e.g., a file we source at the top of code for models etc. that tosses out non-woody species etc.. **Dan?**
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Ailene**
 9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **CC is leading**
 10. Clean all common columns, see next list
