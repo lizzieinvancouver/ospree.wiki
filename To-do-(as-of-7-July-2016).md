@@ -20,12 +20,12 @@
 1. Look into collinearity issues (check all predictors)
 2. Center all predictor data before running models .... (center and scale? To discuss)
 
-# Understand our data structure better
+# Understand our data structure better - Cat
 We **really need** a way to quickly classify which sort of study is which ... some sort of table with the following filled out for each study: number of unique species; number of unique field sampling dates; number of unique photoperiods; number of unique forcing temperatures; number of unique experimental chilling; number of unique latitudes WITHIN study....
 
 And we should summarize the above results. Which study designs are common or rare etc.?
 
-# Build and run the models!
+# Build and run the models! - Dan and Ailene and others
 * Change M1 -- Do we need latitude? We should simplify and we worry it's probably highlight confounded with field chilling. Maybe just do latitude analysis separately
 * Do models for common data: M1 (days), M2 (percent), M3 (growth model? Would need studyID as random intercept).
 * Refine M1. (Run on fake data, run on cleaned real data, change model as needed)
