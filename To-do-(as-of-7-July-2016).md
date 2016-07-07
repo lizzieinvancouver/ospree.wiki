@@ -17,6 +17,12 @@ Do models for common data: M1 (days), M2 (percent), M3 (growth model? Would need
 
 Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc..
 
+Build and refine model M3. (Run on fake data, run on cleaned real data, change model as needed)
+
+Refine M1. (Run on fake data, run on cleaned real data, change model as needed)
+
+Refine M2. (Run on fake data, run on cleaned real data, change model as needed)
+
 
 We **really need** a way to quickly classify which sort of study is which ... some sort of table with the following filled out for each study: number of unique species; number of unique field sampling dates; number of unique photoperiods; number of unique forcing temperatures; number of unique experimental chilling; number of unique latitudes WITHIN study....
 
