@@ -1,12 +1,25 @@
-Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'?
+# Finish cleaning the data!
 
-Agree on common columns we'll use in paper; exclude worry on other columns. Close to DONE -- see source/commoncols.R.
-
-Clean all common columns:
+1. Go through species list, make sure we're only working on woody plants - **Done**
+2. Check that days to budburst is a fairly equivalent measure (CC is working on).
+3. Calculate chilling, a 3 part process: (a: Calculate field chilling (from climate data we have); b: Calculate experimental chilling (from chilldays and chilltemp); c: Combine these two things into one column of total chilling (so we end up with three new columns)) ... Ailene and Dan -- VERY CLOSE!
+4. How much new data -- including how many new studies -- would we have if we added in days to flowering and other related flowering metrics? -- NOT MUCH, but why not add it?
+5. Make up a new labgroup variable -- TO DO
+6. Agree on common columns we'll use in paper; exclude worry on other columns. Close to DONE -- see source/commoncols.R.
+7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc..
+8. Clean all common columns:
 * Chilling has some final issues (incl. chilltemp, chilldays)
 * Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv
 * Photoperiod_day has lots of non-numerics
 * Need to check all the rest of the common columns, especially when converting out of character!!!
+
+
+Look into collinearity issues
+
+Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'?
+
+
+
 
 Change the models?
 * Do we need latitude? We should simplify and we worry it's probably highlight confounded with field chilling. Maybe just do latitude analysis separately
@@ -15,7 +28,7 @@ Center all predictor data before running models .... (center and scale? To discu
 
 Do models for common data: M1 (days), M2 (percent), M3 (growth model? Would need studyID as random intercept).
 
-Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc..
+
 
 Build and refine model M3. (Run on fake data, run on cleaned real data, change model as needed)
 
