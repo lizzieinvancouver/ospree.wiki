@@ -7,7 +7,9 @@
 5. Make up a new labgroup variable -- TO DO
 6. Agree on common columns we'll use in paper; exclude worry on other columns. Close to DONE -- see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc..
-8. Clean all common columns:
+8. Clean all common columns, see next list
+
+
 * Chilling has some final issues (incl. chilltemp, chilldays)
 * Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv
 * Photoperiod_day has lots of non-numerics
