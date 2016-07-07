@@ -1,20 +1,20 @@
 # Finish cleaning the data!
 
 1. Go through species list, make sure we're only working on woody plants - **Done**
-2. Check that days to budburst is a fairly equivalent measure (**CC is working on**).
-3. Calculate chilling, a 3 part process: (a: Calculate field chilling (from climate data we have); b: Calculate experimental chilling (from chilldays and chilltemp); c: Combine these two things into one column of total chilling (so we end up with three new columns)) ... Ailene and Dan -- **VERY CLOSE!**
-4. How much new data -- including how many new studies -- would we have if we added in days to flowering and other related flowering metrics? -- NOT MUCH, but why not add it?
-5. Make up a new labgroup variable -- **TO DO**
-6. Agree on common columns we'll use in paper; exclude worry on other columns. **Close to DONE** -- see source/commoncols.R.
+2. Check that days to budburst is a fairly equivalent measure (**CC is leading**).
+3. Calculate chilling, a 3 part process: (a: Calculate field chilling (from climate data we have); b: Calculate experimental chilling (from chilldays and chilltemp); c: Combine these two things into one column of total chilling (so we end up with three new columns)) ... **Ailene is leading ... VERY CLOSE!**
+4. How much new data -- including how many new studies -- would we have if we added in days to flowering and other related flowering metrics? -- **NOT MUCH, but why not add it?**
+5. Make up a new labgroup variable -- **Dan**
+6. Agree on common columns we'll use in paper; exclude worry on other columns. **Dan, check our work, we think it's ... Close to DONE!** -- see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we all use that tosses out non-woody species etc.. **Dan?**
-8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'?
-9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout.
+8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Ailene**
+9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **CC is leading**
 10. Clean all common columns, see next list
 
-* Chilling has some final issues (incl. chilltemp, chilldays)
-* Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv
-* Photoperiod_day has lots of non-numerics
-* Need to check all the rest of the common columns, especially when converting out of character!!!
+* Chilling has some final issues (incl. chilltemp, chilldays) **Ailene builds file, Cat assigns Nicole or Ryan?**
+* Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv **Cat assigns Nicole or Ryan**
+* Photoperiod_day has lots of non-numerics **Cat assigns Nicole or Ryan? at least for shortday, longday**
+* Need to check all the rest of the common columns, especially when converting out of character!!! **Dan returns, extends his papers to revisit file for all columns!**
 
 # Prep data for models
 1. Look into collinearity issues (check all predictors)
