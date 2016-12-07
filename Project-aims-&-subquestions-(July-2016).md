@@ -40,3 +40,7 @@ We should probably worry about whether it will be confounded with latitude!
 
 refs! 
 Weinberger, JH, 1950. Chilling requirements of peach varieties. PNAS.
+
+## Additional subquestions (ASQ): More ideas as of December 2016
+### How much work would it be to add traits? (Use TRY?)
+
