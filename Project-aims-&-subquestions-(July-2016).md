@@ -45,4 +45,4 @@ Weinberger, JH, 1950. Chilling requirements of peach varieties. PNAS.
 
 ## Additional subquestions (ASQ): More ideas as of December 2016
 ### How much work would it be to add traits? (Use TRY?)
-
+### Build phenological models with the data-rich species!
