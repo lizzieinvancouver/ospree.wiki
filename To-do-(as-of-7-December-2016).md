@@ -10,6 +10,7 @@
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Ailene**
 9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **CC is leading**
 10. Clean all common columns, see next list
+11. Add in Zohner data
 
 * Chilling has some final issues (incl. chilltemp, chilldays) **Ailene builds file, Cat assigns Nicole or Ryan?**
 * Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv **Cat assigns Nicole or Ryan**
