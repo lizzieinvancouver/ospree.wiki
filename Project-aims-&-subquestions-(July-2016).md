@@ -24,9 +24,11 @@ If needed, run M1:
 
 ## Subquestion 2 (SQ2): How we can we estimate latitude (provenance) effects? 
 ### How to test this: 
-(Step 1) Look for collinearity of predictor variables (VIF of 5-10 or above?)
+(Step 1) Look for collinearity of predictor variables (VIF of 5-10 or above?) ... aka check out bias.
 
 (Step 2) Run Model 1 with all data and with only the datasets where latitude was truly crossed with photo and/or temp (we didn't really discuss the crossing, beyond needing the crossing with latitude)
+
+(Alt. 1) Add lat/long to look for spatial responses?
 
 ## Subquestion 3 (SQ3): How much does labgroup affect our results?
 ### How to test this: 
