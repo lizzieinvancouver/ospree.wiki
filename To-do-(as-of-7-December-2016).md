@@ -22,7 +22,7 @@
 1. Look into collinearity issues (check all predictors)
 2. Center all predictor data before running models .... (center and scale? To discuss)
 
-# Understand our data structure better - Done!
+# Understand our data structure better - Done! Find under ~/analyses/output/studytype.table.csv
 We **really need** a way to quickly classify which sort of study is which ... some sort of table with the following filled out for each study: number of unique species; number of unique field sampling dates; number of unique photoperiods; number of unique forcing temperatures; number of unique experimental chilling; number of unique latitudes WITHIN study....
 
 And we should summarize the above results. Which study designs are common or rare etc.? Nacho & Cat! Good luck, have fun!
