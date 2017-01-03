@@ -56,5 +56,7 @@ othernums: 64
 
 otherpercents: 20
 
+phenstageper.probonestudy: 652
+
 
 
