@@ -8,7 +8,7 @@
 6. Agree on common columns we'll use in paper; exclude worry on other columns. **Re-visist as a group in January; see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we source at the top of code for models etc. that tosses out non-woody species etc.. **Nacho!**
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Lizzie**
-9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **Still needs adjusting**
+9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **Should be done...**
 10. Clean all common columns, see next list
 11. Add in Zohner data (Dan)
 12. Organize github folders (Done)
@@ -58,9 +58,7 @@ otherpercents: 20
 
 percentflower: 87
 
-phenstage: 1192
-
-phenstageper.probonestudy: 652
+phenstage: 1844
 
 thermaltime: 882
 
