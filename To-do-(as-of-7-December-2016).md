@@ -8,14 +8,14 @@
 6. Agree on common columns we'll use in paper; exclude worry on other columns. **Re-visist as a group in January; see source/commoncols.R.
 7. Create a common subset of the rows for the paper -- e.g., a file we source at the top of code for models etc. that tosses out non-woody species etc.. **Nacho!**
 8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Lizzie**
-9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **Should be done...**
+9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **Done**
 10. Clean all common columns, see next list
 11. Add in Zohner data (Dan)
 12. Organize github folders (Done)
 
 * Chilling has some final issues (incl. chilltemp, chilldays) **Cat: What's up here? Get the data entered!**
 * Forcetemp has lots of non-numerics, see revisiting/revisit_temp.csv **Cat re-evaluates and get fixed**
-* Photoperiod_day has lots of non-numerics **Cat re-evaluates and get fixed**
+* Photoperiod_day has lots of non-numerics **Done**
 * Need to check all the rest of the common columns, especially when converting out of character!!! **Nacho finds DanF's code (hopefully) and extends it to revisit file for all columns!**
 
 # Prep data for models (REVISIT in January)
