@@ -1,15 +1,9 @@
 # Finish cleaning the data!
-
-7. Create a common subset of the rows for the paper -- e.g., a file we source at the top of code for models etc. that tosses out non-woody species etc.. **Nacho!**
-8. Deal with species (new possible column for lumped species?): Species in M1 and M2 --> we probably should lump species into smaller groups -- by family? Or by a few species that are common and then 'other'? **Lizzie**
-9. Clean up respvar some more (see source folder): Someone should try to fix phenstageper.probonestudy to be usable. And double check all entries under notsureabout. **Done**
-10. Clean all common columns, see next list
-
-
+* Check all the issues for where we're at. We're getting there! I see light, I swear I do.
 * Chilling has some final issues (incl. chilltemp, chilldays) **Cat: What's up here? Get the data entered!**
 
 
-# Prep data for models (REVISIT in January)
+# Prep data for models (REVISIT at 26 January 2017 meeting)
 1. Look into collinearity issues (check all predictors)
 2. Center all predictor data before running models .... (center and scale? To discuss)
 
