@@ -8,3 +8,5 @@
 a) photoperiod limitation; 
 b) chilling
 8. Morin et al. 2009: using PMP models based on Unified Chuine model and projecting from three populations in North America; leaf out is delayed in higher warming scenario, if less chilling requirements; map out species and project how range of species will shift with climate change; what are the expectations for different phenophases across the range? Not accounting for evolution or accounting for flexibility in phenology; also only looking at OH, IL, and MA with 22 species
+**************************************************
+9. Campbell from the 1970s - to add! 
