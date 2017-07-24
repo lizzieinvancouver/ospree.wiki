@@ -4,4 +4,7 @@
 4. Caffarra & Donnelly 2011: Manipulation of forcing, chilling and photoperiod (4 tree species, 2 oportunistic and 2 late successional) chilling is first, photoperiod second. Oportunistic species less sensitive to photoperiod and need less chilling, opposite from late successional species. Chilling plays a significant role in percent budburst (Cat suggests to maybe use it with Ospree data %bb ~ chilling).  
 5. Caffarra & Donnelly & Chuine 2011: modeling comparison study model budburst with Betula pubescens; unified model forcing x chilling model - missing photoperiod; new model is Dormphot, issues by Dan - added too many parameters, dormancy induction was included; compared Dormphot to Uniforc and Unified, issues with Dormphot is they're not sure what parameter made it more accurate - photoperiod or dormancy induction; Dormphot then Unified then Uniforc in accuracy rate
 6. Chuine et al 1999: looking at influence of previous summer's temperature, chilling, and forcing on budbreak to try and account for when chilling starts and ends and when forcing starts; more Mediterranean less effect of chilling; species range limits is crucial to consider; summer does not affect budburst, not important to consider for budburst models
-7. Fu et al 2015: 
+7. Fu et al 2015: Growth chamber experiments they compare against field observations. They look at Temperature sensitivity 1980-1994 bb advanced 4 days/degree celsius and after 19XX-XXXX, it advanced 2.3 days/degree, so temperature sensitivity seems to be decreasing. Why? 
+a) photoperiod limitation; 
+b) chilling
+8. Morin et al. 2009: 
