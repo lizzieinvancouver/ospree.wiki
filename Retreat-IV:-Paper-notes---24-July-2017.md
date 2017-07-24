@@ -7,4 +7,4 @@
 7. Fu et al 2015: Growth chamber experiments they compare against field observations. They look at Temperature sensitivity 1980-1994 bb advanced 4 days/degree celsius and after 19XX-XXXX, it advanced 2.3 days/degree, so temperature sensitivity seems to be decreasing. Why? 
 a) photoperiod limitation; 
 b) chilling
-8. Morin et al. 2009: 
+8. Morin et al. 2009: using PMP models based on Unified Chuine model and projecting from three populations in North America; leaf out is delayed in higher warming scenario, if less chilling requirements; map out species and project how range of species will shift with climate change; what are the expectations for different phenophases across the range? Not accounting for evolution or accounting for flexibility in phenology; also only looking at OH, IL, and MA with 22 species
