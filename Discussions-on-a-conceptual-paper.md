@@ -1,0 +1,25 @@
+## Some ideas of things to do/show
+- Photoperiod long vs short across latitudes
+- Where data are.
+- What does the spring photoperiod and climate look like across sites with studies? 
+- How experiments vary before and after climate change?
+
+## How to better predict phenology with climate change?
+- Better non-linear models
+- Combine long-term data with experiments
+- Do more species! (maybe?) 
+
+## What cue will be most limiting with climate change? Forcing*photoperiod*chilling
+## Related: Cue equivalency of temporal and geographic shifts
+## Related: Spatial and temporal velocity of climate change
+- Poleward range shifts: Photoperiod shifts + more forcing: exaggerated response?
+- Phenological shifts: Photoperiod (shorter) + more forcing: muted response? 
+- Forcing will go up (usually)...until  it's way to high 
+- Chilling will go down or up 
+- Changes in photoperiod from shifting phenology: Back of envelope calculations on photoperiod shift due to range shifts and photoperiod shift due to earlier phenology
+- Will the cues be able to compensate? As you move your range and your time, can changes in photoperiod cues compensate for changes in forcing and chilling?
+- Connection to relativity theory (moving forward and back in time)
+
+## How do you do experiments?
+- For phenology shifts, do shorter photoperiod, for a range shift, do what? 
+- Test how field sampling varies actual chilling experiments? Using OSPREE find studies with same species and same manipulation (photo or forcing), some doing field sampling, some doing chilling and see if response to photo or forcing is muted. 
