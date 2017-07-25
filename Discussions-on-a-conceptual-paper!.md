@@ -18,8 +18,10 @@
 - Chilling will go down or up 
 - Changes in photoperiod from shifting phenology: Back of envelope calculations on photoperiod shift due to range shifts and photoperiod shift due to earlier phenology
 - Will the cues be able to compensate? As you move your range and your time, can changes in photoperiod cues compensate for changes in forcing and chilling?
+- Can plants shift far enough north that they will slow down to photoperiod cues? Check Populus common garden studies. 
 - Connection to relativity theory (moving forward and back in time)
 
 ## How do you do experiments?
 - For phenology shifts, do shorter photoperiod, for a range shift, do what? 
-- Test how field sampling varies actual chilling experiments? Using OSPREE find studies with same species and same manipulation (photo or forcing), some doing field sampling, some doing chilling and see if response to photo or forcing is muted. 
+### Test how field sampling varies actual chilling experiments? 
+- Using OSPREE find studies with same species and same manipulation (photo or forcing), some doing field sampling, some doing chilling and see if response to photo or forcing is muted. 
