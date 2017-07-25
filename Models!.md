@@ -15,7 +15,7 @@ days to budburst ~ (chill/sp) + (force/sp) + (photo/sp) + (lat/sp) +
 4. Force is daytime forcing temperature (this ignores any thermoperiodicity)
 5. Photo is daytime photoperiod during the forcing (ignoring all photoperiods during dormancy induction etc.)
 
-# Update from July 2017 on taxon issues:
+## Update from July 2017 on taxon issues:
 1. It's okay to include species as a level, as long as it has at least 2 dataset IDs, and as long force, photo and chill vary somehow.
 2. Okay to collapse to genus, given the collapsed genus meets (1) just above, if there were multiple species of the same genus with a single datasetID (if however, in a genus there is one species with multiple datasetIDs and one species with just 1, you just remove the species with one datasetID). 
 
