@@ -8,6 +8,7 @@
 - Better non-linear models
 - Combine long-term data with experiments
 - Do more species! (maybe?) 
+- What do people need to do to fit better models and predict limits to shifts? 
 
 ## What cue will be most limiting with climate change? Forcing*photoperiod*chilling
 ## Related: Cue equivalency of temporal and geographic shifts
