@@ -4,7 +4,7 @@ There are 3 variety classes of cultivated strawberries, June-bearing (cued by sh
 
 We are interested in whether these changes to flowering cues have any influence on the bud burst cues in each variety.
 
-Some notes from Iñaki:
+----Some notes from Iñaki-----
 
 Dear Lizzie,
 
@@ -25,3 +25,5 @@ Hi Iñaki!
 I am headed to DC with the lab to hang out with Ailene for the week and work on our growth chamber database (wish us luck!). I am writing with a strawberry question for you regarding it.
 
 Dan has found out there are three types of varieties of strawberries: early fruiting, late fruiting and twice-fruiting. He’s interested in looking at how the cues that trigger flowering vary among these varieties. It occurred to me that there are many phenological strawberry models though and perhaps the answer to this question is already known. Do you happen to know what triggers the differences in flowering across early, late and twice fruiting varieties? And/or could you recommend any resources about the current phenological models for strawberries?
+
+----End notes from Iñaki-----
