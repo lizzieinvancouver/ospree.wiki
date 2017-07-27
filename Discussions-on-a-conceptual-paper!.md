@@ -10,7 +10,7 @@
 - Do more species! (maybe?) 
 - What do people need to do to fit better models and predict limits to shifts? 
 
-## What cue will be most limiting with climate change? Forcing*photoperiod*chilling
+## What cue will be most limiting with climate change? Forcing x photoperiod x chilling
 ## Related: Cue equivalency of temporal and geographic shifts
 ## Related: Spatial and temporal velocity of climate change
 - Poleward range shifts: Photoperiod shifts + more forcing: exaggerated response?
