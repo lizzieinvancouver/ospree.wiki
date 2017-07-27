@@ -10,3 +10,10 @@
 2. _Continuous variable for chilling method_: Add a column for proportion experimental chilling (Exp_Chilling_Hours/Total_Chilling_Hours). Use the budburst model M1 (which includes chilling, forcing, and photoperiod plus all 2-way interactions).  and add proportion experimental chilling as a continuous fixed effect, plus its interaction with chilling, forcing, and photoperiod and all 2-way interactions. OR perhaps just interact proportion exp chilling with chilling?
 
 * Regardless of using 1 or 2, we could add species only at the **intercept level.** 
+
+## Next steps:
+1. See bb_weinberger.R for starter code
+2. Look at output/studytype_withBB.csv and see which studies only manipulate fieldsample date and which only manipulate expchill (as a start).
+3. Make a list of these studies, with a column for 'study type' (exp or fieldsample) ... then run a model!
+
+
