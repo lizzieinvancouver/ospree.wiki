@@ -21,8 +21,15 @@
 - Will the cues be able to compensate? As you move your range and your time, can changes in photoperiod cues compensate for changes in forcing and chilling?
 - Can plants shift far enough north that they will slow down to photoperiod cues? Check Populus common garden studies. 
 - Connection to relativity theory (moving forward and back in time)
+- One option is to pull range shifts for trees, phenological shifts for same trees. 
 
 ## How do you do experiments?
 - For phenology shifts, do shorter photoperiod, for a range shift, do what? 
 ### Test how field sampling varies actual chilling experiments? 
 - Using OSPREE find studies with same species and same manipulation (photo or forcing), some doing field sampling, some doing chilling and see if response to photo or forcing is muted. 
+
+
+## 3 paper ideas
+(1) How people do growth chamber experiments?
+(2) Temporal vs spatial shifts and cues
+(3) What cue will be most limiting with climate change? Forcing x photoperiod x chilling? (You can add (1) to this paper).
