@@ -8,3 +8,5 @@
 
 1. _Categorical variable for chilling method_: Add a column for "chilling method" to ospree_clean_withchill_BB.csv, to identify experimental versus weinberger chilling methods (some studies may use both). Use the budburst model M1 (which includes chilling, forcing, and photoperiod plus all 2-way interactions) and add "method" as a categorical fixed effect, plus its interaction with chilling, forcing, and photoperiod and all 2-way interactions. OR perhaps just interact chilling method with chilling?
 2. _Continuous variable for chilling method_: Add a column for proportion experimental chilling (Exp_Chilling_Hours/Total_Chilling_Hours). Use the budburst model M1 (which includes chilling, forcing, and photoperiod plus all 2-way interactions).  and add proportion experimental chilling as a continuous fixed effect, plus its interaction with chilling, forcing, and photoperiod and all 2-way interactions. OR perhaps just interact proportion exp chilling with chilling?
+
+* Regardless of using 1 or 2, we could add species only at the **intercept level.** 
