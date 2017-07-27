@@ -30,7 +30,7 @@
 - Using OSPREE find studies with same species and same manipulation (photo or forcing), some doing field sampling, some doing chilling and see if response to photo or forcing is muted. 
 
 
-## 3 paper ideas
+## So in total we have 3 paper ideas:
 (1) How people do growth chamber experiments?
 
 (2) Temporal vs spatial shifts and cues, with a focus on photoperiod...
