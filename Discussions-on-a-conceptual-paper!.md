@@ -32,5 +32,7 @@
 
 ## 3 paper ideas
 (1) How people do growth chamber experiments?
+
 (2) Temporal vs spatial shifts and cues, with a focus on photoperiod...
+
 (3) What cue will be most limiting with climate change? Forcing x photoperiod x chilling? (You can add (1) to this paper).
