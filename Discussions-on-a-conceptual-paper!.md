@@ -22,7 +22,7 @@
 - Will the cues be able to compensate? As you move your range and your time, can changes in photoperiod cues compensate for changes in forcing and chilling?
 - Can plants shift far enough north that they will slow down to photoperiod cues? Check Populus common garden studies. 
 - Connection to relativity theory (moving forward and back in time)
-- One option is to pull range shifts for trees, phenological shifts for same trees. 
+- One option is to pull range shifts for trees (using OSPREE or budburst or long-term data), phenological shifts for same trees. For budburst experiment we could estimate with and without photoperiod effects what a 4 hr change in photoperiod will do to budburst ... 
 
 ## How do you do experiments?
 - For phenology shifts, do shorter photoperiod, for a range shift, do what? 
