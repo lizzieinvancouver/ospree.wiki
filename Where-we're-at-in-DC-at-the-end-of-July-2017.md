@@ -9,7 +9,7 @@
 3. How to clean your data paper
 4. Concept paper
 
-# Cleaning data
+# Cleaning data -- what we learned.
 1. Do it all in R
 2. Modules
 3. github
