@@ -1,0 +1,6 @@
+- BETPEN (or AESHIP) is our focal species! Link to PEP725: 
+- Show where cues might be most limiting within the range ... 
+- Something about what is a control ...
+- Something about what is the minima requirement for each of these? How can you be photo-insensitive if you cannot leafout without daylight? ...lots of the genetics on long-short plants is for flowering (so how does it relate to leafout). Check Populus lit?
+
+Papers we should read: 
