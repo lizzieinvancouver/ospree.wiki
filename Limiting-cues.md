@@ -1,12 +1,30 @@
 # How interactive cues will drive climate change responses
+Increasing rates of climate change, driven in major part by rising greenhouse gases, has shifted the phenology of many plant species, especially those in temperate and boreal forests where warming has been most pronounced. Recent work has focused on how warming temperatures alter phenology, but decades of research have highlighted how three major cues---spring warming (or forcing) temperatures, winter chilling temperatures and daylength---combine to determine spring phenology. Because these three cues together can produce non-linear responses to rising temperatures, understanding them in concert is critical for accurate projections of spring phenology. But measuring responses to these cues is difficult and controlled environments (often growth chambers) remain the main mechanism to actual manipulate all three cues together. Here we review how forcing, chilling and daylength will shift in coming decades with anthropogenic climate change, then review growth chamber studies over the past 67 years to understand how much they can already inform us of future responses. Our goal is to understand how much data we already have to address the complex question of predicting non-linear spring phenology in coming decades and to aid the design of future growth chamber studies aimed at improving climate change forecasts. 
 
+## To do!
+1. Think about what we should add or remove and add notes here or in the docs/limitingcues/limitingcues.tex file
+2. Think about potential figures. To maximize your brainstorm power, I suggest you do it before reading below what other people have suggested. But once you have some ideas, check the list and add your new ideas to it. 
+3. Decide on what data we need and get it (i.e., projections and range maps and PEP725 data). 
 
 ## What is our focal species?
 Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE:
 ### Options:
 1. _Betula pendula_ fair bit of OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pendula)), PEP725 data:
 2. _Betula pubescens_ even more OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data:
-3. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica))
+3. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica)), PEP725 data:
+
+## Potential figures
+1. number of studies by year
+2. number of species by year
+3. number of studies manipulating each cue by year
+4. X% of studies manipulated which interacting cues? (i.e., how many studies manipulate 1 cues, 2 cues, 3 cues ... of those manipulating 1 cue, what is the breakdown by cue etc.) 
+5. maps of cues manipulated (see Dan B.’s work)
+6. maps of each cue manipulated
+7. materials figure or numbers?
+8. expected change in spring temperatures in future (projection data) across our focal species range
+9. expected change in winter temperatures in future across our focal species range
+10. comparison of expected change in future with forcing and chilling temperatures in OSPREE
+11. comparison of possible changes in future in photoperiod with photoperiods in OSPREE
 
 ## Miscellaneous thoughts and notes: feel free to add!
 - Something about what is a control ...
