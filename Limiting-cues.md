@@ -6,9 +6,10 @@ Increasing rates of climate change, driven in major part by rising greenhouse ga
 2. Think about potential figures. To maximize your brainstorm power, I suggest you do it before reading below what other people have suggested. But once you have some ideas, check the list and add your new ideas to it. 
 3. Decide on what data we need and get it (i.e., projections and range maps and PEP725 data). 
 4. Read! And add to the list below any papers you think are relevant
+5. Decide on a focal species (see below)
 
 ## What is our focal species?
-Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE:
+Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE. Any other critical attributes you can think of (please add)?
 ### Options:
 1. _Betula pendula_ fair bit of OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pendula)), PEP725 data:
 2. _Betula pubescens_ even more OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data:
