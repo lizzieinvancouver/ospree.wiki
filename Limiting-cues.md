@@ -5,6 +5,7 @@ Increasing rates of climate change, driven in major part by rising greenhouse ga
 1. Think about what we should add or remove and add notes here or in the docs/limitingcues/limitingcues.tex file
 2. Think about potential figures. To maximize your brainstorm power, I suggest you do it before reading below what other people have suggested. But once you have some ideas, check the list and add your new ideas to it. 
 3. Decide on what data we need and get it (i.e., projections and range maps and PEP725 data). 
+4. Read! And add to the list below any papers you think are relevant
 
 ## What is our focal species?
 Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE:
