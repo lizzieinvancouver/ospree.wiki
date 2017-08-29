@@ -40,3 +40,4 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 1. Photoperiod constraints on tree phenology, performance and migration in a warming world [see here](http://onlinelibrary.wiley.com/doi/10.1111/pce.12431/full)
 2. Estimating the ability of plants to plastically track temperature-mediated shifts in the spring phenological optimum [see here](http://onlinelibrary.wiley.com.ezp-prod1.hul.harvard.edu/doi/10.1111/gcb.13624/full)
 3. Timing of photoperiodic competency causes phenological mismatch in balsam poplar (Populus balsamifera L.) [see here](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2012.02560.x/full)
+4. Applying developmental threshold models to evolutionary ecology [see here](http://www.cell.com/trends/ecology-evolution/abstract/S0169-5347(14)00250-X)
