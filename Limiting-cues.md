@@ -1,4 +1,14 @@
-- BETPEN (or AESHIP) is our focal species! Link to PEP725: 
+# How interactive cues will drive climate change responses
+
+
+## What is our focal species?
+Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE:
+### Options:
+1. _Betula pendula_ fair bit of OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pendula)), PEP725 data:
+2. _Betula pubescens_ even more OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data:
+3. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica))
+
+## Miscellaneous thoughts and notes: feel free to add!
 - Something about what is a control ...
 - Show where cues might be most limiting within the range ... 
 
