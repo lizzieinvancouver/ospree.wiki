@@ -11,10 +11,10 @@ Increasing rates of climate change, driven in major part by rising greenhouse ga
 ## What is our focal species?
 Ideally it has a range far north and south and focused in Europe and we have lots of data for it for budburst or leafout or related from PEP725 ([see here](http://www.pep725.eu/)) and hopefully a good dose of data from OSPREE. Any other critical attributes you can think of (please add)?
 ### Options:
-1. _Betula pendula_ fair bit of OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pendula)), PEP725 data:
-2. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica)), PEP725 data:
-3. _Quercus robar_ fair bit of OSPREE data, range is good north/south, not as good as BETPEN ... and okay across Eurasia ([see here](https://en.wikipedia.org/wiki/Quercus_robar)), PEP725 data:
-4. _Betula pubescens_ less OSPREE data, range is good north/south ... but wide across Eurasia. Not many years of data or unique provenance locations ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data:
+1. _Betula pendula_ fair bit of OSPREE data, range is good north/south ... but wide across Eurasia ([see here](https://en.wikipedia.org/wiki/Betula_pendula)), PEP725 data: 161531
+2. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica)), PEP725 data: 137711
+3. _Quercus robar_ fair bit of OSPREE data, range is good north/south, not as good as BETPEN ... and okay across Eurasia ([see here](https://en.wikipedia.org/wiki/Quercus_robar)), PEP725 data: 135609
+4. _Betula pubescens_ less OSPREE data, range is good north/south ... but wide across Eurasia. Not many years of data or unique provenance locations ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data: 2242
 
 ## Potential figures
 1. number of studies by year
