@@ -1,18 +1,17 @@
-Problem: Shifts in temperature (warming) and, to a lesser extent, precipitation, have been the focus of studies seeking to document biological impacts of climate change and to forecast future impacts under additional change. Photoperiod is another critical cue used by organisms, and it will also be altered by climate change. However, the biological effects of shifts in photoperiod are not well understood.
+_Problem: _Shifts in temperature (warming) and, to a lesser extent, precipitation, have been the focus of studies seeking to document biological impacts of climate change and to forecast future impacts under additional change. Photoperiod is another critical cue used by organisms, and it will also be altered by climate change. However, the biological effects of shifts in photoperiod are not well understood.
 
-General points:
-How will climate change alter the photoperiod experienced by organisms?
+_General points:_
+
+* **How will climate change alter the photoperiod experienced by organisms?**
 1) **If a species shift up in latitude** (as many already have, and as is forecasted), organisms will experience altered photoperiods. For example, on January 1, the day length is 9.5 hours in Washington, DC. On the same date, the day length in Montreal (about 6 degrees poleward in latitude)  is almost an hour shorter.  Day length remains shorter until the spring equinox around March 20, after which higher latitudes have longer daylengths. Species are moving at a rate of ~6km ( or ~0.05 degrees) per decade poleward (Parmesan 2006), so a species might experience this shift in photoperiod in ~100 years.
 
-2) If a species shifts earlier temporally (as many already have, and as is forecasted), organisms will also experience altered photoperiod, but in the opposite direction.  
-Assume average/some published rates of range shifts
- if species shift temporally?
-Assume average/some published rates of phenology shifts
+2) **If a species shifts earlier temporally** (as many already have, and as is forecasted), organisms will also experience altered photoperiod, but in the opposite direction.  For example, the difference in daylength between May 1 and April 1 in Montreal is XX. Species are shifting phenology at a rate of 3-5 days earlier per decade (Parmesan 2006), so a species might experience this shift in photoperiod again in ~100 years.
 
-
+* **Implications of shifts in photoperiod**
 Interactions between photoperiod and forcing and chilling
 
-Conceptual figure of what will happen with spatial versus temporal shifts
+* **Figure ideas**
+1) Conceptual figure of what will happen with spatial versus temporal shifts
 
 Altitudinal shifts will not experience the same photoperiod change as latitudinal shifts
 
