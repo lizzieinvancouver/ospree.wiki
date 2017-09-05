@@ -5,7 +5,7 @@ Increasing rates of climate change, driven in major part by rising greenhouse ga
 1. Think about what we should add or remove and add notes here or in the docs/limitingcues/limitingcues.tex file
 2. Think about potential figures. To maximize your brainstorm power, I suggest you do it before reading below what other people have suggested. But once you have some ideas, check the list and add your new ideas to it. 
 3. Decide on what data we need and get it (i.e., projections and range maps and PEP725 data). 
-4. Read! And add to the list below any papers you think are relevant
+4. Read one paper from below list and/or add to the list below any papers you think are relevant ... update your notes here with any particularly relevant insights
 5. Decide on a focal species (see below)
 
 ## What is our focal species?
@@ -46,3 +46,5 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 ### More photoperiod focused
 1. (Nite: Lizzie and Cat have read this, may not need to read....) Photoperiod constraints on tree phenology, performance and migration in a warming world [see here](http://onlinelibrary.wiley.com/doi/10.1111/pce.12431/full)
 2. Timing of photoperiodic competency causes phenological mismatch in balsam poplar (_Populus balsamifera_ L.) [see here](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2012.02560.x/full)
+
+## Paper notes!
