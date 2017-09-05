@@ -31,6 +31,10 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 
 ## Data needs!
 1. Phenology data across(ish) the range of one species
+2. Projected change in temp (do we need monthly? Daily? How long a period? each year?)
+3. Some basic photoperiod info
+4. Some basic info from OSPREE
+5. What else?
 
 ## Miscellaneous thoughts and notes: feel free to add!
 - Something about what is a control ...
