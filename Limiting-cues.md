@@ -51,8 +51,7 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 4. Genetic and physiological bases for phenological responses to current and predicted climates, approachable review paper [see here](http://rstb.royalsocietypublishing.org/content/365/1555/3129)
 
 ### More photoperiod focused
-1. (Nite: Lizzie and Cat have read this, may not need to read....) Photoperiod constraints on tree phenology, performance and migration in a warming world [see here](http://onlinelibrary.wiley.com/doi/10.1111/pce.12431/full)
-2. Timing of photoperiodic competency causes phenological mismatch in balsam poplar (_Populus balsamifera_ L.) [see here](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2012.02560.x/full)
+3. Timing of photoperiodic competency causes phenological mismatch in balsam poplar (_Populus balsamifera_ L.) [see here](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2012.02560.x/full)
 
 ## Paper notes!
 Add your notes here if they do not fit elsewhere...
