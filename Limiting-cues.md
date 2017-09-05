@@ -29,6 +29,9 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 10. comparison of expected change in future with forcing and chilling temperatures in OSPREE
 11. comparison of possible changes in future in photoperiod with photoperiods in OSPREE
 
+## Data needs!
+1. Phenology data across(ish) the range of one species
+
 ## Miscellaneous thoughts and notes: feel free to add!
 - Something about what is a control ...
 - Show where cues might be most limiting within the range ... 
@@ -48,3 +51,4 @@ Ideally it has a range far north and south and focused in Europe and we have lot
 2. Timing of photoperiodic competency causes phenological mismatch in balsam poplar (_Populus balsamifera_ L.) [see here](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2012.02560.x/full)
 
 ## Paper notes!
+Add your notes here if they do not fit elsewhere...
