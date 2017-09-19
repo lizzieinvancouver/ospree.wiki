@@ -16,8 +16,8 @@ Our two planned species:
 2. _Fagus sylvatica_ lots of OSPREE data, not so good for north/south range, but more constricted to Europe ([see here](https://en.wikipedia.org/wiki/Fagus_sylvatica)), PEP725 data: 137711
 
 Our backup species:
-3. _Quercus robur_ some OSPREE data, range is good north/south, not as good as BETPEN ... and okay across Eurasia ([see here](https://en.wikipedia.org/wiki/Quercus_robur)), PEP725 data: 135609
-4. _Betula pubescens_ fair bit OSPREE data, range is good north/south ... but wide across Eurasia. Not many years of data or unique provenance locations ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data: 2242
+1. _Quercus robur_ some OSPREE data, range is good north/south, not as good as BETPEN ... and okay across Eurasia ([see here](https://en.wikipedia.org/wiki/Quercus_robur)), PEP725 data: 135609
+2. _Betula pubescens_ fair bit OSPREE data, range is good north/south ... but wide across Eurasia. Not many years of data or unique provenance locations ([see here](https://en.wikipedia.org/wiki/Betula_pubescens)), PEP725 data: 2242
 
 ## Potential figures
 1. number of studies by year
@@ -33,11 +33,12 @@ Our backup species:
 11. comparison of possible changes in future in photoperiod with photoperiods in OSPREE
 
 ## Data needs!
-1. Phenology data across(ish) the range of one species
-2. Projected change in temp (do we need monthly? Daily? How long a period? each year?)
+1. Phenology data across(ish) the range of one species: Cat works on this! (issue 135)
+2. Projected change in temp (see issue 137)
 3. Some basic photoperiod info
-4. Some basic info from OSPREE
+4. Some basic info from OSPREE (issue 138)
 5. What else?
+6. Range data for the two focal species: Nacho says he has this (issue 136)
 
 ## Miscellaneous thoughts and notes: feel free to add!
 - Something about what is a control ...
