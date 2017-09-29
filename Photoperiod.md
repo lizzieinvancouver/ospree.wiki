@@ -32,3 +32,8 @@ To do:
 1) Read papers and think more about other/different points to make related to photoperiod and climate change
 2) Make conceptual figure(s)
 3) 
+
+Papers from Miriam regarding Photoperiod in ED:
+1. Medvigy et al, 2013: interesting paper that investigates the role of photoperiod during unfavorable climate anomalies and urges researchers to integrate photoperiodic effects into ED models when assessing seasonal GPP.
+    - Climate anomalies during long photoperiods will have a larger, detrimental effect on GPP than during short photoperiods 
+2. Jolly et al., 2005: Investigates the limiting thresholds of photoperiod, VPD, and minimum temperatures and their combined effects on greenness throughout the year. They based their photoperiod thresholds on Partenan, 1998, which states that photoperiods of 10h or less limits canopy development, whereas canopies can develop without constraint with photoperiods of 11h or more. 
