@@ -37,3 +37,13 @@ Papers from Miriam regarding Photoperiod in ED:
 1. Medvigy et al, 2013: interesting paper that investigates the role of photoperiod during unfavorable climate anomalies and urges researchers to integrate photoperiodic effects into ED models when assessing seasonal GPP.
     - Climate anomalies during long photoperiods will have a larger, detrimental effect on GPP than during short photoperiods 
 2. Jolly et al., 2005: Investigates the limiting thresholds of photoperiod, VPD, and minimum temperatures and their combined effects on greenness throughout the year. They based their photoperiod thresholds on Partenan, 1998, which states that photoperiods of 10h or less limits canopy development, whereas canopies can develop without constraint with photoperiods of 11h or more. 
+
+Papers on genetic basis for photoperiod control of vegetative growth in woody species:
+1. Hsu et al. 2011. PNAS. "FLOWERING LOCUS T duplication coordinates reproductive and vegetative growth in perennial poplar"
+-"vegetative growth and inhibition of bud set are promoted by FT2 in response to warm temperatures and long days in the growing season."
+-
+
+Citations for rates of phenological change (temporal and spatial):
+1. [Chen et al 2011](http://science.sciencemag.org/content/333/6045/1024): distributions of species have recently shifted to higher elevations at a median rate of 11.0 meters per decade, and to higher latitudes at a median rate of 16.9 kilometers per decade.
+2. [Wolkovich et al 2012](http://www.nature.com/nature/journal/v485/n7399/full/nature11014.html)
+3. [Parmesan et al 2006](http://www.annualreviews.org/doi/abs/10.1146/annurev.ecolsys.37.091305.110100)
