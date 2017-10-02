@@ -31,6 +31,7 @@ Our backup species:
 9. expected change in winter temperatures in future across our focal species range
 10. comparison of expected change in future with forcing and chilling temperatures in OSPREE
 11. comparison of possible changes in future in photoperiod with photoperiods in OSPREE
+12. i'm not sure how to convert this to a 2- or even 3-d figure, but one figure idea is a 2-, 3-, or 4-d figures of the phenological niche of our focal species, with the four axes being photoperiod, chilling, forcing, and budburst day of year (or some subset of these). the goal is to try to see where/when one cue is more limiting than another.  
 
 ## Data needs!
 1. Phenology data across(ish) the range of one species: Cat works on this! (issue 135)
