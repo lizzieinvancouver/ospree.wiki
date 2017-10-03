@@ -1,6 +1,6 @@
 Welcome to the ospree wiki!
 
-At our next meeting ...
+**At our next meeting ...**
 
 17 October 2017
 * Yay, Nacho is here!
