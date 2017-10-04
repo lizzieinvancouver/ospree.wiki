@@ -1,0 +1,23 @@
+Before we get there here are my notes on cheaper options from meeting with Andrew Gelman on 28 September 2017:
+* Double-check we cannot make a good, educated guess
+* Draw randomly from a distribution of the data we have 
+* Put the same number in for each missing data point
+
+Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), you need a LKJ prior, trivariate normal:
+* Give each observation a number: 1:n 
+* Have a matrix of your X data (e.f., X1, X2, X3) 
+* ... Lizzie needs to finish her notes. 
+* Missing data goes in the parameters block then (see Missing Data & Partially Known Parameters section in Stan Manual)
+* You have to then define stuff based on n_miss + n_obs (e.g., from Stan Manual: vector[N_observed + N_missing] y;) in transformed parameters block. See also Sparse Data Structures (15.1).
+
+Note: It is much easier to do this for CONTINUOUS predictors. 
+
+Some useful links Lizzie found on her own:
+* Most useful example seems to be IRT model in Stan Manual (8.11 in my version)
+* Also useful [example here from Bob Carpenter](https://stackoverflow.com/questions/35243449/how-to-deal-with-the-missing-data-in-stan) (ignore the usual negativity that Ben lobs on at the bottom).
+* [Very brief overview of approaches by Bob here](https://groups.google.com/forum/#!topic/stan-users/0hqV_RDx9MU)
+* [And here's an example, BUT](https://groups.google.com/forum/#!topic/stan-users/zCNuAisdIyw) it's not the joint model we want to do. 
+
+Some other notes from that meeting with Andrew:
+* He thinks we should have paperID on the intercept ... and try with fake data to understand why it is not working (if it is not working). 
+* Average effects are main effects when you don't include an interaction in your model. So we can sort of think of our model that way. 
