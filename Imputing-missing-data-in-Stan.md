@@ -4,7 +4,14 @@ Before we get there here are my notes on cheaper options from meeting with Andre
 * Put the same number in for each missing data point
 
 Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), you need a LKJ prior, trivariate normal:
-* Give each observation a number: 1:n 
+* Give each observation a number: 1:i
+* Each study is 1:n
+* You have some other grouping factor (I think), 1:k
+* And you have your X data, say a vector of X
+* For imputation you also need an observation column for data present? Y/N
+Now ... you define:
+* x_vec_obs, which is a vector of all your observed X data
+*  
 * Have a matrix of your X data (e.f., X1, X2, X3) 
 * ... Lizzie needs to finish her notes. 
 * Missing data goes in the parameters block then (see Missing Data & Partially Known Parameters section in Stan Manual)
