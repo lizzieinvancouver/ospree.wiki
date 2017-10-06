@@ -4,14 +4,24 @@ Before we get there here are my notes on cheaper options from meeting with Andre
 * Put the same number in for each missing data point
 
 Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), you need a LKJ prior, trivariate normal:
+* You have N total rows of data
 * Give each observation a number: 1:i
 * Each study is 1:n
 * You have some other grouping factor (I think), 1:k
 * And you have your X data, say a vector of X
 * For imputation you also need an observation column for data present? Y/N
-Now ... you define:
-* x_vec_obs, which is a vector of all your observed X data
-*  
+Now ... you define (in data block I think):
+* `x_vec_obs`, which is a vector of all your observed X data (Important note: Based on my notes I am not sure if you need this given that you create `i`)
+* `x_vec_miss`, which is a vector of all your unobserved X data (note that the lengths of `x_vec_obs+ x_vec_miss` should equal N)... (Important note: Based on my notes I am not sure if you need this given that you create `i`)
+* `i_obs`, which is a vector of all i's (observation number) your observed data
+* `i_miss`, which is a vector of all i's (observation number) your unobserved data
+Now ... you define (in transformed parameters block):
+* `x_vec[i_obs]=x_vec_obs`
+* `x_vec[i_miss]=x_vec_miss`
+* `x_mat=as.matrix(x_vec)`
+Now, eventually in your model block (I think) you need:
+* `x_mat=multinormal()`
+* `y~your model`
 * Have a matrix of your X data (e.f., X1, X2, X3) 
 * ... Lizzie needs to finish her notes. 
 * Missing data goes in the parameters block then (see Missing Data & Partially Known Parameters section in Stan Manual)
