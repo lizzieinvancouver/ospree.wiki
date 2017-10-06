@@ -3,7 +3,7 @@ Before we get there here are my notes on cheaper options from meeting with Andre
 * Draw randomly from a distribution of the data we have 
 * Put the same number in for each missing data point
 
-Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), you need a LKJ prior, trivariate normal:
+Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), given you have `X_1, X_2, X_3` (3 X variables) as a matrix, then you need a LKJ prior, trivariate normal and ... 
 * You have N total rows of data
 * Give each observation a number: 1:i
 * Each study is 1:n
@@ -22,8 +22,6 @@ Now ... you define (in transformed parameters block):
 Now, eventually in your model block (I think) you need:
 * `x_mat=multinormal()`
 * `y~your model`
-* Have a matrix of your X data (e.f., X1, X2, X3) 
-* ... Lizzie needs to finish her notes. 
 * Missing data goes in the parameters block then (see Missing Data & Partially Known Parameters section in Stan Manual)
 * You have to then define stuff based on n_miss + n_obs (e.g., from Stan Manual: vector[N_observed + N_missing] y;) in transformed parameters block. See also Sparse Data Structures (15.1).
 
