@@ -3,7 +3,7 @@ Before we get there here are my notes on cheaper options from meeting with Andre
 * Draw randomly from a distribution of the data we have 
 * Put the same number in for each missing data point
 
-Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), given you have `X_1, X_2, X_3` (3 X variables) as a matrix, then you need a LKJ prior, trivariate normal and ... 
+Or model it based on our model and outcome (some work on this by Zhao Li at Harvard, Dead of Grad studies), given you have `X_1, X_2, X_3` (3 X variables) as a matrix, then you need a LKJ prior, trivariate normal and (see also [Gelman's notes](https://github.com/lizzieinvancouver/ospree/blob/master/notes/2017Sep_GelmanImputeMissingData.pdf)) ... 
 * You have N total rows of data
 * Give each observation a number: 1:i
 * Each study is 1:n
