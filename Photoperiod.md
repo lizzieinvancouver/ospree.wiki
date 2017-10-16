@@ -42,6 +42,7 @@ Papers on genetic basis for photoperiod control of vegetative growth in woody sp
 1. Hsu et al. 2011. PNAS. "FLOWERING LOCUS T duplication coordinates reproductive and vegetative growth in perennial poplar"
 -"vegetative growth and inhibition of bud set are promoted by FT2 in response to warm temperatures and long days in the growing season."
 -
+2. Singh et al. New Phytologist. "Photoperiod- and temperature-mediated control of phenology in trees – a molecular perspective"](http://onlinelibrary.wiley.com/doi/10.1111/nph.14346/full): reviews the molecular basis growth onset and cessation, including the "External coincidence model" for photoperiodic control of flowering in Arabidopsis, and evidence from Poplar, peach, spruce, and other woody species that suggests the components of the circadian clock and photoreceptors in trees may be similar to those in Arabidopsis.
 
 Citations for rates of phenological change (temporal and spatial):
 1. [Chen et al 2011](http://science.sciencemag.org/content/333/6045/1024): distributions of species have recently shifted to higher elevations at a median rate of 11.0 meters per decade, and to higher latitudes at a median rate of 16.9 kilometers per decade.
