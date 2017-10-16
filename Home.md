@@ -7,4 +7,4 @@ Welcome to the ospree wiki!
 * Review imputation info/progress (Lizze)
 * Review limiting cues paper (PEP DOY done? #146)
 * Review photoperiod paper (see issues)
-* * Daylength calculators and new figure by Dan
+ * Daylength calculators and new figure by Dan
