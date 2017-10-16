@@ -4,7 +4,9 @@ Welcome to the ospree wiki!
 
 17 October 2017
 * Yay, Nacho is here!
-* Review imputation info/progress (Lizze)
+* checkmeout_info.csv still has a lot of blanks, let's do a quick run-through together and see what we can fill in (I [Lizzie] just noticed some places I skipped!)
+* Review imputation info/progress (Lizzie) ... what are next steps?
+* Review limiting cues paper
 * * How narrow do we want to be with BBCH? With years (#146)? 
 * Review photoperiod paper (see issues)
 * * Daylength calculators and new figure by Dan
