@@ -9,5 +9,7 @@ Welcome to the ospree wiki!
 * Review limiting cues paper
 * * How narrow do we want to be with BBCH? With years (#146)? 
 * Review photoperiod paper (see issues)
+* * New version of 3d figure (Nacho)
 * * Daylength calculators and new figure by Dan
 * * Updates on data for pheno changes and range shifts (Ailene and Nacho)
+* * Updated outline and table (Ailene)
