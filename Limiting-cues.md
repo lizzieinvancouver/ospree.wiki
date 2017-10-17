@@ -32,6 +32,7 @@ Our backup species:
 10. comparison of expected change in future with forcing and chilling temperatures in OSPREE
 11. comparison of possible changes in future in photoperiod with photoperiods in OSPREE
 12. A 3-d figure showing the phenological niche of our focal species, with the three axes being photoperiod, chilling, and forcing values for budburst events. We also might choose one or two sites, highlight their current locations in this niche and show where they would be projected to move in the future? (not quite sure if this last part is possible, though...)
+-A way to start this, as a more simplified version is a 2-d figure with just chilling and forcing.
 
 ## Data needs!
 1. Phenology data across(ish) the range of one species: Cat works on this! (issue 135)
