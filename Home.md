@@ -2,7 +2,7 @@ Welcome to the ospree wiki!
 
 **At our next meeting ...**
 
-Halloween 2017
+_Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
 * Review limiting cues paper
 * * Update on BBCH data from PEP
