@@ -5,11 +5,10 @@ Welcome to the ospree wiki!
 Halloween 2017
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
 * Review limiting cues paper
-* * How narrow do we want to be with BBCH? With years (#146)? 
+* * Update on BBCH data from PEP
 * Review photoperiod paper (see issues)
-* * New version of 3d figure (Nacho)
-* * Daylength calculators and new figure by Dan
-* * Updates on data for pheno changes and range shifts (Ailene and Nacho)
+* * Any new figures to discuss?
+* * Daylength: any updates on MODIS, figures etc.?
 * * Updated outline and table (Ailene)
 
 **At our previous meetings ...**
