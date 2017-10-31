@@ -9,7 +9,8 @@ _Halloween: 31 October 2017_
 * Review photoperiod paper (see issues)
 * * Any new figures to discuss?
 * * Daylength: any updates on MODIS, figures etc.?
-* * Updated outline and table (Ailene)
+* * Updated outline and table (Ailene has some questions, below)
+* * 1. Which version of ospree should i use to make table (ospree_clean_respvar?)
 
 **At our previous meetings ...**
 
@@ -23,5 +24,4 @@ _17 October 2017_
 * * New version of 3d figure (Nacho)
 * * Daylength calculators and new figure by Dan
 * * Updates on data for pheno changes and range shifts (Ailene and Nacho)
-* * Updated outline and table (Ailene has some questions, below)
-* * 1. Which version of ospree should i use to make table (ospree_clean?)
+* * Updated outline and table (Ailene)
