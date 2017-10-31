@@ -3,7 +3,7 @@ Welcome to the ospree wiki!
 **At our next meeting ...**
 
 * Updates on forcing tempratures
-* Updates on photoperiod data 
+* Updates on photoperiod data (Lizzie checks what missing after re-running the code and checks the code)
 
 _Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
