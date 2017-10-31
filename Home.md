@@ -2,6 +2,9 @@ Welcome to the ospree wiki!
 
 **At our next meeting ...**
 
+* Updates on forcing tempratures
+* Updates on photoperiod data 
+
 _Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
 * Review limiting cues paper
