@@ -3,8 +3,9 @@ Welcome to the ospree wiki!
 **At our next meeting (6 February 2018) ...**
 
 * Review phenofit data
-* Goals for retreat
 * Updates on photoperiod data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147))
+* Goals for next meeting (26 February)
+* Goals for retreat
 
 _Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
