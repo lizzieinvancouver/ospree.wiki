@@ -4,6 +4,7 @@ Welcome to the ospree wiki!
 
 * Review phenofit data
 * Updates on photoperiod data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147))
+* Let's do a sweep through issues
 * Goals for next meeting (26 February)
 * Goals for retreat
 
