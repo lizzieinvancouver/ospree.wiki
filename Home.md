@@ -4,7 +4,7 @@ Welcome to the ospree wiki!
 
 * Review phenofit data
 * Goals for retreat
-* Updates on photoperiod data (see `https://github.com/lizzieinvancouver/ospree/issues/147`)
+* Updates on photoperiod data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147))
 
 _Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
