@@ -1,9 +1,12 @@
 Welcome to the ospree wiki!
 
-**At our next meeting ...**
+**At our next meeting (6 February 2018) ...**
 
-* Updates on forcing tempratures
+* Review phenofit data
+* Goals for retreat
 * Updates on photoperiod data (Lizzie checks what missing after re-running the code and checks the code) and check chilling
+- ospree_clean_withchill (last updated in mid-December): 8429 rows 
+- Rows with the correct respvar: 4975
 
 _Halloween: 31 October 2017_
 * Lizzie (and Ailene?) updated all the big files now that we updated responsetime. Thank you all for your efforts!
