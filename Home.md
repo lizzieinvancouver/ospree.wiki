@@ -2,9 +2,9 @@ Welcome to the ospree wiki!
 
 **At our next meeting (6 February 2018) ...**
 
-* Review phenofit data (see [this issue] https://github.com/lizzieinvancouver/ospree/issues/139#issuecomment-363109199)) and next steps
+* Review phenofit data from Isabelle (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/139#issuecomment-363109199)) and next steps
 * Updates on photoperiod maps from Dan (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/144#issuecomment-362350434))
-* Updates on photoperiod, chill and forcing data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147)) from Isabelle
+* Updates on photoperiod, chill and forcing data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147)) ... for chilling we need to check in on [this forcetemp issue](https://github.com/lizzieinvancouver/ospree/issues/130#issuecomment-347212004)
 * Let's do a sweep through issues
 * Goals for next meeting (26 February)
 * Goals for retreat
