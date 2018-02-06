@@ -7,6 +7,13 @@ Welcome to the ospree wiki!
 * Updates on photoperiod, chill and forcing data (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/147)) ... for chilling we need to check in on [this forcetemp issue](https://github.com/lizzieinvancouver/ospree/issues/130#issuecomment-347212004)
 * Let's do a sweep through issues
 * Goals for next meeting (26 February)
+(1) Try to re-run models
+(2) Nacho works on temperature data and works on some figures for that and/or photoperiod figure (phenofit)
+(3) Lizzie works on the respissues
+(4) Cat works on chilling
+(5) Dan works on greenup
+(6) Dan and Ailene work on chilling
+(7) Think on goals for retreat
 * Goals for retreat
 
 _Halloween: 31 October 2017_
