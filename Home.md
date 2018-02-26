@@ -9,6 +9,9 @@ Welcome to the ospree wiki!
 
 **At the retreat ...**
 * Ailene gives a survival analysis talk
+* Dan shows the photoperiod maps for 3 years
+* Ailene shows updated figure with lines
+* Nacho shows some climate data figures (Phenofit or PEP 725 data)
 
 **At our last meeting (6 February 2018) ...**
 
