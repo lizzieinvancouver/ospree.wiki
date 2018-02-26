@@ -4,6 +4,7 @@ Welcome to the ospree wiki!
 * Update on resp issues (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/30))
 * Update on photoperiod maps (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/144))
 * Phenofit projections
+* photoperiod table/figure ideas
 
 **At our last meeting (6 February 2018) ...**
 
