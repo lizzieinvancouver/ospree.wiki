@@ -3,6 +3,7 @@ Welcome to the ospree wiki!
 **At our next meeting (26 February 2018) ...**
 * Update on resp issues (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/30))
 * Update on photoperiod maps (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/144))
+* Phenofit projections
 
 **At our last meeting (6 February 2018) ...**
 
