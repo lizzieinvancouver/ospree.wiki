@@ -16,4 +16,4 @@ On this wiki page I will provide a brief rundown on each of the three types of c
      *  chillR again suggests we use the Chill Portions method, especially for warmer climates
      *  Dan pointed out that we have data for Utah since some papers report this (missing 435 rows while for other calculations we're missing 553). 
 
-Take home: Seems like chill portions is better (takes into account more things, Luedeling has shown it works better) than the other two. Utah is a runner-up and pretty good. We should ignore Chill hours. 
+**Take home: **Seems like chill portions is better (takes into account more things, Luedeling has shown it works better) than the other two. Utah is a runner-up and pretty good. We should ignore Chill hours. 
