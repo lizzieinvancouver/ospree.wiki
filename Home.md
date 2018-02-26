@@ -7,6 +7,9 @@ Welcome to the ospree wiki!
 * photoperiod table/figure ideas
 * Retreat logistics: (1) Monday, (2) Tuesday timelines, (3) internet and electricity, (4) what to bring
 
+**At the retreat ...**
+* Ailene gives a survival analysis talk
+
 **At our last meeting (6 February 2018) ...**
 
 * Review phenofit data from Isabelle (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/139#issuecomment-363109199)) and next steps
