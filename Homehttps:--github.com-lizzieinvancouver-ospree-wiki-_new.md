@@ -5,6 +5,7 @@ Welcome to the ospree wiki!
 * Update on photoperiod maps (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/144))
 * Phenofit projections
 * photoperiod table/figure ideas
+* Retreat logistics: (1) Monday, (2) Tuesday timelines, (3) internet and electricity, (4) what to bring
 
 **At our last meeting (6 February 2018) ...**
 
