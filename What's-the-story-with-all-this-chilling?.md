@@ -14,3 +14,4 @@ On this wiki page I will provide a brief rundown on each of the three types of c
 3. Utah Model: Richardson et al., 1974
      *  different weights for different temperature ranges, less chilling with warmer temperatures. 
      *  chillR again suggests we use the Chill Portions method, especially for warmer climates
+     *  Dan pointed out that we have data for Utah since some papers report this (missing 435 rows while for other calculations we're missing 553). 
