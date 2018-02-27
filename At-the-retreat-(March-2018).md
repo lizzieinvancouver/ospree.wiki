@@ -1,6 +1,6 @@
 ## Goals
 * Clear outline of photoperiod paper
-* Clear outline of limiting cues
+* Clear outline of limiting cues paper
 * For both photoperiod and limiting cues: have the figures done in first draft (or extremely clear pathway to figures, with exact data etc.)
 * Finish data imputation (logical and model imputation)
 * Working model for budburst timing!
