@@ -7,20 +7,6 @@ Welcome to the ospree wiki!
 * photoperiod table/figure ideas
 * Retreat logistics: (1) Monday, (2) Tuesday timelines, (3) internet and electricity, (4) what to bring
 
-**At the retreat ...**
-* GOALS: Clear outline of photoperiod paper; clear outline of limiting cues; for both of these papers have the figures done in first draft and/or extremely clear pathway to figures (with exact data etc.)
-* GOALS: Finish data imputation (logical and model)
-* GOALS: Working model for budburst timing!
-* DREAM GOAL: Outline the budburst paper. 
-* GOALS: Decide on next steps for latitude work!
-* GOALS: Clean up issues
-* Ailene gives a survival analysis talk
-* Nacho gives short talk on R Markdown
-* Dan shows the photoperiod maps for 3 years
-* Ailene shows updated figure with lines
-* Nacho shows some climate data figures (Phenofit or PEP 725 data)
-* Discuss issue #150 (chilling at 0)
-
 **At our last meeting (6 February 2018) ...**
 
 * Review phenofit data from Isabelle (see [this issue](https://github.com/lizzieinvancouver/ospree/issues/139#issuecomment-363109199)) and next steps
