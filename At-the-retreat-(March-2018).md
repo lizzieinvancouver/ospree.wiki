@@ -9,10 +9,18 @@
 * Clean up issues
 * Discuss issue #150 (chilling at 0)
 
-## Retreat schedule
+# Retreat schedule
+## Monday
+We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th floor). The [centre](https://biodiversity.ubc.ca/) is at 2121 Main Mall on the UBC campus. It's in the building next to the big whale. 
 * Ailene gives a survival analysis talk
 * Nacho gives short talk on R Markdown
 * Dan shows the photoperiod maps for 3 years
 * Ailene shows updated figure with lines
 * Nacho shows some climate data figures (Phenofit or PEP 725 data)
+## Tuesday
+Morning at Lizzie's. Leave at XX for XX ferry. 
+## Wednesday
+On Saturna
+## Thursday
+Catch the ferry home in the afternoon
 
