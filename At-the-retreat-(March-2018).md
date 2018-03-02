@@ -18,7 +18,7 @@ We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th fl
 * Ailene shows updated figure with lines
 * Nacho shows some climate data figures (Phenofit or PEP 725 data)
 ## Tuesday
-Morning at Lizzie's. Leave at XX for XX ferry. 
+Morning at Lizzie's. Leave at 11am for 1pm ferry. 
 ## Wednesday
 On Saturna
 ## Thursday
