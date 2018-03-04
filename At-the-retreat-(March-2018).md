@@ -17,6 +17,7 @@ We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th fl
 * Dan shows the photoperiod maps for 3 years
 * Ailene shows updated figure with lines
 * Nacho shows some climate data figures (Phenofit or PEP 725 data)
+* Afternoon: Update WhereDataCode live
 * 6:30pm -- pizza and beers at Lizzie and Jonathan's (2445 W. 7th)
 ## Tuesday
 Morning at Lizzie's. Leave at 11am for 1pm ferry. 
