@@ -1,3 +1,8 @@
+## Pack!
+* Sleeping bag if easy
+* Headlamp
+* Passport
+
 ## Goals
 * Clear outline of photoperiod paper
 * Clear outline of limiting cues paper
