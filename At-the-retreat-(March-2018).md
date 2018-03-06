@@ -2,6 +2,7 @@
 * Sleeping bag if easy
 * Headlamp
 * Passport
+* Rain gear (at least a good jacket and boots that can get wet!)
 
 ## Goals
 * Clear outline of photoperiod paper
