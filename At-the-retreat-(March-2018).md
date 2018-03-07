@@ -28,9 +28,11 @@ We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th fl
 * Afternoon: Update WhereDataCode live
 * 6:30pm -- pizza and beers at Lizzie and Jonathan's (2445 W. 7th)
 ## Tuesday
-Morning at Lizzie's. Leave at 11am for 1pm ferry. 
+* Morning at Lizzie's. 
+* Do journal updates (lab meeting style)
+* Leave at 11am for 1pm ferry. 
 ## Wednesday
-On Saturna
+* On Saturna
 ## Thursday
-Catch the ferry home in the afternoon
+* Catch the ferry home in the afternoon
 
