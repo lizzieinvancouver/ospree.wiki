@@ -3,6 +3,7 @@
 * Headlamp
 * Passport
 * Rain gear (at least a good jacket and boots that can get wet!)
+* Please text Lizzie your cell number or WhatsApp (or both) as she is again operating on a new cell phone (sorry)
 
 ## Goals
 * Clear outline of photoperiod paper
