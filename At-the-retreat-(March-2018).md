@@ -17,6 +17,10 @@
 * Clean up issues
 * Discuss issue #150 (chilling at 0)
 
+## To do
+* Latitude: Keep working on model: decide which species, decide which interactions, look at species replication across studies (do you have enough to add studyID to the model?), how many studies do you have? How many locations?
+* Latitude: Map of hypotheses by provenance. Dan predicts: Places that found forcing to be the strongest cue say that photoperiod is strong in the opposite place. 
+
 # Retreat schedule
 ## Monday
 We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th floor). The [centre](https://biodiversity.ubc.ca/) is at 2121 Main Mall on the UBC campus. It's in the building next to the big whale. 
