@@ -20,6 +20,7 @@
 ## To do
 * Latitude: Keep working on model: decide which species, decide which interactions, look at species replication across studies (do you have enough to add studyID to the model?), how many studies do you have? How many locations?
 * Latitude: Map of hypotheses by provenance. Dan predicts: Places that found forcing to be the strongest cue say that photoperiod is strong in the opposite place. 
+* Photoperiod: Figure 1 (photoperiod shifts in space and time)
 
 # Retreat schedule
 ## Monday
