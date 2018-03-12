@@ -27,6 +27,7 @@ We'll meet at the Biodiversity Research Centre at 9am in the Darwin Room (4th fl
 * Nacho gives short talk on R Markdown
 * Dan shows the photoperiod maps for 3 years
 * Afternoon: Update WhereDataCode live
+* Afternoon: Discuss evening ideas for retreat
 * 6:30pm -- pizza and beers at Lizzie and Jonathan's (2445 W. 7th)
 ## Tuesday
 * Morning at Lizzie's. 
