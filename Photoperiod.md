@@ -1,6 +1,9 @@
 _Problem:_ 
 Shifts in temperature (warming) and, to a lesser extent, precipitation, have been the focus of studies seeking to document biological impacts of climate change and to forecast future impacts under additional change. Photoperiod is another critical cue used by organisms, and it will also be altered by climate change. It has been argued that “Day length is the most...consistent environmental cue in northernmost seasonal environments." Yet, as species undergo climate change-induced shifts in space and/or time, the the daylength they experience will be altered. The biological implications of these altered photoperiods, and how they will interact with other environmental cues, are not well understood.
 
+_Notes from the March 2018 retreat:_
+Is the response curve to photoperiod linear or non-linear (as this would affect whether the studies are useful)? 
+
 _General points/questions to address:_
 
 **How will climate change alter the photoperiod experienced by organisms?**
