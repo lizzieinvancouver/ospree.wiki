@@ -1,5 +1,27 @@
 Welcome to the ospree wiki!
 
+**At our next meeting (26 March 2018) ...**
+_Small bits:_
+- Dan: Update on missing chill for charrier11 and cook05
+- Ailene: Check on why li05 is still not 0 chill (short day controls)
+- Ailene: Update on missing chill for heide93 (Corylus)
+- Lizzie: updates on WORRALL67 and GIAFNAGna
+
+_Bigger bits:_
+- Lizzie double checks the changes to clean_respvar.R
+- Lizzie: work on resp and go through logical imputation (AND work on issue #147 — the response variable) 
+- Lizzie/Nacho/Ailene/Cat/Dan: work on BB models 
+- Ailene: check force temp is updating with daily data
+- Ailene: clean up bb_daily prep code
+- Nacho: Finish limitng cues figures
+- Nacho: Finish greenup maps
+- Lizzie: work on limiting cues outline
+- Dan/Cat: latitude paper
+- Cat: 3D phenofit figure
+- Ailene/Cat: Figure 1 for photoperiod figure (DOY on horizontal; day hours on the vertical: do all 30 latitudes and put the dots for each study on it (to show change in space and time)
+- Dan: Gheraldini12 is almost fixed (ask Cat and Dan to confirm)
+- Dan: response curves
+
 **At our next meeting (26 February 2018) ...**
 * Update on resp issues (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/30))
 * Update on photoperiod maps (see also [this issue](https://github.com/lizzieinvancouver/ospree/issues/144))
