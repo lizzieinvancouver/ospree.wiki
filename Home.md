@@ -2,19 +2,22 @@ Welcome to the ospree wiki!
 
 **At our next meeting (April 2018) ...**
 - Dan: Update on missing chill for charrier11 and cook05
-- Lizzie: Double check on Worral67 for photperiod
-- Lizzie double checks the changes to clean_respvar.R
 - Everyone: New result figures given updated data! (See also updates to issue #167)
 - Cat and Dan: Updates on latitude model
 - Check in on Laube
 - Ailene: clean up bb_daily prep code
 - Lizzie (see below): email Nacho (full map for 2013 (late) for the maps and difference map of 2012-2013)
 - Cat: 3D phenofit figure
-- Lizzie to Dan: Gheraldini12 updates
+- Lizzie and Dan: gheraldini10 updates
 
-**At our next meeting (26 March 2018) ...**
+DONE:
+- Lizzie: Double check on Worral67 for photperiod  (fine)
+- Lizzie double checks the changes to clean_respvar.R (fine)
 
-_Small bits:_
+
+**At our 26 March 2018 meeting ...**
+
+_Small bits all DONE:_
 - Ailene: Check on why li05 is still not 0 chill (short day controls): UPDATE: Fixed because of simple coding error
 - Ailene: Update on missing chill for heide93 (Corylus): UPDATE: It was because of wrong lat/long
 - Lizzie: updates GIAFNAGNA: UPDATE: has been corrected
@@ -29,7 +32,7 @@ _Bigger bits:_
 - Dan/Cat: latitude paper
 - Cat: 3D phenofit figure
 - Ailene/Cat: Figure 1 for photoperiod paper (DOY on horizontal; day hours on the vertical: do all 30 latitudes and put the dots for each study on it (to show change in space and time)
-- Dan: Gheraldini12 is almost fixed (ask Cat and Dan to confirm): Close!
+- Dan: Gheraldini10 is almost fixed (ask Cat and Dan to confirm): Close!
 - Dan: response curves
 
 **At our next meeting (26 February 2018) ...**
