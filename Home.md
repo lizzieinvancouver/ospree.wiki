@@ -1,26 +1,35 @@
 Welcome to the ospree wiki!
 
+**At our next meeting (April 2018) ...**
+- Dan: Update on missing chill for charrier11 and cook05
+- Lizzie: Double check on Worral67 for photperiod
+- Lizzie double checks the changes to clean_respvar.R
+- Everyone: New result figures given updated data! (See also updates to issue #167)
+- Cat and Dan: Updates on latitude model
+- Check in on Laube
+- Ailene: clean up bb_daily prep code
+- Lizzie (see below): email Nacho (full map for 2013 (late) for the maps and difference map of 2012-2013)
+- Cat: 3D phenofit figure
+- Lizzie to Dan: Gheraldini12 updates
+
 **At our next meeting (26 March 2018) ...**
 
 _Small bits:_
-- Dan: Update on missing chill for charrier11 and cook05
-- Ailene: Check on why li05 is still not 0 chill (short day controls)
-- Ailene: Update on missing chill for heide93 (Corylus)
-- Lizzie: updates on WORRALL67 and GIAFNAGna
+- Ailene: Check on why li05 is still not 0 chill (short day controls): UPDATE: Fixed because of simple coding error
+- Ailene: Update on missing chill for heide93 (Corylus): UPDATE: It was because of wrong lat/long
+- Lizzie: updates GIAFNAGNA: UPDATE: has been corrected
 
 _Bigger bits:_
-- Lizzie double checks the changes to clean_respvar.R
 - Lizzie: work on resp and go through logical imputation (AND work on issue #147 — the response variable) 
 - Lizzie/Nacho/Ailene/Cat/Dan: work on BB models 
-- Ailene: check force temp is updating with daily data
-- Ailene: clean up bb_daily prep code
-- Nacho: Finish limitng cues figures
+- Ailene: check force temp is updating with daily data (YES, done)
+- Nacho: Finish limiting cues figures
 - Nacho: Finish greenup maps
-- Lizzie: work on limiting cues outline
+- Lizzie: work on limiting cues outline 
 - Dan/Cat: latitude paper
 - Cat: 3D phenofit figure
-- Ailene/Cat: Figure 1 for photoperiod figure (DOY on horizontal; day hours on the vertical: do all 30 latitudes and put the dots for each study on it (to show change in space and time)
-- Dan: Gheraldini12 is almost fixed (ask Cat and Dan to confirm)
+- Ailene/Cat: Figure 1 for photoperiod paper (DOY on horizontal; day hours on the vertical: do all 30 latitudes and put the dots for each study on it (to show change in space and time)
+- Dan: Gheraldini12 is almost fixed (ask Cat and Dan to confirm): Close!
 - Dan: response curves
 
 **At our next meeting (26 February 2018) ...**
