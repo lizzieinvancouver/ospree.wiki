@@ -6,9 +6,11 @@ Welcome to the ospree wiki!
 - Cat and Dan: Updates on latitude model
 - Check in on Laube
 - Ailene: clean up bb_daily prep code
-- Lizzie (see below): email Nacho (full map for 2013 (late) for the maps and difference map of 2012-2013)
+- Nacho: Green up maps (full map for 2013 (late) for the maps and difference map of 2012-2013)
+- Nacho: Finish limiting cues figures
 - Cat: 3D phenofit figure
 - Lizzie and Dan: gheraldini10 updates
+- See also below (last meeting's bigger bits)
 
 DONE:
 - Lizzie: Double check on Worral67 for photperiod  (fine)
@@ -26,7 +28,6 @@ _Bigger bits:_
 - Lizzie: work on resp and go through logical imputation (AND work on issue #147 — the response variable) 
 - Lizzie/Nacho/Ailene/Cat/Dan: work on BB models 
 - Ailene: check force temp is updating with daily data (YES, done)
-- Nacho: Finish limiting cues figures
 - Nacho: Finish greenup maps
 - Lizzie: work on limiting cues outline 
 - Dan/Cat: latitude paper
