@@ -1,15 +1,20 @@
 Welcome to the ospree wiki!
 
-**At our next meeting (April 2018) ...**
-- Dan: Update on missing chill for charrier11 and cook05
+**At our next meeting (10 April 2018) ...**
+- Code!
+-- Dan: Update on missing chill for charrier11 and cook05 and ALL updates on issue #147
+-- Lizzie and Dan: gheraldini10 updates
+-- Ailene: clean up bb_daily prep code
+-- Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done)
+-- Group: review bb_cleanmergeall.R, do we still need imput_chilling.R? If not, can we mv notes to bbcleaning_README.txt and delete 
+-- Very quick run through on issues
 - Everyone: New result figures given updated data! (See also updates to issue #167)
 - Cat and Dan: Updates on latitude model
 - Check in on Laube
-- Ailene: clean up bb_daily prep code
 - Nacho: Green up maps (full map for 2013 (late) for the maps and difference map of 2012-2013)
 - Nacho: Finish limiting cues figures
 - Cat: 3D phenofit figure
-- Lizzie and Dan: gheraldini10 updates
+
 - See also below (last meeting's bigger bits)
 
 DONE:
