@@ -2,12 +2,12 @@ Welcome to the ospree wiki!
 
 **At our next meeting (10 April 2018) ...**
 - Code!
--- Dan: Update on missing chill for charrier11 and cook05 and ALL updates on issue #147
--- Lizzie and Dan: gheraldini10 updates
--- Ailene: clean up bb_daily prep code
--- Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done)
--- Group: review bb_cleanmergeall.R, do we still need imput_chilling.R? If not, can we mv notes to bbcleaning_README.txt and delete 
--- Very quick run through on issues
+1. Dan: Update on missing chill for charrier11 and cook05 and ALL updates on issue #147
+2. Lizzie and Dan: gheraldini10 updates
+3. Ailene: clean up bb_daily prep code
+4. Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done)
+5. Group: review bb_cleanmergeall.R, do we still need imput_chilling.R? If not, can we mv notes to bbcleaning_README.txt and delete 
+6. Very quick run through on issues
 - Everyone: New result figures given updated data! (See also updates to issue #167)
 - Cat and Dan: Updates on latitude model
 - Check in on Laube
