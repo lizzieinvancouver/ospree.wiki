@@ -8,6 +8,7 @@ Welcome to the ospree wiki!
 4. Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done)
 5. Group: review bb_cleanmergeall.R, do we still need imput_chilling.R? If not, can we mv notes to bbcleaning_README.txt and delete 
 6. Very quick run through on issues
+6a. Ailene: a few little questions about forcing. can be done when we get to issue #130.
 ***
 
 - Everyone: New result figures given updated data! (See also updates to issue #167)
