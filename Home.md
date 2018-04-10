@@ -4,6 +4,8 @@ Welcome to the ospree wiki!
 - Cat: Progress on 3D figure (#165)
 - Nacho: Updates on 2012 vs 2013 (#144)
 - Lizzie: check on #125 and #30!
+- Cat: Basler temp (issue #170)
+- Dan: Update on photocurves (#171)
 
 **At our 10 April 2018 meeting**
 - Code!
