@@ -1,11 +1,16 @@
 Welcome to the ospree wiki!
+**At our next meeting (1 May 2018) ...**-
+- Ailene updates map for photoperiod paper (#162) and finish table (#151 and #139)
+- Cat: Progress on 3D figure (#165)
+- Nacho: Updates on 2012 vs 2013 (#144)
+- Lizzie: check on #125 and #30!
 
-**At our next meeting (10 April 2018) ...**
+**At our 10 April 2018 meeting**
 - Code!
-1. Dan: Update on missing chill for charrier11 and cook05 and ALL updates on issue #147
-2. Lizzie and Dan: gheraldini10 updates
-3. Ailene: clean up bb_daily prep code
-4. Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done)
+1. Dan: Update on missing chill for charrier11 and cook05 and ALL updates on issue #147 (very close!)
+2. Lizzie and Dan: gheraldini10 updates (it's fixed)
+3. Ailene: clean up bb_daily prep code (very close!)
+4. Nacho & Lizzie: bbperctodays.R updates (and why one of Lizzie's tasks below is not done) -- Lizzie is checking
 5. Group: review bb_cleanmergeall.R, do we still need imput_chilling.R? If not, can we mv notes to bbcleaning_README.txt and delete 
 6. Very quick run through on issues
 6a. Ailene: a few little questions about forcing. can be done when we get to issue #130.
