@@ -6,6 +6,7 @@ Welcome to the ospree wiki!
 - Lizzie: check on #125 and #30!
 - Cat: Basler temp (issue #170)
 - Dan: Update on photocurves (#171)
+- Ailene: daily climate data and forcing questions.update
 
 **At our 10 April 2018 meeting**
 - Code!
