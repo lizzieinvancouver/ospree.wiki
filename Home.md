@@ -1,4 +1,5 @@
 Welcome to the ospree wiki!
+
 **At our next meeting (1 May 2018) ...**
 - All: Comments on limitingcues paper 
 - Ailene updates map for photoperiod paper (#162) and finish table (#151 and #139)
@@ -9,6 +10,7 @@ Welcome to the ospree wiki!
 - Dan: Update on photocurves (#171)
 - Ailene: daily climate data and forcing questions.update (#130) including questions on no.response etc.
 - Lizzie: Some brief model updates ... 
+- When to meet next for lab meetings re: OSPREE 
 
 **At our 10 April 2018 meeting**
 - Code!
