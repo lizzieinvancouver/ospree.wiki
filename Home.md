@@ -1,16 +1,22 @@
 # Welcome to the ospree wiki!
 
+**At our next meeting (X May 2018) ...**
+- Ailene's update on Fig. 1 for photoperiod paper
+- Dan: Update on photocurves (#171)
+- Lizzie: Update on limitigcues
+- Cat: Progress on 3D figure (#165) 
+Wrapup ....
+- Cat: Basler temp (issue #170)
+- Lizzie: check on #125 and #30!
+
+
 **At our next meeting (1 May 2018) ...**
 - All: Comments on limitingcues paper 
 - Ailene updates map for photoperiod paper (#162) and finish table (#151 and #139)
-- Cat: Progress on 3D figure (#165)
-- Nacho: Updates on 2012 vs 2013 (#144)
-- Lizzie: check on #125 and #30!
-- Cat: Basler temp (issue #170)
-- Dan: Update on photocurves (#171)
+- Cat: Progress on 3D figure (#165) -- great!
+- Nacho: Updates on 2012 vs 2013 (#144) -- done, we like 2009 better
 - Ailene: daily climate data and forcing questions.update (#130) including questions on no.response etc.
 - Lizzie: Some brief model updates ... 
-- When to meet next for lab meetings re: OSPREE 
 
 **At our 10 April 2018 meeting**
 - Code!
