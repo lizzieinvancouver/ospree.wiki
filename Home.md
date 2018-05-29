@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (X May 2018) ...**
+**At our next meeting (29 May 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
 - Dan: Update on photocurves (#171)
 - Lizzie: Update on limitigcues
@@ -10,6 +10,7 @@ Wrapup ....
 - Cat: Basler temp (issue #170)
 - Lizzie: check on #125 and #30!
 
+Then, run through issues!
 
 **At our next meeting (1 May 2018) ...**
 - All: Comments on limitingcues paper 
