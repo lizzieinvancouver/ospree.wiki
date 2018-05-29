@@ -3,7 +3,7 @@
 **At our next meeting (29 May 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
 - Dan: Update on photocurves (#171)
-- Lizzie: Update on limitigcues
+- Lizzie: Update on limitigcues, including figure help needed
 - Cat: Progress on 3D figure (#165) 
 
 Wrapup ....
