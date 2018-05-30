@@ -1,18 +1,27 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (29 May 2018) ...**
+**At our next meeting (13 June 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
+- Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
 - Dan: Update on photocurves (#171)
-- Lizzie: Update on limitigcues, including figure help needed
-- Cat: Progress on 3D figure (#165) 
+- Cat: Progress on 3D figure (#165) -- check out how rescaling days to BB looks
 
-Wrapup ....
-- Cat: Basler temp (issue #170)
+Followup:
 - Lizzie: check on #125 and #30!
 
-Then, run through issues!
+As always, try to: run through issues!
 
-**At our next meeting (1 May 2018) ...**
+**At our meeting (29 May 2018) ...**
+- Ailene's update on Fig. 1 for photoperiod paper -- keep working on it, add insets
+- Dan: Update on photocurves (#171) -- use base R to build figure!
+- Lizzie: Update on limitigcues, including figure help needed -- many news tasks added, see issue #174
+- Cat: Progress on 3D figure (#165) -- let's go 2D!
+
+Wrapup ....
+- Cat: Basler temp (issue #170) - closed
+
+
+**At our meeting (1 May 2018) ...**
 - All: Comments on limitingcues paper 
 - Ailene updates map for photoperiod paper (#162) and finish table (#151 and #139)
 - Cat: Progress on 3D figure (#165) -- great!
