@@ -5,6 +5,7 @@
 - Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
 - Dan: Update on photocurves (#171)
 - Cat: Progress on 3D figure (#165) -- check out how rescaling days to BB looks
+- All: Report on Stan models for days to BB
 
 Followup:
 - Lizzie: check on #125 and #30!
