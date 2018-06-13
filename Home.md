@@ -1,6 +1,7 @@
 # Welcome to the ospree wiki!
 
 **At our next meeting (3 July 2018) ...**
+- Check in on issue #176 (freeze treatment)
 - Ailene: photoperiod outline/figures questions
 - Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
 - Dan: Update on photocurves (#171) and fixing Caffarra data
@@ -11,6 +12,8 @@
    * Diffs between BRMS and rstan (Dan)
    * Imputation (Nacho)
 - Latitude model: any updates?
+
+**As always, try to: run through issues!**
 
 **At our meeting (13 June 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
@@ -25,8 +28,6 @@
 
 Followup:
 - Lizzie: check on #125 and #30! -- Cat cleaned one issue we found but otherwise -99 (or -999) is days to BB value with no budburst, and NA means there was no treatment or such. 
-
-As always, try to: run through issues!
 
 **At our meeting (29 May 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper -- keep working on it, add insets
