@@ -12,8 +12,7 @@
    * Diffs between BRMS and rstan (Dan)
    * Imputation (Nacho)
 - Latitude model: any updates?
-
-**As always, try to: run through issues!**
+- **As always, try to: run through issues!**
 
 **At our meeting (13 June 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
