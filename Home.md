@@ -6,6 +6,9 @@
 - Dan: Update on photocurves (#171)
 - Cat: Progress on 3D figure (#165) -- check out how rescaling days to BB looks
 - All: Report on Stan models for days to BB
+-(Related: Ailene chilling estimates)
+- Ailene: photoperiod outline/figures questions
+
 
 Followup:
 - Lizzie: check on #125 and #30!
