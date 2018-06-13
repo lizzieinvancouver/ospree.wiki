@@ -1,6 +1,18 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (13 June 2018) ...**
+**At our next meeting (3 July 2018) ...**
+- Ailene: photoperiod outline/figures questions
+- Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
+- Dan: Update on photocurves (#171) and fixing Caffarra data
+- Cat: Progress on 3D figure (#165) -- what is up with late days to BB in OSPREE?
+- All: Report on Stan models for days to BB
+* Effects of apple (Cat)
+* Chill portions or hours (Ailene)
+* Diffs between BRMS and rstan (Dan)
+* Imputation (Nacho)
+- Latitude model: any updates?
+
+**At our meeting (13 June 2018) ...**
 - Ailene's update on Fig. 1 for photoperiod paper
 - Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
 - Dan: Update on photocurves (#171)
@@ -12,7 +24,7 @@
 
 
 Followup:
-- Lizzie: check on #125 and #30!
+- Lizzie: check on #125 and #30! -- Cat cleaned one issue we found but otherwise -99 (or -999) is days to BB value with no budburst, and NA means there was no treatment or such. 
 
 As always, try to: run through issues!
 
