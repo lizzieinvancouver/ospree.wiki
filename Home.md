@@ -6,10 +6,10 @@
 - Dan: Update on photocurves (#171) and fixing Caffarra data
 - Cat: Progress on 3D figure (#165) -- what is up with late days to BB in OSPREE?
 - All: Report on Stan models for days to BB
-* Effects of apple (Cat)
-* Chill portions or hours (Ailene)
-* Diffs between BRMS and rstan (Dan)
-* Imputation (Nacho)
+   * Effects of apple (Cat)
+   * Chill portions or hours (Ailene)
+   * Diffs between BRMS and rstan (Dan)
+   * Imputation (Nacho)
 - Latitude model: any updates?
 
 **At our meeting (13 June 2018) ...**
