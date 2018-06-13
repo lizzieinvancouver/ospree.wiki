@@ -7,6 +7,7 @@
 - Cat: Progress on 3D figure (#165) -- check out how rescaling days to BB looks
 - All: Report on Stan models for days to BB
 -(Related: Ailene chilling estimates)
+- Latitude model: increase to all provenance studies?
 - Ailene: photoperiod outline/figures questions
 
 
