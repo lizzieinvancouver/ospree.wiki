@@ -1,14 +1,20 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (3 July 2018) ...**
-- Check in on issue #176 (freeze treatment)
+**At our next meeting (7 August 2018) ...**
+- Issue #176 (freeze treatment) -- closed?
+- Check in on Caffara11b (#118)
+- Dan: Update on photocurves (#171)
+- Update on limitingcues, best figures for paper? (everyone) 
+
+**At our meeting (3 July 2018) ...**
+- Check in on issue #176 (freeze treatment) -- almost done!
 - Ailene: photoperiod outline/figures questions
 - Lizzie: Update on limitingcues, including figure updates (incl. Nacho for interannual temp variation on PEP725 figures)
-- Dan: Update on photocurves (#171) and fixing Caffarra data
-- Cat: Progress on 3D figure (#165) -- what is up with late days to BB in OSPREE?
+- Dan: Update on photocurves (#171) and fixing Caffarra data - looks close!
+- Cat: Progress on 3D figure (#165) -- what is up with late days to BB in OSPREE -- nice work! Close whenever ready.
 - All: Report on Stan models for days to BB
-   * Effects of apple (Cat)
-   * Chill portions or hours (Ailene)
+   * Effects of apple (Cat) -- done!
+   * Chill portions or hours (Ailene) -- keep working on both!
    * Diffs between BRMS and rstan (Dan)
    * Imputation (Nacho)
 - Latitude model: any updates?
