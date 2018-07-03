@@ -5,6 +5,12 @@
 - Check in on Caffara11b (#118)
 - Dan: Update on photocurves (#171)
 - Update on limitingcues, best figures for paper? (everyone) 
+- All: Report on Stan models for days to BB
+   * Diffs between BRMS and rstan (Dan) -- all the same params?
+   * Imputation (Nacho)
+   * Updates on Picea abies (#191) -- Dan
+   * Updates on Ribes nigrum (#192) -- Cat
+- Latitude model: check out collinearity (Cat)
 
 **At our meeting (3 July 2018) ...**
 - Check in on issue #176 (freeze treatment) -- almost done!
@@ -15,9 +21,9 @@
 - All: Report on Stan models for days to BB
    * Effects of apple (Cat) -- done!
    * Chill portions or hours (Ailene) -- keep working on both!
-   * Diffs between BRMS and rstan (Dan)
+   * Diffs between BRMS and rstan (Dan) -- it's not due to diffs between iter and warmups
    * Imputation (Nacho)
-- Latitude model: any updates?
+- Latitude model: check out collinearity (Cat)
 - **As always, try to: run through issues!**
 
 **At our meeting (13 June 2018) ...**
@@ -30,6 +36,7 @@
 - Latitude model: increase to all provenance studies?
 - Ailene: photoperiod outline/figures questions
 
+NOTES: Picea abies is the most widely planted outside its range ... check its range vs where our OSPREE data.
 
 Followup:
 - Lizzie: check on #125 and #30! -- Cat cleaned one issue we found but otherwise -99 (or -999) is days to BB value with no budburst, and NA means there was no treatment or such. 
