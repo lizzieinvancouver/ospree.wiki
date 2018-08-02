@@ -4,13 +4,14 @@
 - Issue #176 (freeze treatment) -- closed?
 - Check in on Caffara11b (#118)
 - Dan: Update on photocurves (#171)
-- Update on limitingcues, best figures for paper? (everyone) 
+- Lizzie's update on limitingcues, best figures for paper
 - All: Report on Stan models for days to BB
    * Diffs between BRMS and rstan (Dan) -- all the same params?
    * Imputation (Nacho)
    * Updates on Picea abies (#191) -- Dan
    * Updates on Ribes nigrum (#192) -- Cat
 - Latitude model: check out collinearity (Cat)
+- All: Report on next steps/topics for OSPREE ... what do we want to accomplish with database before making it public?
 
 **At our meeting (3 July 2018) ...**
 - Check in on issue #176 (freeze treatment) -- almost done!
