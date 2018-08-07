@@ -1,17 +1,17 @@
 # Welcome to the ospree wiki!
 
 **At our next meeting (7 August 2018) ...**
-- Issue #176 (freeze treatment) -- closed?
-- Check in on Caffara11b (#118)
-- Dan: Update on photocurves (#171)
+- Issue #176 (freeze treatment) -- finish Basler and close
+- Check in on Caffara11b (#118) -- CLOSED
+- Dan: Update on photocurves (#171) -- CLOSED
 - Lizzie's update on limitingcues, best figures for paper
 - Ailene: update/questions about nonlinearities for limiting cues (#190)
 - All: Report on Stan models for days to BB
    * Diffs between BRMS and rstan (Dan) -- all the same params?
-   * Imputation (Nacho)
+   * Imputation (Nacho/Ailene) -- Ailene is BRMS model imputation; Nacho is doing means!
    * Updates on Picea abies (#191) -- Dan
    * Updates on Ribes nigrum (#192) -- Cat
-- Latitude model: check out collinearity (Cat)
+- Latitude model: check out collinearity (Cat) next up run with 7 species, check effect of lat x chill
 - All: Report on next steps/topics for OSPREE ... what do we want to accomplish with database before making it public?
 
 **At our meeting (3 July 2018) ...**
