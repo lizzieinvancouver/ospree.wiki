@@ -5,6 +5,7 @@
 - Check in on Caffara11b (#118)
 - Dan: Update on photocurves (#171)
 - Lizzie's update on limitingcues, best figures for paper
+- Ailene: update/questions about nonlinearities for limiting cues (#190)
 - All: Report on Stan models for days to BB
    * Diffs between BRMS and rstan (Dan) -- all the same params?
    * Imputation (Nacho)
