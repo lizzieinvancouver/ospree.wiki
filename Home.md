@@ -1,6 +1,13 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (7 August 2018) ...**
+**At our next meeting (20 August 2018) ...**
+Some small issues to run through:
+- Issue #176 (freeze treatment) -- finish Basler? Columns correct?
+- Issue #191 -- what is up with Atlantic lat/long?
+- 
+- Ailene: update/questions about nonlinearities for limiting cues (#190)
+
+**At our last meeting (7 August 2018) ...**
 - Issue #176 (freeze treatment) -- finish Basler and close
 - Check in on Caffara11b (#118) -- CLOSED
 - Dan: Update on photocurves (#171) -- CLOSED
