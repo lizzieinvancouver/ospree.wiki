@@ -9,6 +9,7 @@ Some small issues to run through:
 - Issue #192 -- updates on Ribes (Cat)
 - Issue #191 -- updates on Picea (Lizzie)
 - Issue #185 -- BRMS diffs (Ailene, Lizzie)
+
 More issues:
 - Impute updates?
 - Divide and conquer on limitingcues figures?
