@@ -1,6 +1,23 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (20 August 2018) ...**
+**At our next meeting (10 September 2018) ...**
+- Scheduling! Transition to lab meeting schedule with OSPREE every other week.
+- Scheduling! Late October/early November or post-Veterans Day retreat (potentially early December). Check poll, discuss.
+
+Some small issues to run through:
+- Issue #176 (freeze treatment) -- finish Basler? Columns correct?
+- Issue #191 -- what is up with Atlantic lat/long?
+- Issue #192 -- updates on Ribes (Lizzie, Cat)
+- Issue #191 -- updates on Picea/is code matching species correctly? (Dan)
+- Issue #185 -- BRMS diffs (Ailene)
+
+More issues:
+- Impute updates
+- Limitingcues figures updates
+- Latitude model updates
+- Next steps/topics for OSPREE
+
+**At our meeting (20 August 2018) ...**
 - Scheduling! Two meetings in September, then transition to lab meeting schedule with OSPREE every other week?
 - Scheduling! Late October/early November or post-Veterans Day retreat?
 Some small issues to run through:
@@ -17,7 +34,7 @@ More issues:
 - Latitude model updates?
 - Next steps/topics for OSPREE
 
-**At our last meeting (7 August 2018) ...**
+**At our meeting (7 August 2018) ...**
 - Issue #176 (freeze treatment) -- finish Basler and close
 - Check in on Caffara11b (#118) -- CLOSED
 - Dan: Update on photocurves (#171) -- CLOSED
