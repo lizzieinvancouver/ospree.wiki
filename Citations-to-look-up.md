@@ -1,0 +1,1 @@
+[Boreal and Temperate Trees in a Changing Climate](https://www.springer.com/gp/book/9789401775472) (book)
