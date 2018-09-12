@@ -2,7 +2,7 @@
 
 **At our meeting (26 September 2018) ...**
 - Scheduling! Discuss transition to lab meeting schedule with OSPREE every other week.
-- Scheduling! Discuss retreat: 4-9 December [link here](https://doodle.com/poll/etnc8sx4n8kpxizy)
+- Scheduling! Discuss retreat: ~4-9 December [link here](https://doodle.com/poll/etnc8sx4n8kpxizy)
 
 Some small issues to run through:
 - Issue #192 -- updates on Ribes (Lizzie, Cat)
