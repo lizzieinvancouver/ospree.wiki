@@ -1,13 +1,29 @@
 # Welcome to the ospree wiki!
 
+_Some small issues that are hung up for now ... _
+_- Issue #192 -- updates on Ribes (Lizzie, Cat)_
+_- Issue #191 -- updates on Picea (Dan, Lizzie)_
+_- Issue #185 -- BRMS diffs (Ailene)_
+
+**At our next meeting (10 October 2018) ...**
+- Scheduling! Retreat is scheduled! Who is coming so I can book appropriate number of beds (Darwin, Nacho?)
+- Welcome Deirdre and Darwin to OSPREE!
+- Do we need OSPREE t-shirts?! (Dan? Cat?)
+
+Issues:
+- Check the data updates (#201)
+- Photoperiod paper update (#193)
+- Limitingcues figures updates
+- Latitude model updates?
+- Impute updates?
+- New data/species (#196)
+- Next steps/topics for OSPREE (#195 todo list review)
+
+
 **At our meeting (26 September 2018) ...**
 - Scheduling! Discuss transition to lab meeting schedule with OSPREE every other week.
 - Scheduling! Discuss retreat: ~4-9 December [link here](https://doodle.com/poll/etnc8sx4n8kpxizy)
 
-Some small issues to run through:
-- Issue #192 -- updates on Ribes (Lizzie, Cat)
-- Issue #191 -- updates on Picea (Dan, Lizzie)
-- Issue #185 -- BRMS diffs (Ailene)
 
 More issues:
 - Impute updates
