@@ -1,9 +1,9 @@
 # Welcome to the ospree wiki!
 
-_Some small issues that are hung up for now ... _
-_- Issue #192 -- updates on Ribes (Lizzie, Cat)_
-_- Issue #191 -- updates on Picea (Dan, Lizzie)_
-_- Issue #185 -- BRMS diffs (Ailene)_
+Some small issues that are hung up for now ... 
+- Issue #192 -- updates on Ribes (Lizzie, Cat)___
+- Issue #191 -- updates on Picea (Dan, Lizzie)
+- Issue #185 -- BRMS diffs (Ailene)
 
 **At our next meeting (10 October 2018) ...**
 - Scheduling! Retreat is scheduled! Who is coming so I can book appropriate number of beds (Darwin, Nacho?)
