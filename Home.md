@@ -4,9 +4,21 @@ Some small issues that are hung up for now ...
 - Issue #192 -- updates on Ribes (Lizzie, Cat)___
 - Issue #191 -- updates on Picea (Dan, Lizzie)
 - Issue #185 -- BRMS diffs (Ailene)
+- OSPREE t-shirt updates
 
-**At our next meeting (10 October 2018) ...**
-- Scheduling! Retreat is scheduled! Who is coming so I can book appropriate number of beds (Darwin, Nacho?)
+**At our next meeting (24 October 2018) ...**
+Issues:
+- bbleadin.R discussion and related issues (#217, #218, #219 ... also we have two files called speciesxomplex.R)
+- Check the data updates (#201) ... and try to run through ALL related issues 
+- Photoperiod paper update (#193)
+- Limitingcues figures updates
+- Latitude model updates?
+- Other updates?
+- Next steps/topics for OSPREE (#195 todo list review)
+
+
+**At our meeting (10 October 2018) ...**
+- Scheduling! Retreat is scheduled! Who is coming so I can book appropriate number of beds
 - Welcome Deirdre and Darwin to OSPREE!
 - Do we need OSPREE t-shirts?! (Dan? Cat?)
 
