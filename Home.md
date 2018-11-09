@@ -5,6 +5,8 @@ Some small issues that are hung up for now ...
 - Issue #191 -- updates on Picea (Dan, Lizzie)
 - Issue #185 -- BRMS diffs (Ailene)
 - OSPREE t-shirt updates
+**At our next meeting (21 November 2018) ...**
+- Photoperiod manuscript feedback
 
 **At our next meeting (24 October 2018) ...**
 Issues:
