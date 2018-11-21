@@ -11,4 +11,4 @@ To do:
 - Transport to and from transit for out-of-towners
 - Getting into UBC from Judy's for Dan and Cat
 
-* A note on Whistle: I in no way guarantee it's very skiable (it's been a warm fall). Check out conditions [here](https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx)
+* A note on Whistler: I in no way guarantee it's very skiable (it's been a warm fall). Check out conditions [here](https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx)
