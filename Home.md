@@ -15,6 +15,7 @@ Some small issues that are hung up for now ...
 
 
 **At our meeting (24 October 2018) ...**
+
 Issues:
 - bbleadin.R discussion and related issues (#217, #218, #219 ... also we have two files called speciesxomplex.R)
 - Check the data updates (#201) ... and try to run through ALL related issues 
