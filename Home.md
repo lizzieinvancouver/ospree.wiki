@@ -5,10 +5,16 @@ Some small issues that are hung up for now ...
 - Issue #191 -- updates on Picea (Dan, Lizzie)
 - Issue #185 -- BRMS diffs (Ailene)
 - OSPREE t-shirt updates
-**At our next meeting (21 November 2018) ...**
-- Photoperiod manuscript feedback
 
-**At our next meeting (24 October 2018) ...**
+**At our next meeting (21 November 2018) ...**
+- Photoperiod manuscript feedback overview
+- Model updates and next steps
+- Issues run through
+- OSPREE t-shirt updates
+- Retreat logistics
+
+
+**At our meeting (24 October 2018) ...**
 Issues:
 - bbleadin.R discussion and related issues (#217, #218, #219 ... also we have two files called speciesxomplex.R)
 - Check the data updates (#201) ... and try to run through ALL related issues 
