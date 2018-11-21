@@ -6,8 +6,6 @@ What to do next:
 * Add any items we need to do to the schedule: [Schedule link here](https://docs.google.com/document/d/141P4OuaJVNGPjPU1AS7M5uHJxnAanLXv29cm1LtcgUc/edit?usp=sharing)
 * Read [Chesson 2000 Annual Review](https://www.annualreviews.org/doi/10.1146/annurev.ecolsys.31.1.343)
 * Review the issues and wrap up any you can!
-
-
 * A note on Whistler: I in no way guarantee it's very skiable (it's been a warm fall). Check out conditions [here](https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx)
 
 To do:
