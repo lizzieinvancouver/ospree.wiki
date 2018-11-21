@@ -2,7 +2,7 @@
 
 What to do next:
 * Thanks to Dan for organizing Whistler food! Help him out and email your food restrictions or offer to cook a dinner. 
-* Arriving from out of town? Please add your travel info [here](https://docs.google.com/document/d/1zq5Dth50g9AgyJn7PRt2vU7Rbc3IIzhhomoeOmWhtT0/edit?usp=sharing)
+* Arriving from out of town (remember your passport)? Please add your travel info [here](https://docs.google.com/document/d/1zq5Dth50g9AgyJn7PRt2vU7Rbc3IIzhhomoeOmWhtT0/edit?usp=sharing)
 * Add any items we need to do to the schedule: [Schedule link here](https://docs.google.com/document/d/141P4OuaJVNGPjPU1AS7M5uHJxnAanLXv29cm1LtcgUc/edit?usp=sharing)
 * Read [Chesson 2000 Annual Review](https://www.annualreviews.org/doi/10.1146/annurev.ecolsys.31.1.343)
 
