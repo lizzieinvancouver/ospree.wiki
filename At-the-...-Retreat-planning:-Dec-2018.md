@@ -1,5 +1,7 @@
 # It's the 2018 OSPREE Winter Retreat!
 
+## I have added the BRC room numbers and access code to the schedule doc
+
 What to do next:
 * Thanks to Dan for organizing Whistler food! Help him out and email your food restrictions or offer to cook a dinner. 
 * Arriving from out of town (remember your passport)? Please add your travel info [here](https://docs.google.com/document/d/1zq5Dth50g9AgyJn7PRt2vU7Rbc3IIzhhomoeOmWhtT0/edit?usp=sharing)
