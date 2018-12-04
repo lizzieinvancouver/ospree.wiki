@@ -27,3 +27,4 @@ he says there is variation in budset by provenance . budset is under stronger ge
 
 budbreak is very heritable. no strong latitudinal gradients but there are heritable differences in budbreak. his lab has had some genes assocaited with budbreak- but hes not sure he believes them. mid latitude genotypes might need more chiling than far northern or far southern genotpyes. cytocknin receptor!
 photoperiod is involved in budbrak, leaf senescence, and budset. it doesn't work the same for each phase- different critical daylengths, for example. 
+optimum chilg must vary by species. 
