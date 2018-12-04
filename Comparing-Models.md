@@ -6,7 +6,7 @@ OSPREE Retreat 4 December 2018
 
 Observations we made about the model output:
 
-1. Study models have lower photoperiod estimates
+1. Study models are no good! (wandering chains)
 2. Sigma for cues goes down with study added
 3. Interactions are not what we expect (especially for forcing by photoperiod)
 4. Different distributions do not yield dramatically different estimates for cues (so we think normal is fine)
