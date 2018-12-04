@@ -6,18 +6,18 @@ OSPREE Retreat 4 December 2018
 
 Observations we made about the model output:
 
-1.  Study models have lower photoperiod estimates (and other
-2.     Sigma for cues goes down with study added
-3.     interactions are not what we expect (especially for forcing by photoperiod)
-4.     Different distributions do not yield dramatically different estimates for cues (so we think normal is fine)
-5.     when we include experimental photoperiod only, estimates for photoperiod change (compared with natural photoperiod)
-6.     The interaction terms seem to be unstable- we think we may not want to include them
+1. Study models have lower photoperiod estimates
+2. Sigma for cues goes down with study added
+3. Interactions are not what we expect (especially for forcing by photoperiod)
+4. Different distributions do not yield dramatically different estimates for cues (so we think normal is fine)
+5. when we include experimental photoperiod only, estimates for photoperiod change (compared with natural photoperiod)
+6. The interaction terms seem to be unstable- we think we may not want to include them
 
 Tasks related to models:
 
 1. Look at chains for all models with study (mu, a, species, alpha)
-2.     Look at forcing by photoperiod interactions in OSPREE papers (are they additive?)
-3.     Finish running nacho's models
-4.     Distributions: we want to move forward with: negative binomial, truncated normal, and normal
-5.     Fit models with just Fagus and Betula with interactions
+2. Look at forcing by photoperiod interactions in OSPREE papers (are they additive?)
+3. Finish running nacho's models
+4. Distributions: we want to move forward with: negative binomial, truncated normal, and normal
+5. Fit models with just Fagus and Betula with interactions
 
