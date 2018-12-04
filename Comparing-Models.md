@@ -19,5 +19,5 @@ Tasks related to models:
 2. Look at forcing by photoperiod interactions in OSPREE papers (are they additive?)
 3. Finish running nacho's models
 4. Distributions: we want to move forward with: negative binomial, truncated normal, and normal
-5. Fit models with just Fagus and Betula with interactions
+5. Fit models with just Fagus and Betula with interactions- Lizzie, Dan, and Ailene did this. estimates had very large error for f, c, and p; interactions were negative. 
 
