@@ -8,8 +8,8 @@ Some small issues that are hung up for now ...
 
 ## At the retreat (4-9 December)
 ### Day 1 (Tuesday) 
-* We made some progress on the main models
-* We met with Rob about photoperiod
+* [We made some progress on the main models](https://github.com/lizzieinvancouver/ospree/wiki/Comparing-Models)
+* [We met with Rob about photoperiod](https://github.com/lizzieinvancouver/ospree/wiki/Questions-for-Rob-Guy)
 * We will push forward on a couple new projects now: ranges and traits, and keep going on latitude models
 
 ### Day 2 (Wednesday)
