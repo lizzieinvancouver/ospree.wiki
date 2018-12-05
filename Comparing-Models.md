@@ -46,3 +46,4 @@ To do:
 4. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
 5. Fit models with exp vs nonexp chilling- Ailene
 6. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
+7. Read photoperiod paper
