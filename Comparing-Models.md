@@ -48,5 +48,8 @@ To do:
 
 Other (nonmodelling tasks) to do:
 1. Read photoperiod paper- ALL
-2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-May for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.- Nacho will do this.
+2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-May for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.- Nacho
+3. Add data from Flynn paper for the phylogeny- 
+4. Ask jonathan about the phylogeny- Lizzie
+5. Think about what studies to include in the phyogeny- ALL
 
