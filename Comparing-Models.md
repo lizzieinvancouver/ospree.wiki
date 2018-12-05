@@ -24,4 +24,4 @@ Tasks related to models:
 Take-home messages:
 1. We will not include study in the model (models are not able to estimate this parameter consistently). This likely means that our models will be over-estimating the error around forcing, chilling, and photoperiod.
 2. We will not include interactions in the models.
-3. We need to decide which subset of data we want to use (all chilling, forcing, photoperiod? just exp? exp and ramped?)
+3. We need to decide which subset of data we want to use (all chilling, forcing, photoperiod? just exp? exp and ramped? all species? no crops?)
