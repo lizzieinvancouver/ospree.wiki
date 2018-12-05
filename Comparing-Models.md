@@ -15,13 +15,32 @@ Observations we made about the model output:
 
 Tasks related to models:
 
-1. Look at chains for all models with study (mu, a, species, alpha)
-2. Look at forcing by photoperiod interactions in OSPREE papers (are they additive?)
+1. Look at chains for all models with study (mu, a, species, alpha)- done they are wandering a lot
+2. Look at forcing by photoperiod interactions in OSPREE papers (are they additive?)- we don't need to do this anymore since we're not including interactions in our models
 3. Finish running nacho's models
-4. Distributions: we want to move forward with: negative binomial, truncated normal, and normal
-5. Fit models with just Fagus and Betula with interactions- Lizzie, Dan, and Ailene did this. estimates had very large error for f, c, and p; interactions were negative. 
+4. Distributions: we want to move forward with: negative binomial, truncated normal, and normal- we have decided to stick with normal
+5. Fit models with just Fagus and Betula with interactions- done- Lizzie, Dan, and Ailene did this. estimates had very large error for f, c, and p; interactions were negative. 
 
 Take-home messages:
 1. We will not include study in the model (models are not able to estimate this parameter consistently). This likely means that our models will be over-estimating the error around forcing, chilling, and photoperiod.
 2. We will not include interactions in the models.
 3. We need to decide which subset of data we want to use (all chilling, forcing, photoperiod? just exp? exp and ramped? all species? no crops?)
+Note: we have not included this particular combination of species in our previous model runs.
+
+**5 December 2018**
+We decided to move forward with the normal distribution because we think the negative numbers are biologically meaningful. (Cat fit the truncated normal distribution. It had a stronger chilling effect than the normal distribution.)
+
+_Species data:_ we decide that we want to:
+1. Combine species such that each complex has more than 1 studies (throwing out genera that have only one study). this is important because we are not able to include study as a random effect. 
+2. We do not want to include crops (including Ribes). This we will throw out Ribes, Malus, Actinidea, and Vitis. 
+
+_Treatment data (c,f,p):_ Things that we noticed:
+1. Removing ramped data increases effects sizes of c,f and especially p (because it is a lower effect to start with). 
+2. we need to compare experimental vs nonexperimental chilling
+3. 
+
+To do:
+1. Fit models with new species complex (no crops, without one cue restriction)
+2. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment
+3. Fit models with exp vs nonexp chilling
+4. Weinberger
