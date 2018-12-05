@@ -49,3 +49,5 @@ To do:
 
 Other (nonmodelling tasks) to do:
 1. Read photoperiod paper- ALL
+2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-MAy for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.
+
