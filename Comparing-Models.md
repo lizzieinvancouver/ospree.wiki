@@ -21,3 +21,7 @@ Tasks related to models:
 4. Distributions: we want to move forward with: negative binomial, truncated normal, and normal
 5. Fit models with just Fagus and Betula with interactions- Lizzie, Dan, and Ailene did this. estimates had very large error for f, c, and p; interactions were negative. 
 
+Take-home messages:
+1. We will not include study in the model (models are not able to estimate this parameter consistently). This likely means that our models will be over-estimating the error around forcing, chilling, and photoperiod.
+2. We will not include interactions in the models.
+3. We need to decide which subset of data we want to use (all chilling, forcing, photoperiod? just exp? exp and ramped?)
