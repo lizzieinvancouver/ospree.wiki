@@ -37,7 +37,6 @@ _Species data:_ we decide that we want to:
 _Treatment data (c,f,p):_ Things that we noticed:
 1. Removing ramped data increases effects sizes of c,f and especially p (because it is a lower effect to start with). 
 2. we need to compare experimental vs nonexperimental chilling
-3. 
 
 To do:
 1. Fix species complex to move Ribes to crop species- Cat
@@ -49,5 +48,5 @@ To do:
 
 Other (nonmodelling tasks) to do:
 1. Read photoperiod paper- ALL
-2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-MAy for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.
+2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-May for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.- Nacho will do this.
 
