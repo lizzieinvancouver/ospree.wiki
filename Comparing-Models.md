@@ -40,7 +40,8 @@ _Treatment data (c,f,p):_ Things that we noticed:
 3. 
 
 To do:
-1. Fit models with new species complex (no crops, without one cue restriction)
-2. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment
-3. Fit models with exp vs nonexp chilling
-4. Weinberger
+1. Fix species complex to move Ribes to crop species- Cat
+2. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
+2. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
+3. Fit models with exp vs nonexp chilling- Ailene
+4. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
