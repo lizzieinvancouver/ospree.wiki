@@ -43,7 +43,7 @@ To do:
 2. Clean up bb_stan_leadin- ALL
 3. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
 4. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
-5. Fit models with exp vs nonexp chilling- Ailene
+5. Fit models with exp vs nonexp chilling, as well as comparing  chill (utah) vs. chill.port (chill portions)- Ailene
 6. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
 
 Other (nonmodelling tasks) to do:
@@ -52,4 +52,4 @@ Other (nonmodelling tasks) to do:
 3. Add data from Flynn paper for the phylogeny- 
 4. Ask jonathan about the phylogeny- Lizzie
 5. Think about what studies to include in the phyogeny- ALL
-
+6. We could at some point add back in the rows removed by other.treats in bbstandleadin
