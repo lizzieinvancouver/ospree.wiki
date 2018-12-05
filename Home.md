@@ -6,7 +6,25 @@ Some small issues that are hung up for now ...
 - Issue #185 -- BRMS diffs (Ailene)
 - OSPREE t-shirt updates
 
-**At our next meeting (21 November 2018) ...**
+## At the retreat (4-9 December)
+### Day 1 (Tuesday) 
+* We made some progress on the main models
+* We met with Rob about photoperiod
+* We will push forward on a couple new projects now: ranges and traits, and keep going on latitude models
+
+### Day 2 (Wednesday)
+**Morning meeting**
+* Start with the models and types of designs (exp vs. ramped vs. all) ... Let's start by thinking through photo ... Can we dummy variable exp vs. ramped vs. all types (or will this have issues since most species have only one of these types and we must nest species within EACH type not across types)? If we cannot do that should we present — say — two models: one with exp only and one with all? 
+* Next, think on force and chill....
+* Discuss phylogeny and next steps
+* Clean bbstanleadin.R
+
+**Afternoon or later**
+* Read photoperiod paper
+* Run through issues again
+* Grocery plan
+
+**At our meeting (21 November 2018) ...**
 - Photoperiod manuscript feedback overview
 - Model updates and next steps
 - Issues run through
