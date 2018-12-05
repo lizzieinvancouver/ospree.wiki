@@ -44,6 +44,7 @@ To do:
 3. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
 4. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
 5. Fit models with exp vs nonexp chilling, as well as comparing  chill (utah) vs. chill.port (chill portions)- Ailene
+(Add code to make different chilling datasets to bbstanleadin)
 6. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
 
 Other (nonmodelling tasks) to do:
