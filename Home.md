@@ -20,9 +20,16 @@ Some small issues that are hung up for now ...
 * Clean bbstanleadin.R
 * Made some phylogeny decisions ... we will use all species from studies that manipulated forcing and photo (both cues manipulated within the same study) and include Dan Flynn's data
 
-**Afternoon or later**
+### Day 3 (Thursday)
+**Morning meeting**
+
+* Updates on the models from yesterday
 * Read photoperiod paper
+* Limiting cues
 * Run through issues again
+
+
+* Before noon ....
 * Grocery plan
 
 ## Previous meetings
