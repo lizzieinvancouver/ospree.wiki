@@ -36,15 +36,14 @@ _Species data:_ we decide that we want to:
 
 _Treatment data (c,f,p):_ Things that we noticed:
 1. Removing ramped data increases effects sizes of c,f and especially p (because it is a lower effect to start with). 
-2. we need to compare experimental vs nonexperimental chilling
+2. we need to compare experimental vs nonexperimental chilling ... we did this, Fit models with exp vs nonexp chilling, as well as comparing  chill (utah) vs. chill.port (chill portions)- and found we do not have enough data for comparisons (3 species have exp chilling and only 7-9 studies, and the models fit poorly ... divergent transitions and nonsensical results0
 
 To do:
-1. Fix species complex to move Ribes to crop species- Cat
+
 2. Clean up bb_stan_leadin- ALL
 3. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
 4. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
-5. Fit models with exp vs nonexp chilling, as well as comparing  chill (utah) vs. chill.port (chill portions)- Ailene
-(Add code to make different chilling datasets to bbstanleadin)
+5. 
 6. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
 
 Other (nonmodelling tasks) to do:
