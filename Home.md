@@ -18,6 +18,7 @@ Some small issues that are hung up for now ...
 * Next, think on force and chill....
 * Discuss phylogeny and next steps
 * Clean bbstanleadin.R
+* Made some phylogeny decisions ... we will use all species from studies that manipulated forcing and photo (both cues manipulated within the same study) and include Dan Flynn's data
 
 **Afternoon or later**
 * Read photoperiod paper
