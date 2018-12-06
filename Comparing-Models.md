@@ -40,16 +40,14 @@ _Treatment data (c,f,p):_ Things that we noticed:
 
 To do:
 
-2. Clean up bb_stan_leadin- ALL
-3. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
-4. Find studies that manipulate forcing and photoperiod during day and night (to explore impacts of covarying temp and photoperiod treatment)- Cat
-5. 
-6. Add flag for Weinberger method (and eventually add Weinberger model)- Dan
+1. Fit main models with new species complex (no crops, without one cue restriction)- Lizzie
+2. Find studies that manipulate photoperiod and have constant forcing and look at species overlap with day/night+photo studies- Cat
+3. Run models for Weinberger method: y ~ a(sp) + f(sp) + p(sp) + c(sp) + W + f(sp)*W + p(sp)*W + c(sp)*W - Dan
 
-Other (nonmodelling tasks) to do:
+Other (non-modelling tasks) to do:
 1. Read photoperiod paper- ALL
-2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-May for each gridcull. We will calculate mean and standard deviation of chilling and forcing across the range for species.- Nacho
+2. For range papers: we need to pull range-wide daily climate data to calculate chilling from October-March for each gridcell within the range and forcing for March-May for each gridcell. We will calculate mean and standard deviation of chilling and forcing across the range for species.- Nacho
 3. Add data from Flynn paper for the phylogeny- 
 4. Ask jonathan about the phylogeny- Lizzie
-5. Think about what studies to include in the phyogeny- ALL
+5. Think about what studies to include in the phylogeny- ALL
 6. We could at some point add back in the rows removed by other.treats in bbstandleadin
