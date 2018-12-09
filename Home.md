@@ -1,36 +1,40 @@
 # Welcome to the ospree wiki!
 
-Some small issues that are hung up for now ... 
-- Issue #192 -- updates on Ribes (Lizzie, Cat)___
-- Issue #191 -- updates on Picea (Dan, Lizzie)
-- Issue #185 -- BRMS diffs (Ailene)
-- OSPREE t-shirt updates
-
 ## At the retreat (4-9 December)
+
+
+### Day 6 (Sunday) 
+* Updates on chilling from Ailene
+* Updates on Weinberger from Dan, Ailene, Lizzie: Next steps are ...
+* Updates on latitude model from Cat: Next steps are ...
+* Updates on budburst models from Lizzie: Next steps are ...
+* Updates on ranges from Dan: Next steps are ...
+* Updates on traits from Deirdre and Darwin: Next steps are ...
+* Updates on adding papers: Next steps are ...
+
+### Day 5 (Saturday was free day)
+
+### Day 3 (Thursday)
+* Updates on the models from yesterday
+* Read photoperiod paper: Really coming along, we discussed some improvements to box, to figures and to text.
+* Limiting cues: Lizzie will prep data for finalizing PEP 725 figure. 
+* Afternoon was reading Chesson 2000 over beers and settling in
+
+### Day 4 (Friday)
+* Nacho is using Zanne tree and making great progress. He realized we may want to fit each cue separately to estimate lambda usefully. We agreed he should try all four models (all three cues together and a model for each cue)
+* Worked on conceptual figure
+* Worked through the issues. We are really coming along!
+
+### Day 2 (Wednesday)
+**Morning meeting**
+* Start with the models and types of designs (exp vs. ramped vs. all) ... Let's start by thinking through photo ... Can we dummy variable exp vs. ramped vs. all types (or will this have issues since most species have only one of these types and we must nest species within EACH type not across types)? If we cannot do that should we present — say — two models: one with exp only and one with all? ... **We decided to just focus on exp and ramped!** We can present other models in supp as needed. 
+* Clean bbstanleadin.R (this was useful)
+* Made some phylogeny decisions ... we will use all species from studies that manipulated forcing and photo (both cues manipulated within the same study) and include Dan Flynn's data
+
 ### Day 1 (Tuesday) 
 * [We made some progress on the main models](https://github.com/lizzieinvancouver/ospree/wiki/Comparing-Models)
 * [We met with Rob about photoperiod](https://github.com/lizzieinvancouver/ospree/wiki/Questions-for-Rob-Guy)
 * We will push forward on a couple new projects now: ranges and traits, and keep going on latitude models
-
-### Day 2 (Wednesday)
-**Morning meeting**
-* Start with the models and types of designs (exp vs. ramped vs. all) ... Let's start by thinking through photo ... Can we dummy variable exp vs. ramped vs. all types (or will this have issues since most species have only one of these types and we must nest species within EACH type not across types)? If we cannot do that should we present — say — two models: one with exp only and one with all? 
-* Next, think on force and chill....
-* Discuss phylogeny and next steps
-* Clean bbstanleadin.R
-* Made some phylogeny decisions ... we will use all species from studies that manipulated forcing and photo (both cues manipulated within the same study) and include Dan Flynn's data
-
-### Day 3 (Thursday)
-**Morning meeting**
-
-* Updates on the models from yesterday
-* Read photoperiod paper
-* Limiting cues
-* Run through issues again
-
-
-* Before noon ....
-* Grocery plan
 
 ## Previous meetings
 
