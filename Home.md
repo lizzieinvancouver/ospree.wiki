@@ -1,5 +1,11 @@
 # Welcome to the ospree wiki!
 
+** At our meeting (12 December 2018) **
+* Nacho gave updates on range code, next steps are chilling.
+* Phylogeny: Lots of progress, next steps are to better understand what the model is doing.
+* Chilling is done! Moving onto models. 
+* Next steps sorted for: weinberger (plotting), latitude models (plotting), adding papers, traits, photo vs. force and main models (plotting). Did I hear plotting anyone?
+
 ## At the retreat (4-9 December)
 
 
