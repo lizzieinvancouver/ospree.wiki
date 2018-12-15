@@ -3,6 +3,7 @@
 **At our next meeting (X January 2019)**
 
 * Review the photoperiod [figure](https://github.com/lizzieinvancouver/ospree/issues/221#issuecomment-446564889)
+* Decide on next steps for issue #234 (papers).
 
 **At our meeting (12 December 2018)**
 * Nacho gave updates on range code, next steps are chilling.
