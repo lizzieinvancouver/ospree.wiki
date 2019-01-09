@@ -7,6 +7,7 @@
 * Discuss next steps for issue #234 (papers).
 * Updates on issue #233 (traits)
 * Species range updates? #197
+* Updates on PEP 725 (#238)
 * Latitude model #121
 * Review models and model plots briefly
 * Discuss approaches for forecasting chilling and forcing (issue [#242](https://github.com/lizzieinvancouver/ospree/issues/242))
