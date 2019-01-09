@@ -1,10 +1,15 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (X January 2019)**
+**At our next meeting (9 January 2019)**
 
 * Review the photoperiod [figure](https://github.com/lizzieinvancouver/ospree/issues/221#issuecomment-446564889) located [here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/photoperiod/figures/photocondiag6.pdf)
-* Decide on next steps for issue #234 (papers).
+* Discuss next steps for issue #234 (papers).
+* Updates on issue #233 (traits)
+* Species range updates? #197
+* Latitude model #121
+* Review models and model plots briefly
 * Discuss approaches for forecasting chilling and forcing (issue [#242](https://github.com/lizzieinvancouver/ospree/issues/242))
+* Anything else?
 
 **At our meeting (12 December 2018)**
 * Nacho gave updates on range code, next steps are chilling.
