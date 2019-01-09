@@ -2,6 +2,7 @@
 
 **At our next meeting (9 January 2019)**
 
+* Housekeeping on lab meeting ... 
 * Review the photoperiod [figure](https://github.com/lizzieinvancouver/ospree/issues/221#issuecomment-446564889) located [here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/photoperiod/figures/photocondiag6.pdf)
 * Discuss next steps for issue #234 (papers).
 * Updates on issue #233 (traits)
