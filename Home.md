@@ -4,7 +4,7 @@
 
 * Review the photoperiod [figure](https://github.com/lizzieinvancouver/ospree/issues/221#issuecomment-446564889) located [here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/photoperiod/figures/photocondiag6.pdf)
 * Decide on next steps for issue #234 (papers).
-* Discuss approaches for forecasting chilling and forcing (issue [242](https://github.com/lizzieinvancouver/ospree/issues/242)
+* Discuss approaches for forecasting chilling and forcing (issue [#242](https://github.com/lizzieinvancouver/ospree/issues/242))
 
 **At our meeting (12 December 2018)**
 * Nacho gave updates on range code, next steps are chilling.
