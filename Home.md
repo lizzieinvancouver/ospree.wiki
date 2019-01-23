@@ -2,9 +2,9 @@
 
 **At our next meeting (23 January 2019)**
 
-* Traits! Deirdre and Darwin lead discussion
+* Traits! Deirdre and Darwin lead discussion: update traits wiki page, start with sensitivity then go to photo/chill and force. Get cold tolerance traits data ...
+* Updates on ranges (issue #197, Nacho is working on)
 * Updates on models and plots, round-robin
-* Updates on ranges
 * If time allows, run through issues!
 
 **At our meeting (9 January 2019)**
