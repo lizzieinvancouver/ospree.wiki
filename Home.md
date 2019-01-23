@@ -2,8 +2,10 @@
 
 **At our next meeting (23 January 2019)**
 
-* Traits
-
+* Traits! Deirdre and Darwin lead discussion
+* Updates on models and plots, round-robin
+* Updates on ranges
+* If time allows, run through issues!
 
 **At our meeting (9 January 2019)**
 
