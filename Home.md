@@ -1,6 +1,10 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (23 January 2019)**
+**At our next meeting (XX February 2019)**
+
+- Issue #235 (photoperiod by Lizzie)
+
+**At our meeting (23 January 2019)**
 
 * Traits! Deirdre and Darwin lead discussion: update traits wiki page, start with sensitivity then go to photo/chill and force. Get cold tolerance traits data ...
 * Updates on ranges (issue #197, Nacho is working on)
