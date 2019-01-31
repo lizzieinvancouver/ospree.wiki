@@ -1,4 +1,4 @@
-#**Traits**
+#Traits
 
 _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
@@ -6,7 +6,7 @@ _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
 
 
-# To do:
+## To do:
 
 1. Think about specific hypothesis for species responses
 	a. Make a list of relevant traits 
@@ -16,7 +16,7 @@ _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 4. Think of potential figures 
 5. Make a list of key papers we should read
 
-# Potential figures
+## Potential figures
 
-# Papers we should read:
+## Papers we should read:
 
