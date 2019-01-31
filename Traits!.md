@@ -1,7 +1,7 @@
 
 _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
-##How do functional traits relate to phenological responses under variable climate conditions? 
+How do functional traits relate to phenological responses under variable climate conditions? 
 
 
 
