@@ -1,4 +1,3 @@
-#Traits
 
 _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
