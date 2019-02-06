@@ -3,7 +3,7 @@ _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
 # How do functional traits relate to phenological responses under variable climate conditions? 
 
-Global climate change has altered the phenology and the selective pressures experienced by plant species world wide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate a specie’s ability to shift their temporal niche. Advances in budburst date for example may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be faster growing, but posses traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these key climate factors with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
+Global climate change has altered the phenology and the selective pressures experienced by plant species worldwide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate a species' ability to shift their temporal niche. Advances in budburst date, for example, may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be faster growing but possess traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these key climate factors with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
 
 ## To do:
 
@@ -18,4 +18,12 @@ Global climate change has altered the phenology and the selective pressures expe
 ## Potential figures
 
 ## Papers we should read:
+1.Sun, S. C. and Frelich, L. E. (2011). Flowering phenology and height growth pattern are associated with maximum plant height, relative growth rate and stem tissue mass density in herbaceous grassland species. Journal of Ecology 99, 991-1000.
 
+2.Dorji, T., Totland, O., Moe, S. R., Hopping, K. A., Pan, J., and Klein, J. A. (2013). Plant functional traits mediate reproductive phenology and success in response to experimental warming and snow addition in Tibet. Global Change Biology 19, 459-472.
+
+3.McKown, A. D., Guy, R. D., Azam, M. S., Drewes, E. C., and Quamme, L. K. (2013). Seasonality and phenology alter functional leaf traits. Oecologia 172, 653-665.
+
+4.Perez-Harguindeguy, N., Diaz, S., Garnier, E., Lavorel, S., Poorter, H., Jaureguiberry, P., BretHarte, M. S., Cornwell, W. K., Craine, J. M., Gurvich, D. E., et al. (2013). New handbook for standardised measurement of plant functional traits worldwide. Australian Journal of Botany 61 167-234.
+
+5.Chave, J., Coomes, D., Jansen, S., Lewis, S. L., Swenson, N. G., and Zanne, A. E. (2009). Towards a worldwide wood economics spectrum. Ecology Letters 12, 351-366.
