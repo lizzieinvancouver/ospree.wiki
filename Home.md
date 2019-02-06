@@ -1,8 +1,16 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (XX February 2019)**
+**At our next meeting (6 February 2019)**
 
+- Updates not on this list?
+- Limiting cues paper work 
+- Range work (#197)
+- Cold tolerance data update (#244)
+- Weinberger updates (#126)
+- Latitude model 
 - Issue #235 (photoperiod by Lizzie)
+- Chilling and forcing from PEP data (#238)
+- Model plotting updates
 
 **At our meeting (23 January 2019)**
 
