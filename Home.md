@@ -2,7 +2,7 @@
 
 **At our next meeting (27 February 2019)**
 
-- Review traits progress! [https://github.com/lizzieinvancouver/ospree/wiki/Traits!]((link here))
+- Review traits progress! [https://github.com/lizzieinvancouver/ospree/wiki/Traits!](link here)
 
 **At our next meeting (6 February 2019)**
 
