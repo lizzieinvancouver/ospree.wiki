@@ -3,6 +3,14 @@
 **At our next meeting (27 February 2019)**
 
 - Review traits progress! [link here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
+- Updates on papers! Photoperiod, limiting cues, budburst
+
+Issues:
+- Issue #235: I think could wrap up if Ailene would track down answers ....
+- Issue #247: PEP data
+- Issue #244: Cold tolerance -- can someone transcribe the data (incl. metadata and ref issue)? Then we can close.
+- New issue: Help on treatments that could test interactions.
+- If time allows ... review other issues.
 
 **At our next meeting (6 February 2019)**
 
