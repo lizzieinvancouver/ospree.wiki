@@ -16,6 +16,7 @@ Global climate change has altered the phenology and the selective pressures expe
 5. Make a list of key papers we should read
 
 ## Potential figures
+1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
 
 ## Papers we should read:
 1.Sun, S. C. and Frelich, L. E. (2011). Flowering phenology and height growth pattern are associated with maximum plant height, relative growth rate and stem tissue mass density in herbaceous grassland species. Journal of Ecology 99, 991-1000.
@@ -27,3 +28,5 @@ Global climate change has altered the phenology and the selective pressures expe
 4.Perez-Harguindeguy, N., Diaz, S., Garnier, E., Lavorel, S., Poorter, H., Jaureguiberry, P., BretHarte, M. S., Cornwell, W. K., Craine, J. M., Gurvich, D. E., et al. (2013). New handbook for standardised measurement of plant functional traits worldwide. Australian Journal of Botany 61 167-234.
 
 5.Chave, J., Coomes, D., Jansen, S., Lewis, S. L., Swenson, N. G., and Zanne, A. E. (2009). Towards a worldwide wood economics spectrum. Ecology Letters 12, 351-366.
+
+6. Wright, I. J., Westoby, M., Reich, P. B., Oleksyn, J., Ackerly, D. D., Baruch, Z., … Villar, R. (2004). The worldwide leaf economics spectrum. Nature, 428, 821–827. 
