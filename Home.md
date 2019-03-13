@@ -11,7 +11,7 @@
 
 - If time allows ... review other issues (though I doubt it).
 
-**At our next meeting (27 February 2019)**
+**At our meeting (27 February 2019)**
 
 - Review traits progress! [link here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
 - Updates on papers! Photoperiod, limiting cues, budburst
