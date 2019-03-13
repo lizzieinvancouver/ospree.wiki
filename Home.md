@@ -1,5 +1,16 @@
 # Welcome to the ospree wiki!
 
+**At our next meeting (12 March 2019)**
+
+- [Updates on bbpercent issue?](https://github.com/lizzieinvancouver/ospree/issues/248)
+- Bigger comments on photoperiod MS, or any comments that we should discuss (big or small)?
+- Divvy any tasks on budburst MS?
+- Updates on other issues? 
+- Any issues to close?
+- [Coding challenge!](https://github.com/lizzieinvancouver/ospree/issues/249)
+
+- If time allows ... review other issues (though I doubt it).
+
 **At our next meeting (27 February 2019)**
 
 - Review traits progress! [link here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
