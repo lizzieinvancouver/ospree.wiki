@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 
-**At our next meeting (12 March 2019)**
+**At our next meeting (13 March 2019)**
 
 - [Updates on bbpercent issue?](https://github.com/lizzieinvancouver/ospree/issues/248)
 - Bigger comments on photoperiod MS, or any comments that we should discuss (big or small)?
