@@ -24,4 +24,12 @@ On this wiki page I will provide a brief rundown on each of the three types of c
 
 Pretty sure they calculate the GDD and chill for a bunch of biome types, but did not search Supp for the numbers.
 
-I think their two phase model is based on this reference:[Murray MB, Cannell MGR, Smith RI (1989) ](https://www.jstor.org/stable/pdf/2404093.pdf) Date of Budburst of Fifteen Tree Species in Britain Following Climatic Warming. Journal of Applied Ecology 26: 693–700.
+I think their two phase model is based on this reference: [Murray MB, Cannell MGR, Smith RI (1989) ](https://www.jstor.org/stable/pdf/2404093.pdf) Date of Budburst of Fifteen Tree Species in Britain Following Climatic Warming. Journal of Applied Ecology 26: 693–700.
+
+Other potentially useful refs:
+Lang GA, Early JD, Martin GC, Darnell RL (1987) Endo-, para-, and ecodormancy: physiological terminology and classification for dormancy research. Horticultural Science 22(3): 371–377.
+
+Should check but I think below are studies showing chilling matters:
+1. Falusi M, Calamassi R (1990) Bud dormancy in beech (Fagus sylvatica L.). Effect of chilling and photoperiod on dormancy release of beech seedlings. Tree Physiology 6: 429–438.
+2. Heide OM (1993) Dormancy release in beech buds (Fagus sylvatica) requires both chilling and long days. Physiologia Plantarum 89: 187–191.
+3. Faust M, Erez A, Rowland LJ, Wang SY, Norman HA (1997) Bud Dormancy in Perennial Fruit Trees: Physiological Basis for Dormancy Induction, Mainte- nance, and Release. HortScience 32: 623–629.
