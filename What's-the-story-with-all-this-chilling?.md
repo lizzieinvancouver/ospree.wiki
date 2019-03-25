@@ -36,7 +36,7 @@ Should check but I think below are studies showing chilling matters:
 2. Heide OM (1993) Dormancy release in beech buds (Fagus sylvatica) requires both chilling and long days. Physiologia Plantarum 89: 187–191.
 3. Faust M, Erez A, Rowland LJ, Wang SY, Norman HA (1997) Bud Dormancy in Perennial Fruit Trees: Physiological Basis for Dormancy Induction, Mainte- nance, and Release. HortScience 32: 623–629.
 
-### Okie & Blackburn 2011
+### Okie & Blackburn 2011 (HortScience)
 Has a really good review of the literature to open, including:
 > Measures of chilling associated with the major horticultural dormancy models include the Weinberger ‘‘chill hours’’ (Weinberger, 1950a), the Utah weighted ‘‘chill units’’ (Anderson et al., 1986; Richardson et al., 1974), and the Dynamic Model ‘‘chilling portions’’ (Erez et al., 1990; Fishman et al., 1987). Other models have been proposed for use with forest trees (Hanninen and Kramer, 2007; Harrington et al., 2010; Linkosalo et al., 2006). ...
 > More recent studies with other crops have suggested that slightly higher and lower temperatures may also have some chilling effect (Harrington et al., 2010; Mahmood et al., 2000). The Utah chill models allow warm temperature to cause unlimited nega- tion of previous chilling, which is a problem in climates with extended warm spells in winter (Allan et al., 1995; Erez et al., 1979; Linsley-Noakes et al., 1995). The Dynamic Model avoids the negation issue by making accumulated chilling irreversible if subse- quent temperatures are cool. 
