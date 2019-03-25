@@ -19,5 +19,9 @@ On this wiki page I will provide a brief rundown on each of the three types of c
 **Take home: **Seems like chill portions is better (takes into account more things, Luedeling has shown it works better) than the other two. Utah is a runner-up and pretty good. We should ignore Chill hours. 
 
 ## Notes from reading papers in Spring 2019 
-### Fu et al. 2014, compares `one-phase' versus `two-phase' models: 
+### Fu et al. 2014, compares one-phase versus two-phase models: 
 > Moreover, the two-phase phenology model (NCD-GDD) did not perform better than the one-phase models in most vegetation types. Although it could simulate the interannual variations well for some vegetation types, it showed larger biases in the whole North Hemisphere. This result is consistent with other studies [11,59]. For example, Yuan et al. [11] analyzed the phenological characteristics of two dominant grass species for one-phase and two-phase models and also found better performance of the one- phase model. Leinonen and Kramer [33] also found that chilling was not important for good performance of models and proposed two explanations: first, with a boreal climate, winter temperatures are so low that the chilling requirement will always be fulfilled; second, the chilling requirement is observed to be lower for northern tree species and provenances compared to southern ones, i.e. relatively short exposure to low temperature is sufficient to break bud dormancy.
+
+Pretty sure they calculate the GDD and chill for a bunch of biome types, but did not search Supp for the numbers.
+
+I think their two phase model is based on this reference:[Murray MB, Cannell MGR, Smith RI (1989) ](https://www.jstor.org/stable/pdf/2404093.pdf) Date of Budburst of Fifteen Tree Species in Britain Following Climatic Warming. Journal of Applied Ecology 26: 693–700.
