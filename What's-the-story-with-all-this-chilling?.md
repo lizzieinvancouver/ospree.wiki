@@ -68,3 +68,12 @@ Doesn't really dive into the methods of calculating chilling much. It is more in
 
 Relevant References:
 1. Olsson, Cecilia & Jönsson, Anna. (2014). Process-based models not always better than empirical models for simulating budburst of Norway spruce and birch in Europe. Global Change Biology. 20. 10.1111/gcb.12593.  
+
+
+### Harrington, Gould, & St Claire 2010: Modeling the effects of winter environment on dormancy release of Douglas-fir
+I found this to be a pretty comprehensive and thoughtful paper. It does not directly compare chill portions to Utah chilling but instead does a literature review on Douglas Fir to determine optimal chilling thresholds and then designs experiments around these. 
+
+Things to note:
+1. They found that using hourly data is far more accurate than simply using daily data for recording chill units.
+2. Choosing the right start date for chilling can be important. They found if it was within one month, it didn't really affect the model fit, but larger shifts in start date could really change budburst predictions. 
+3. Chilling and forcing likely happen at the same time - especially in temperate zones.
