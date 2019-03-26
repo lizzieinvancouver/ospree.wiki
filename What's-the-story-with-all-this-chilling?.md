@@ -62,3 +62,9 @@ A few refs that look worth a look:
 
 1. Dennis, F.G., 2003. Problems in standardizing methods for evaluating the chilling requirements for the breaking of dormancy in buds of woody plants. Hortscience 38 (3), 347–350. [(see PDF here, and everyone doing a cutting expt should read!)](https://journals.ashs.org/hortsci/view/journals/hortsci/38/3/article-p347.pdf)
 1. Gariglio, N., Rossia, D.E.G., Mendow, M., Reig, C., Agusti, M., 2006. Effect of artificial chilling on the depth of endodormancy and vegetative and flower budbreak of peach and nectarine cultivars using excised shoots. Scientia Horticulturae 108 (4), 371–377.Lang, G.A., Early, J.D., Arroyave, N.J., Darnell, R.L., Martin, G.C., Stutte, G.W., 1985. Dormancy—toward a reduced, universal terminology. Hortscience 20 (5), 809– 812.
+
+### Darbyshire et al, 2016. An evaluation of the chill overlap model to predict flowering time in apple trees:
+Doesn't really dive into the methods of calculating chilling much. It is more interested in how we combine the effects of chilling with forcing. The sequential model uses a particular threshold for accumulated chilling and then switches to calculating forcing. Once the heat requirement is fulfilled then flowering is predicted to initiate. The chill overlap model requires an amount of chilling to be reached (~34 chill portions) and then begins a forcing sub-model. The Chill overlap model will then calculate chilling and forcing. With more chilling, less forcing is required for flowering to occur. The study found the chill overlap model to be better. They did not make much of a claim about choosing chill portions over anything else, they more just explained how chill portions worked. 
+
+Relevant References:
+1. Olsson, Cecilia & Jönsson, Anna. (2014). Process-based models not always better than empirical models for simulating budburst of Norway spruce and birch in Europe. Global Change Biology. 20. 10.1111/gcb.12593.  
