@@ -4,6 +4,10 @@ Small quick issues:
 - [data vs. input folders for traits](https://github.com/lizzieinvancouver/ospree/issues/254)
 - [PEP data usage](https://github.com/lizzieinvancouver/ospree/issues/247)
 - [Ranges](https://github.com/lizzieinvancouver/ospree/issues/250) 
+- Traits is progressing!
+- Discussed cue and chill review -- Ailene will adjust and pester when closed
+- Weinberger model plots
+- Latitude updates
 
 **At our meeting (13 March 2019)**
 
