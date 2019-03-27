@@ -4,6 +4,7 @@ Small quick issues:
 - [data vs. input folders for traits](https://github.com/lizzieinvancouver/ospree/issues/254)
 - [PEP data usage](https://github.com/lizzieinvancouver/ospree/issues/247)
 - [Ranges](https://github.com/lizzieinvancouver/ospree/issues/250) 
+
 **At our meeting (13 March 2019)**
 
 - [Updates on bbpercent issue?](https://github.com/lizzieinvancouver/ospree/issues/248)
