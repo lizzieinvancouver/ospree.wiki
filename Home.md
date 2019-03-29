@@ -1,7 +1,7 @@
 # Welcome to the ospree wiki!
 **At our next meeting (9 April 2019)**
 
-**Important: Please post issues and files** people need to review here before the meeting!
+**Important: Please post issues and files people need to review here before the meeting!**
 
 **At our meeting (27 March 2019)**
 
