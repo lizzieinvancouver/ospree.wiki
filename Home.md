@@ -2,7 +2,7 @@
 **At our next meeting (9 April 2019)**
 
 **Important: Please post issues and files people need to review here before the meeting!**
-
+- [Look at a plot of marginal effects using our chillport and utah models](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_4panels.pdf) (issue #242)
 **At our meeting (27 March 2019)**
 
 Small quick issues:
