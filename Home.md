@@ -2,7 +2,7 @@
 **At our next meeting (9 April 2019)**
 
 **Important: Please post issues and files people need to review here before the meeting!**
-- [Give Ailene feedback a plot of marginal effects using our chillport and utah models](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_4panels.pdf) (issue #242)- which version do we want in main vs sup (3d or 2d; utah vs chill)? A little explanation: the line for "forcing" is changing the forcing temperature, but keeping the chilling at its mean level; line for "chilling" is changing chilling temperature, keeping forcing at its mean level; "both" is altering both simulataneously. The 3d figure keeps photoperiod at 8 hrs.
+- [Give Ailene feedback a plot of marginal effects using our chillport and utah models](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_4panels.pdf) (issue #242). A little explanation: the line for "forcing" is changing the forcing temperature, but keeping the chilling at its mean level; line for "chilling" is changing chilling temperature, keeping forcing at its mean level; "both" is altering both simulataneously. The 3d figure keeps photoperiod at 8 hrs. Please come with answers to: 1) What are the main (1-3) messages you get from this figure? 2) Which version do we want in main vs sup (3d or 2d; utah vs chill)? 
 
 
 
