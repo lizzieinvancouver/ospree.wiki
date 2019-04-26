@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 **At our next meeting (26 April 2019)**
-- Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/issues/238)
+- Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_utahportsgddmat.pdf)
 
 
 
