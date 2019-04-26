@@ -1,7 +1,7 @@
 # Welcome to the ospree wiki!
 **At our next meeting (26 April 2019)**
 - OSPREE mini-retreats and main one in the fall!
-- Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_utahportsgddmat.pdf) and quick leafout [boxplot](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_loboxplot.pdf)
+- Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_multruns_utah%26ports.pdf) and quick leafout [boxplot](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_loboxplot.pdf)
 - [Map of BIEN data](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/traits/figures/map.pdf)
 - Discuss [cov(slopes, intercepts)](https://github.com/lizzieinvancouver/ospree/issues/253)
 - Discuss how to visualize variation in forecasts due to climate variations [across space](https://github.com/lizzieinvancouver/ospree/issues/246)
