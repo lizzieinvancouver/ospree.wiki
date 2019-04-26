@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 **At our next meeting (26 April 2019)**
-- Cat has new 
+- [PEP plots](https://github.com/lizzieinvancouver/ospree/issues/238)
 
 
 
