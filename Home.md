@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 **At our next meeting (26 April 2019)**
-- [PEP plots](https://github.com/lizzieinvancouver/ospree/issues/238)
+- Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/issues/238)
 
 
 
