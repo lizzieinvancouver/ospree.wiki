@@ -5,7 +5,8 @@
 - [Map of BIEN data](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/traits/figures/map.pdf)
 - Discuss [cov(slopes, intercepts)](https://github.com/lizzieinvancouver/ospree/issues/253)
 - Discuss how to visualize variation in forecasts due to climate variations [across space](https://github.com/lizzieinvancouver/ospree/issues/246)
-
+- Ailene gives brief update of photoperiod manuscript
+- Ailene gives brief update of main OSPREE manuscript
 
 **At our next meeting (9 April 2019)**
 
