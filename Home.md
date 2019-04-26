@@ -4,8 +4,7 @@
 - Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_utahportsgddmat.pdf) and quick leafout [boxplot](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_loboxplot.pdf)
 - [Map of BIEN data](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/traits/figures/map.pdf)
 - Discuss [cov(slopes, intercepts)](https://github.com/lizzieinvancouver/ospree/issues/253)
-- Discuss how to visualize variation in forecasts due to climate differences across space: [https://github.com/lizzieinvancouver/ospree/issues/246]
-
+- Discuss how to visualize variation in forecasts due to climate variations [across space](https://github.com/lizzieinvancouver/ospree/issues/246)
 **At our next meeting (9 April 2019)**
 
 **Important: Please post issues and files people need to review here before the meeting!**
