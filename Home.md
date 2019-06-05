@@ -1,7 +1,7 @@
 # Welcome to the ospree wiki!
 **At our next meeting (5 June 2019)**
 - Photoperiod ms- Question about figures (Ailene)
-
+- BB ms- New issues for everyone!
 **At our next meeting (26 April 2019)**
 - OSPREE mini-retreats and main one in the fall!
 - Cat has quick update on [PEP plots](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_multruns_portsgddmat.pdf) and quick leafout [boxplot](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/PEP_climate/figures/betpen_loboxplot.pdf)
