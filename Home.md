@@ -1,7 +1,25 @@
 # Welcome to the ospree wiki!
-**At our next meeting (5 June 2019)**
+**At our last meeting (5 June 2019)**
 - Photoperiod ms- Question about figures (Ailene)
 - BB ms- New issues for everyone!
+
+Here's a review of the meeting ...
+
+**No more git Desktop!** Please use git in Terminal (or in Rstudio, if you use RStudio please be sure it is set up so you have to click/choose to add each file).
+
+**OSPREE new data task ...** 
+Who does what, see issues # 234 and 268
+
+Mini-meeting... I will send out times! 
+*Please suggest preferred times for the Skype meeting!* (Dan requests after 11am PDTon the 27th; Best times for Nacho ... ideally before MADRID 8pm, up to 10pm is reasonable) 
+
+**Budburst MS notes and deadlines!:**
+- Issue #259 -- come up with better title ideas and email to Ailene, do not be limited by what is there now ... go wherever you want based on what you think the MS is about.
+- Various issues assigned to Cat, Dan, Dan F., Tim
+- **Nacho** Can you help with some maps and figures? See issues #261 and #262
+- PEP data issues (Cat and Ailene have a meeting setup tomorrow but please keep Lizzie in the loop)
+- Non-linearity (Lizzie and Dan)
+- Deadlines: Aim to have your tasks done by 12 June (Wednesday) so Ailene can send new draft on 18 June (Tuesday), comments by 25 June (Tuesday)
 
 
 
