@@ -9,17 +9,8 @@
 
 * Friday June 28: 9:30 AM Pacific Time: Everyone meets via google hangouts
 
-**Big goals for the retreat:** (See below for what needs to happen for us to meet these goals)
+**Big goals for the retreat:** 
 1) Submit main OSPREE bud burst paper
-2) Submit photoperiod paper
-3) Make some progress on limiting cues paper
-
-**The tasks that will get us there**
-1) Submit main OSPREE bud burst paper
--Letter to editor
--Figure 2
--Figure 3
--Figure 4
 2) Submit photoperiod paper
 3) Make some progress on limiting cues paper
 
