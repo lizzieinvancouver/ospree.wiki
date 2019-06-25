@@ -26,3 +26,6 @@
 4. Check all tables and figure- do they agree with what we say in the main text? Do we cite them in the best order?
 5. References: Are we missing anything important? Should we cut anything?
 6. Figure 3: 1 species only?
+7. Supplement: order of figures
+8. Supplement: Add more detail to methods
+9. 
