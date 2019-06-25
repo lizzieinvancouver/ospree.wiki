@@ -19,3 +19,10 @@
 2) Submit photoperiod paper
 3) Make some progress on limiting cues paper
 
+**Things to discuss and finish in BB paper (add to this list!):**
+1. Friendly review from Sarah Elmendorf: 3d figures
+2. Credible intervals in figures and tables
+3. Figure 1: new version ok?
+4. Check all tables and figure- do they agree with what we say in the main text? Do we cite them in the best order?
+5. References: Are we missing anything important? Should we cut anything?
+6. Figure 3: 1 species only?
