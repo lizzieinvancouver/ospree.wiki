@@ -22,8 +22,8 @@
 **Things to discuss and finish in BB paper (add to this list!):**
 1. Friendly review from Sarah Elmendorf: 3d figures
 2. Credible intervals in figures and tables
-3. Figure 1: new version ok?
-4. Figure 3: 1 species only?
+3. Figure 2: [new version ok?](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_utah_edited_withPEP.png)
+4. Figure 3: 1 species only? (e.g. [just fagsyl](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/forecasting/bbmod_3dplot_utah_fagsyl_obs_edited.pdf)) or discuss species differences in legend?
 5. Figure 4: supp? other changes? 
 6. Check all tables and figures- do they agree with what we say in the main text? Do we cite them in the best order?
 7. References: Are we missing anything important? Should we cut anything?
