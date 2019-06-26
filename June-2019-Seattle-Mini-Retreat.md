@@ -41,7 +41,7 @@ _We decided to show both species in the main text (i.e. keep the figure as it is
 14. OSPREE data publication! What we publish, when, where and authors.
 15. Decide on title
 16. PEP papers reading
-
+17. Supplement: criteria for inclusion in full OSPREE
 
 **Other things**
 1. New data 
