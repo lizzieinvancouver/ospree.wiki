@@ -39,3 +39,6 @@ Also- need to add more detail to the caption? (e.g. variation in implications by
 13. Use of 'OSPREE model' and such terms in ms ... when do we want/need to say model and OSPREE and when could we avoid it?
 14. OSPREE data publication! What we publish, when, where and authors.
 15. Decide on title
+16. PEP papers reading
+**Other things**
+1. New data 
