@@ -18,6 +18,8 @@
 1) Submit main OSPREE bud burst paper (or get as close as we can)
 2) Submit photoperiod paper (or get as close as we can)
 3) Make some progress on limiting cues paper
+4) Massive issues review -- make sure all BB paper issues are closed
+5) Start entering new data (hopefully)!
 
 **Things to discuss and finish in BB paper (add to this list!):**
 1. Friendly review from Sarah Elmendorf: 3d figures
