@@ -30,3 +30,5 @@
 8. Supplement: order of figures
 9. Supplement: Add more detail to methods
 10. Check for consistency: pre-warming and post-warming dates throughout supp and main text
+11. cover letters
+12. suggested reviewers
