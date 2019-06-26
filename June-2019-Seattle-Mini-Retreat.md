@@ -22,12 +22,13 @@
 5) Start entering new data (hopefully)!
 
 **Things to discuss and finish in BB paper (add to this list!):**
-1. Friendly review from Sarah Elmendorf: 3d figures
-2. Credible intervals in figures and tables
-3. Figure 2: [new version ok?](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_utah_edited_withPEP.png)
+1. Friendly review from Sarah Elmendorf: 3d figures- _we decided to keep them in the main text! will add other variants to the supplement to make more clear_
+2. Credible intervals in figures and tables- _tables should include 95 percent and 50 %; main text figures should only show 50%_
+3. Figure 2: [new version ok?](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_utah_edited_withPEP.png)- _we made a newer version of this using PEP data to estimate chilling_
 4. Figure 3: 1 species only? (e.g. [just fagsyl](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/forecasting/bbmod_3dplot_utah_fagsyl_obs_edited.pdf)) or discuss species differences in legend?
 Also- includes plots of chilling changes  in main ms or in supplement- as a table or as a figure?
-Also- need to add more detail to the caption? (e.g. variation in implications by species - not just site- and add lat/longs of the 2 or 4 sites shown
+Also- need to add more detail to the caption? (e.g. variation in implications by species - not just site- and add lat/longs of the 2 or 4 sites shown.
+We decided to show both species
 5. Figure 4: supp? other changes? 
 6. Check all tables and figures- do they agree with what we say in the main text? Do we cite them in the best order?
 7. References: Are we missing anything important? Should we cut anything?
@@ -40,5 +41,7 @@ Also- need to add more detail to the caption? (e.g. variation in implications by
 14. OSPREE data publication! What we publish, when, where and authors.
 15. Decide on title
 16. PEP papers reading
+
+
 **Other things**
 1. New data 
