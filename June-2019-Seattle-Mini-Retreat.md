@@ -15,8 +15,8 @@
 
 
 **Big goals for the retreat:** 
-1) Submit main OSPREE bud burst paper
-2) Submit photoperiod paper
+1) Submit main OSPREE bud burst paper (or get as close as we can)
+2) Submit photoperiod paper (or get as close as we can)
 3) Make some progress on limiting cues paper
 
 **Things to discuss and finish in BB paper (add to this list!):**
@@ -33,3 +33,5 @@ Also- includes plots of chilling changes  in main ms or in supplement- as a tabl
 10. Check for consistency: pre-warming and post-warming dates throughout supp and main text
 11. cover letters
 12. suggested reviewers
+13. Use of 'OSPREE model' and such terms in ms ... when do we want/need to say model and OSPREE and when could we avoid it?
+14. OSPREE data publication! What we publish, when, where and authors.
