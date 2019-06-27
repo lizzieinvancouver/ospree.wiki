@@ -15,11 +15,17 @@
 
 ## Agenda for Thursday meeting
 
-Stuff we need immediate help on:
-1) Nacho: Update main map (keep code for old map please !)
-2) Nacho and Dan: Non-linear models
-3) Chill unit conversion: Who did conversion of 240 units of chill to 10 days? Can someone work on it?
+**If you have time, please do this before the meeting:**
+All:
+a) Review the two abstracts, which do you prefer?
+b) Review the new ending.
 
+**If you are Nacho or Dan:**
+c) Nacho: Update main map (keep code for old map please !)
+d) Nacho and Dan: Non-linear models
+e) Chill unit conversion: Who did conversion of 240 units of chill to 10 days? Can someone work on it?
+
+**Discussion for tomorrow:**
 1) Decide on labels for mu_plots (and Cat fixes throughout)
 2) Update on 3D figures, they're staying. Express strong concerns now if you want.
 3) Figure 2: [new version ok?](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_utah_edited_withPEP.png)- _we made a newer version of this using PEP data to estimate chilling_
