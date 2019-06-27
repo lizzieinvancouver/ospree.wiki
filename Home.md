@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 
-It's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
+## It's late June and it's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
 
 **At our last meeting (5 June 2019)**
 - Photoperiod ms- Question about figures (Ailene)
