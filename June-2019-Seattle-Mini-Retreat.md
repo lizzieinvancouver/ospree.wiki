@@ -13,6 +13,23 @@
 * Friday June 28: 9:30 AM Pacific Time: Everyone meets via google hangouts
 (at Ailene's house)
 
+## Agenda for Thursday meeting
+
+Stuff we need immediate help on:
+1) Nacho: Update main map (keep code for old map please !)
+2) Nacho and Dan: Non-linear models
+3) Chill unit conversion: Who did conversion of 240 units of chill to 10 days? Can someone work on it?
+
+1) Decide on labels for mu_plots (and Cat fixes throughout)
+2) Update on 3D figures, they're staying. Express strong concerns now if you want.
+3) Figure 2: [new version ok?](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/bb_analysis/figures/bbmod_3dplot_utah_edited_withPEP.png)- _we made a newer version of this using PEP data to estimate chilling_
+4) allspp model as main underlying data! Update your figures based on this
+5) Decide on title
+6) Suggested reviewers
+6) OSPREE data publication! What we publish, when, where and authors.
+7) New data, who's what and where -- next steps!
+8) Issue review
+
 
 **Big goals for the retreat:** 
 1) Submit main OSPREE bud burst paper (or get as close as we can)
@@ -41,7 +58,7 @@ _We decided to show both species in the main text (i.e. keep the figure as it is
 14. OSPREE data publication! What we publish, when, where and authors.
 15. Decide on title
 16. PEP papers reading
-17. Supplement: criteria for inclusion in full OSPREE
+17. Supplement: criteria for inclusion in full OSPREE (see notes/earlywriting/budreview for this info)
 
 **Other things**
 1. New data 
