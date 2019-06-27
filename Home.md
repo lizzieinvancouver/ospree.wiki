@@ -1,7 +1,6 @@
 # Welcome to the ospree wiki!
-**At our next meeting:**
-- BB ms questions from Ailene: 1) Is this an accurate way to describe the use.expramptypes.fp==TRUE flag: ``The model we present in the main text uses Utah units for chilling and includes studies that experimentally manipulated forcing and photoperiod." 
 
+It's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
 
 **At our last meeting (5 June 2019)**
 - Photoperiod ms- Question about figures (Ailene)
