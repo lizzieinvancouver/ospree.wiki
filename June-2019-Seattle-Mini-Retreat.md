@@ -16,16 +16,12 @@
 ## Agenda for Thursday meeting
 
 **If you have time, please do this before the meeting:**
-All:
 
 1) Review the two abstracts, which do you prefer?
 2) Review the new ending.
-
-**If you are Nacho or Dan:**
-
-1) Nacho: Update main map (keep code for old map please !)
-2) Nacho and Dan: Non-linear models
-3) Chill unit conversion: Who did conversion of 240 units of chill to 10 days? Can someone work on it?
+3) Nacho: Update main map (keep code for old map please !)
+4) Nacho and Dan: Non-linear models
+5) Chill unit conversion: Who did conversion of 240 units of chill to 10 days? Can someone work on it?
 
 **Discussion for tomorrow:**
 1) Decide on labels for mu_plots (and Cat fixes throughout)
