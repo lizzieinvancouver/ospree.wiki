@@ -13,6 +13,17 @@
 * Friday June 28: 9:30 AM Pacific Time: Everyone meets via google hangouts
 (at Ailene's house)
 
+## Agenda for Friday meeting
+1) title vote
+2) non-linear model
+3) another discussion of 3D versus 2D figures ... (check out new supp)
+4) maps from Nacho
+5) new data prepping
+6) a third abstract ... and new ending
+7) talk about climate data issues for PEP sims (either fixed or we need help)
+8) weinberger or latitude models
+9) quick issues review
+
 ## Agenda for Thursday meeting
 
 **If you have time, please do this before the meeting:**
