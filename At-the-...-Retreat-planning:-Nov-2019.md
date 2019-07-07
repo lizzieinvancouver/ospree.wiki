@@ -3,7 +3,8 @@
 We'll meet on-campus in the Biodiversity Research Centre, Room 225 (Tony Sinclair room, reserved 09:00-18:00)
 
 **20 November (Wednesday)**
-Location for full day TBA announced but we'll probably spend part of it 
+Location for full day TBA announced but we'll probably spend part of it in the Biodiversity Research Centre, Room 225 (Tony Sinclair room, reserved 08:30-15:30)
+
 
 **20-23 November (Wednesday-Saturday)**
 We'll be in Sechelt! On the sunshine coast (some [info here](https://www.airbnb.ca/rooms/19366279)). 
