@@ -1,11 +1,11 @@
 ### Starts 19 November!
-**19 November (Tuesday) -- **
+**19 November (Tuesday)**
 We'll meet on-campus in the Biodiversity Research Centre, Room 225 (Tony Sinclair room, reserved 09:00-18:00)
 
-**20 November (Wednesday) -- **
+**20 November (Wednesday)**
 Location for full day TBA announced but we'll probably spend part of it 
 
-**20-23 November (Wednesday-Saturday) -- **
+**20-23 November (Wednesday-Saturday)**
 We'll be in Sechelt! On the sunshine coast (some [info here](https://www.airbnb.ca/rooms/19366279)). 
 
 ### Ends on 23 November (Saturday)
