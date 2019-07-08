@@ -14,6 +14,6 @@ Please ask them! Don't guess or assume, it usually doesn't work. Instead (if it'
 2. If the respvar of a study is `daystobudburst enter a 1` into the `response` column, and fill in the recorded time in the `response.time` column.
 
 ## Websites you might need
-* [ImajeJ to extract data](https://imagej.net/Welcome)
+* [ImageJ to extract data](https://imagej.net/Welcome)
 * [Way to calculate number of days between two dates](https://www.timeanddate.com/date/duration.html)
 * [Way to convert lat/long to decimal](https://andrew.hedges.name/experiments/convert_lat_long/)
