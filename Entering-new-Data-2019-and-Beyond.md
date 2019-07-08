@@ -9,6 +9,10 @@ Below you'll find some great resources that will help you to do so.
 ## You must have questions (even after you read all of the above)!
 Please ask them! Don't guess or assume, it usually doesn't work. Instead post them [to issue 291](https://github.com/lizzieinvancouver/ospree/issues/291)
 
+## Things to remember ...
+1. Do **NOT** try to push to git any changes to ospree_2019update.xlsx **please**! You need to copy it and change to a version just for you (filename_yourinitials) ... Lizzie's would be ospree_2019update_emw.xlsx
+2. If the respvar of a study is daystobudburst enter a 1 into the `response' column, and fill in the recorded time in the `response.time' column.
+
 ## Websites you might need
 * [ImajeJ to extract data](https://imagej.net/Welcome)
 * [Way to calculate number of days between two dates](https://www.timeanddate.com/date/duration.html)
