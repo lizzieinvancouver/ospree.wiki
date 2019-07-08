@@ -7,7 +7,7 @@ Below you'll find some great resources that will help you to do so.
 * So review these, get your Image J ready ... and go!
 
 ## You must have questions (even after you read all of the above)!
-Please ask them! Don't guess or assume, it usually doesn't work. Instead post them [to issue 291](https://github.com/lizzieinvancouver/ospree/issues/291) ... please try to post them here as others may have the same questions.
+Please ask them! Don't guess or assume, it usually doesn't work. Instead (if it's 2019) post them [to issue 291](https://github.com/lizzieinvancouver/ospree/issues/291) ... please try to post them here as others may have the same questions.
 
 ## Things to remember ...
 1. Do **NOT** try to push to git any changes to ospree_2019update.xlsx **please**! You need to copy it and change to a version just for you (filename_yourinitials) ... Lizzie's would be ospree_2019update_emw.xlsx
