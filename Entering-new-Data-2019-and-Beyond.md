@@ -11,7 +11,7 @@ Please ask them! Don't guess or assume, it usually doesn't work. Instead (if it'
 
 ## Things to remember ...
 1. Do **NOT** try to push to git any changes to ospree_2019update.xlsx **please**! You need to copy it and change to a version just for you (filename_yourinitials) ... Lizzie's would be ospree_2019update_emw.xlsx
-2. If the respvar of a study is daystobudburst enter a 1 into the `response' column, and fill in the recorded time in the `response.time' column.
+2. If the respvar of a study is `daystobudburst enter a 1` into the `response` column, and fill in the recorded time in the `response.time` column.
 
 ## Websites you might need
 * [ImajeJ to extract data](https://imagej.net/Welcome)
