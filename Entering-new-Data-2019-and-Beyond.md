@@ -15,5 +15,6 @@ Please ask them! Don't guess or assume, it usually doesn't work. Instead (if it'
 
 ## Websites you might need
 * [ImageJ to extract data](https://imagej.net/Welcome)
+* [Figure_Calibration plugin download] (http://www.astro.physik.uni-goettingen.de/~hessman/ImageJ/Figure_Calibration/)
 * [Way to calculate number of days between two dates](https://www.timeanddate.com/date/duration.html)
 * [Way to convert lat/long to decimal](https://andrew.hedges.name/experiments/convert_lat_long/)
