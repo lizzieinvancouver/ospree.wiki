@@ -16,5 +16,6 @@ Please ask them! Don't guess or assume, it usually doesn't work. Instead (if it'
 ## Websites you might need
 * [ImageJ to extract data](https://imagej.net/Welcome) or they now suggest downloading [Fiji](https://imagej.net/Fiji/Downloads)
 * [Figure_Calibration plugin download](http://www.astro.physik.uni-goettingen.de/~hessman/ImageJ/Figure_Calibration/)
+* You might need Java to get the plug in: You can download it from Oracle, but if you are using a mac and having trouble try: [one way to get Java with homebrew](https://tecadmin.net/install-java-macos/)
 * [Way to calculate number of days between two dates](https://www.timeanddate.com/date/duration.html)
 * [Way to convert lat/long to decimal](https://andrew.hedges.name/experiments/convert_lat_long/)
