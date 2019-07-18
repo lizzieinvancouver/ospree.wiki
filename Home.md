@@ -4,6 +4,7 @@
 Lizzie put some [notes here!](https://github.com/lizzieinvancouver/ospree/wiki/July-2019:-Notes-from-mini-retreat)
 
 Stuff to discuss on Friday call (please add to this list):
+* Quick review of finding old files (at least on github)
 * [Kick off with journals ](https://docs.google.com/document/d/1j0WdDbjdp8ERLSO7whvtnP-tOblYMlX33TSCXy_uRKo/edit)
 * Paper entry!
 * Dan checked in on ranges, and found ...?
