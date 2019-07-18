@@ -1,6 +1,7 @@
 # Welcome to the ospree wiki!
 
 ## It's July and the mini-retreat! 
+Lizzie put some [notes here!](https://github.com/lizzieinvancouver/ospree/wiki/July-2019:-Notes-from-mini-retreat)
  
 ### It once was late June and it's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
 
