@@ -10,7 +10,7 @@ Stuff to discuss on Friday call (please add to this list):
 * Perpheclim updates
 * Phylogeny update
 * Cue correlation figure updates (if done)
-* Should we analyze the performance data?
+* Should we analyze the performance data ([some notes here](https://github.com/lizzieinvancouver/ospree/issues/299))?
 
  
 ### It once was late June and it's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
