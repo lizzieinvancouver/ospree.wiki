@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 
-## It's July and the mini-retreat! 
+## It's July and the second mini-retreat! 
 Lizzie put some [notes here!](https://github.com/lizzieinvancouver/ospree/wiki/July-2019:-Notes-from-mini-retreat)
 
 Stuff to discuss on Friday call (please add to this list):
