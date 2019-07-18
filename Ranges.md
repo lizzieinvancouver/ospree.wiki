@@ -29,6 +29,6 @@
 - for model 1: Dan extracted cues values from main ospree model to be response variable. Then, for each species, he took the mean of the SDchill and mean of the SD GDD over time to fit a model. chill~meanSDchill+meanSDforce. The problem is this is a model based on only 6 data points (1 per species). Can we think of a better way to do this or add a lot more species?
 
 Estimate Est.Error l-95% CI u-95% CI Eff.Sample Rhat
-Intercept      -9.87      8.67   -26.80     6.86       4272 1.00
-meanSDchill     0.54      0.38    -0.22     1.31       3382 1.00
-meanSDforce     0.01      0.07    -0.13     0.14       3512 1.00
+Intercept      -9.87      8.67   -26.80     6.86       4272 1.00\\
+meanSDchill     0.54      0.38    -0.22     1.31       3382 1.00\\
+meanSDforce     0.01      0.07    -0.13     0.14       3512 1.00\\
