@@ -2,6 +2,16 @@
 
 ## It's July and the mini-retreat! 
 Lizzie put some [notes here!](https://github.com/lizzieinvancouver/ospree/wiki/July-2019:-Notes-from-mini-retreat)
+
+Stuff to discuss on Friday call (please add to this list):
+* Paper entry!
+* Dan checked in on ranges, and found ...?
+* Trait cleaning ... what can we do to help?
+* Perpheclim updates
+* Phylogeny update
+* Cue correlation figure updates (if done)
+* Should we analyze the performance data?
+
  
 ### It once was late June and it's the first mini-meeting! See notes [here for the Seattle meeting wiki](https://github.com/lizzieinvancouver/ospree/wiki/June-2019-Seattle-Mini-Retreat)
 
