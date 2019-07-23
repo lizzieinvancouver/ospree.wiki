@@ -11,3 +11,6 @@ We'll be in Sechelt! On the sunshine coast (some [info here](https://www.airbnb.
 
 ### Ends on 23 November (Saturday)
 We'll be returning Saturday for most folks, details and final arrangements much closer to the date. 
+
+### Logistics
+We have the Forestry Suburban reserved for 20-23 November (pick up at 4pm on 19 Nov, return Monday 25 Nov). It seats 8 (including the driver).
