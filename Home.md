@@ -5,7 +5,6 @@
 * Journals quick-check in
 * Manuscripts check-in (Lizzie and Ailene)
 * New data check-in
-* Traits check-in
 * When to meet next (if August 14 what time?)
 * Aim to wrap up early so chilling sub-group can meet
 ### Big news -- we are adding a branch! 
