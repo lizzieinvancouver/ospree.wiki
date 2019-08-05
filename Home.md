@@ -5,12 +5,12 @@
 * Journals quick-check in
 * Manuscripts check-in (Lizzie and Ailene)
 * New data check-in
-* When to meet next (if August 14 what time?)
+* When to meet next -- September! But keep working on your OSPREE tasks in August
 * Aim to wrap up early so chilling sub-group can meet
 ### Big news -- we are adding a branch! 
-* The new branch (tentatively named budburstculdesac) will be for work on the non-updated OSPREE database
+* The new branch (tentatively named bbculdesac) will be for work on the non-updated OSPREE database
 * The master branch will continue forward with updated data, code etc.
-* What does this mean? If you are working on the non-updated OSPREE database (that is all current manuscripts) you need to `git checkout budburstculdesac` and do all your work there (all edits, commits etc.) then **be sure to switch back to master**  when working on updated data and all related projects (traits, phylogeny etc.) `git checkout master`
+* What does this mean? If you are working on the non-updated OSPREE database (that is all current manuscripts) you need to `git checkout bbculdesac` and do all your work there (all edits, commits etc.) then **be sure to switch back to master**  when working on updated data and all related projects (traits, phylogeny etc.) `git checkout master`
 * **If you ever use the branch then keep track of where you are and be careful!**
 * Check out some resources [here](https://github.com/temporalecologylab/labgit/wiki/git-resources)
 
