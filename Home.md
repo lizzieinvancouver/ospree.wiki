@@ -1,5 +1,8 @@
 # Welcome to the ospree wiki!
 
+## Next meeting
+* Traits! Discuss decisions on what data is reliable enough to include in our analysis
+
 ## 5 August check-in 
 
 * Journals quick-check in
