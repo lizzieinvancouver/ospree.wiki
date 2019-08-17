@@ -1,7 +1,11 @@
 # Welcome to the ospree wiki!
 
-## Next meeting
+## Next meeting (4 Sept 2019)
 * Traits! Discuss decisions on what data is reliable enough to include in our analysis
+* Manuscript updates
+* Cleaning 2019 data update updates
+* Goals before the retreat!
+* Issue reviews
 
 ## 5 August check-in 
 
