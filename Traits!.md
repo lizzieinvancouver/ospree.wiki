@@ -18,6 +18,13 @@ Global climate change has altered the phenology and the selective pressures expe
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
 
+## Data issues to be discussed 
+
+1. How much should we minimize variation in study design?
+    + Mature individuals in natural environments only
+    + Exclude experimental manipulations e.g. light or fertilizer addition
+2. Dealing with the redundancy in TRY traits e.g. Height, height at 20 years, plant height observed, maximum plant height etc.     
+
 ## Papers we should read:
 1.Sun, S. C. and Frelich, L. E. (2011). Flowering phenology and height growth pattern are associated with maximum plant height, relative growth rate and stem tissue mass density in herbaceous grassland species. Journal of Ecology 99, 991-1000.
 
