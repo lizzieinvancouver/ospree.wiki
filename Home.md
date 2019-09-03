@@ -1,6 +1,6 @@
 # Welcome to the ospree wiki!
 
-## Next meeting -- 18 September 2019 (tentative) ##
+## Next meeting -- 18 September 2019 (tentative, Lizzie just noticed she is supposed to take vacation that week) ##
 * Nacho gives phylogeny update
 * Update on cleaning
 
