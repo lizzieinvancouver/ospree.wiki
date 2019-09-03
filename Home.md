@@ -3,6 +3,7 @@
 ## Next meeting -- 18 September 2019 (tentative, Lizzie just noticed she is supposed to take vacation that week) ##
 * Nacho gives phylogeny update
 * Update on cleaning
+* Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307))
 
 ## Meeting (4 Sept 2019)
 * Traits! Discuss decisions on what data is reliable enough to include in our analysis
