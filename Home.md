@@ -1,11 +1,21 @@
 # Welcome to the ospree wiki!
 
-## Next meeting (4 Sept 2019)
+## Next meeting -- 18 September 2019 (tentative) ##
+* Nacho gives phylogeny update
+* Update on cleaning
+
+## Meeting (4 Sept 2019)
 * Traits! Discuss decisions on what data is reliable enough to include in our analysis
 * Manuscript updates
 * Cleaning 2019 data update updates
-* Goals before the retreat!
 * Issue reviews
+
+* Goals before the retreat! 
+1. [Have trait data for all species in hand and clean](https://github.com/lizzieinvancouver/ospree/issues/233)
+2. [Goal to have analyses well underway by retreat ... Update on this from Nacho at next OSPREE weekly meeting.](https://github.com/lizzieinvancouver/ospree/issues/297)
+3. [Goal to have species list and all range climate info in hand for retreat](https://github.com/lizzieinvancouver/ospree/issues/197)
+4. [Goal to have new species list well before retreat and have these data super clean (including to budburst date). ](https://github.com/lizzieinvancouver/ospree/issues/304)
+5. [Beta distribution model for % budburst ](https://github.com/lizzieinvancouver/ospree/issues/306)
 
 ## 5 August check-in 
 
