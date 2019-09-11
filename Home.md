@@ -2,7 +2,8 @@
 
 ## Next meeting -- 18 September 2019 (tentative, Lizzie just noticed she is supposed to take vacation that week) ##
 * Nacho gives phylogeny update
-* Update on cleaning
+* Update on cleaning (issues [301](https://github.com/lizzieinvancouver/ospree/issues/301) and [304](https://github.com/lizzieinvancouver/ospree/issues/304))
+* For those in need of a species list, temporary one may be ready soon -- see issue [308](https://github.com/lizzieinvancouver/ospree/issues/308)
 * Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307))
 
 ## Meeting (4 Sept 2019)
