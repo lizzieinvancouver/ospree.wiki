@@ -1,10 +1,11 @@
 # Welcome to the ospree wiki!
 
-## Next meeting -- 18 September 2019 (tentative, Lizzie just noticed she is supposed to take vacation that week) ##
+## Next meeting -- 18 September 2019 (led by Cat and Dan ... thanks Cast & Dan) ##
 * Nacho gives phylogeny update
+* Maybe ... Ailene updates on photoperiod paper?
 * Update on cleaning (issues [301](https://github.com/lizzieinvancouver/ospree/issues/301) and [304](https://github.com/lizzieinvancouver/ospree/issues/304))
 * For those in need of a species list, temporary one may be ready soon -- see issue [308](https://github.com/lizzieinvancouver/ospree/issues/308)
-* Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307))
+* Please do! Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307)) ... at next OSPREE meeting (30 September)
 
 ## Meeting (4 Sept 2019)
 * Traits! Discuss decisions on what data is reliable enough to include in our analysis
