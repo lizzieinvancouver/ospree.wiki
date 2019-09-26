@@ -1,6 +1,11 @@
 # Welcome to the ospree wiki!
 
-## Next meeting -- 18 September 2019 (led by Cat and Dan ... thanks Cat & Dan) ##
+## Next Meeting is 30 September 
+* Chilling code ... did we add ambient temperatures? Can we review the problem papers?
+* Update on cleaning (issues [301](https://github.com/lizzieinvancouver/ospree/issues/301) and [304](https://github.com/lizzieinvancouver/ospree/issues/304))
+* Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307)) 
+
+## Meeting -- 18 September 2019 (led by Cat and Dan ... thanks Cat & Dan) ##
 * Nacho gives phylogeny update
 * Maybe ... Ailene updates on photoperiod paper?
 * Update on cleaning (issues [301](https://github.com/lizzieinvancouver/ospree/issues/301) and [304](https://github.com/lizzieinvancouver/ospree/issues/304))
