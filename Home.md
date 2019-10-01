@@ -1,6 +1,17 @@
 # Welcome to the ospree wiki!
 
-## Next Meeting is 30 September 2019
+## Next meeting is 16 October 2019
+* Update on cleaning (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301) 
+* Update on species complex (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308) 
+* Any other cleaning updates?
+* Update on phylogeny progress
+* Update on traits.
+* Update on ranges work
+* Update on beta distribution
+
+
+## Meeting (30 September 2019)
+* We aim to have a new species complex out by Friday!
 * Chilling code ... did we add ambient temperatures? Can we review the problem papers and make sure we have them correct and have made good notes? (Side note: I also asked Ben Cook if he thought our correlations between Livneh and Princeton were okay)
 * Update on cleaning (issues [301](https://github.com/lizzieinvancouver/ospree/issues/301) and [304](https://github.com/lizzieinvancouver/ospree/issues/304)) ... waiting on info for fu18, prevey18 and vitra17 (Dan and Deirdre) ... also, cleaning updates from Cat and Nacho in files sourced in bb_cleanmergeall.R
 * Limiting cues co-authors: Report back on interactions (see [issue here](https://github.com/lizzieinvancouver/ospree/issues/307)) 
