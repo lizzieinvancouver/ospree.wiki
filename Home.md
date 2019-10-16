@@ -1,8 +1,8 @@
 # Welcome to the ospree wiki!
 
 ## Next meeting is 16 October 2019
-* Update on cleaning (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301) 
-* Update on species complex (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308) 
+* Update on cleaning (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301)) -- Lizzie will add a new issue to double-check cleaning code
+* Update on species complex (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308)) -- Dan and Lizzie will check
 * Any other cleaning updates?
 * Update on phylogeny progress
 * Update on traits.
