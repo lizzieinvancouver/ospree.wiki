@@ -1,9 +1,10 @@
 # They sound similar, but are they?
 
 Do PMM?
+
 Here is the [brms](https://cran.r-project.org/web/packages/brms/vignettes/brms_phylogenetics.html) vignette
 
-And here is [Dan's correspondence](https://groups.google.com/forum/#!msg/brms-users/ctG2gqnGC5c/sgqqSmrlAAAJ) with Paul Buerkner the brms developer: 
+And here is [Dan's correspondence](https://groups.google.com/forum/#!msg/brms-users/ctG2gqnGC5c/sgqqSmrlAAAJ) with Paul Buerkner the brms developer 
 
 Could we use PWR to look at budburst (or chilling etc.) as a f(x) of multiple traits and which traits matter across the tree?
 
