@@ -1,17 +1,18 @@
 ## Phylogeny
-[Wiki page to post to and review](https://github.com/lizzieinvancouver/ospree/wiki/Phylogeny-and-phenology)
+* [Wiki page to post to and review](https://github.com/lizzieinvancouver/ospree/wiki/Phylogeny-and-phenology)
 
 ## Traits
-[Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
+* [Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
 
 ## Model using the percent budburst data T
-This needs an official wiki page but for now, here are [older notes](https://github.com/lizzieinvancouver/ospree/wiki/Models!) 
-
-Possibly useful here [are notes from our last modeling work](https://github.com/lizzieinvancouver/ospree/wiki/Comparing-Models)
+* This needs an official wiki page but for now, here are [older notes](https://github.com/lizzieinvancouver/ospree/wiki/Models!) 
+* Possibly useful here [are notes from our last modeling work](https://github.com/lizzieinvancouver/ospree/wiki/Comparing-Models)
 
 ## Ranges
-[Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+* [Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 
 ## Also!
 * [Performance data](https://github.com/lizzieinvancouver/ospree/wiki/Performance-Data)
 * [Review our list of possible future directions](https://github.com/lizzieinvancouver/ospree/wiki/Future-directions)
+* Review any other future directions notes we have
+* Anything else?
