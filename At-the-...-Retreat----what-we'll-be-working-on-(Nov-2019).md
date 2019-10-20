@@ -4,7 +4,7 @@
 ## Traits
 * [Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Traits!)
 
-## Model using the percent budburst data T
+## Model using the percent budburst data
 * This needs an official wiki page but for now, here are [older notes](https://github.com/lizzieinvancouver/ospree/wiki/Models!) 
 * Possibly useful here [are notes from our last modeling work](https://github.com/lizzieinvancouver/ospree/wiki/Comparing-Models)
 
