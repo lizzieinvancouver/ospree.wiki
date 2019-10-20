@@ -2,8 +2,8 @@
 
 ## Next meeting is 30 October 2019
 * Please check out the two wiki pages on the retreat: [research goals](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019)) and [logistics](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat-planning-&-logistics-(Nov-2019))
-* Species complex update
-* Cleaning update 
+* Species complex update (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308))
+* Cleaning update (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301))
 * Phylogeny update
 * Ranges update
 * Traits update
