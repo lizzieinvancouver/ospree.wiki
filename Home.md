@@ -1,9 +1,13 @@
 # Welcome to the ospree wiki!
 
 ## Next meeting is 30 October 2019
-* Please check out the two wiki pages on the retreat: [research goals](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019)) and [logistics](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat-planning-&-logistics-(Nov-2019))
+### These issues should be done by now:
+* Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309), but may need someone to check work.
 * Species complex update (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308))
 * Cleaning update (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301))
+
+
+* Please check out the two wiki pages on the retreat: [research goals](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019)) and [logistics](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat-planning-&-logistics-(Nov-2019))
 * Phylogeny update
 * Ranges update
 * Traits update
