@@ -13,9 +13,6 @@
 * Phylogeny update
 * Ranges update
 * Traits update
-* Percent budburst update 
-* Issue review
-
 
 ## Meeting (16 October 2019) 
 * Update on cleaning (issue [301](https://github.com/lizzieinvancouver/ospree/issues/301)) -- Lizzie will add a new issue to double-check cleaning code
