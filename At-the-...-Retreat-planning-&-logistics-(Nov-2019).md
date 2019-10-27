@@ -3,6 +3,8 @@
 * Does anyone want to drive their car to Sechelt in exchange for mileage (0.49/km)?
 * Anything else?
 
+## The OSPREE retreat (November 2019 edition)
+
 ### Starts 19 November!
 **19 November (Tuesday)**
 We'll meet on-campus in the Biodiversity Research Centre, Room 225 (Tony Sinclair room, reserved 09:00-18:00)
