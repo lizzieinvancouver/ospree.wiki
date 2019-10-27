@@ -5,7 +5,7 @@
 * Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309), but may need someone to check work.
 * Species complex update (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308))
 * Cleaning update (issue [304](https://github.com/lizzieinvancouver/ospree/issues/304))
-* Budburst to % days (issue [310](https://github.com/lizzieinvancouver/ospree/issues/310))
+* Percent budburst to days (issue [310](https://github.com/lizzieinvancouver/ospree/issues/310))
 * Entered data was checked and fixed (issue [295](https://github.com/lizzieinvancouver/ospree/issues/295))
 
 ### Updates, discussion topics
