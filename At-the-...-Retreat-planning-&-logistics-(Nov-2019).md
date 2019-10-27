@@ -1,3 +1,8 @@
+## To do before the retreat (logistics-wise)...
+* Volunteer or two to help with menu planning (would be great if one of the two is someone who did this before and is willing to do this again)
+* Does anyone want to drive their car to Sechelt in exchange for mileage (0.49/km)?
+* Anything else?
+
 ### Starts 19 November!
 **19 November (Tuesday)**
 We'll meet on-campus in the Biodiversity Research Centre, Room 225 (Tony Sinclair room, reserved 09:00-18:00)
