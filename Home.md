@@ -5,7 +5,7 @@
 * Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309), but may need someone to check work.
 * Species complex update (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308))
 * Cleaning update (issue [304](https://github.com/lizzieinvancouver/ospree/issues/304))
-* Budburst to % days (issue 310 (https://github.com/lizzieinvancouver/ospree/issues/310))
+* Budburst to % days (issue [310](https://github.com/lizzieinvancouver/ospree/issues/310))
 
 ### Updates, discussion topics
 * Please check out the two wiki pages on the retreat: [research goals](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019)) and [logistics](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat-planning-&-logistics-(Nov-2019))
