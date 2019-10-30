@@ -7,6 +7,7 @@
 * Cleaning update (issue [304](https://github.com/lizzieinvancouver/ospree/issues/304))
 * Percent budburst to days (issue [310](https://github.com/lizzieinvancouver/ospree/issues/310))
 * Entered data was checked and fixed (issue [295](https://github.com/lizzieinvancouver/ospree/issues/295))
+* New cleaning issues (issue [311](https://github.com/lizzieinvancouver/ospree/issues/311))
 
 ### Updates, discussion topics
 * Please check out the two wiki pages on the retreat: [research goals](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019)) and [logistics](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat-planning-&-logistics-(Nov-2019))
