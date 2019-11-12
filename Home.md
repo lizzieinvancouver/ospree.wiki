@@ -1,5 +1,9 @@
 # Welcome to the ospree wiki!
 
+## Next meeting is 12 November 2019
+* Climate data: what should be done? (issue [311](https://github.com/lizzieinvancouver/ospree/issues/311)
+* Budburst manuscript: sliding window (issue [317](https://github.com/lizzieinvancouver/ospree/issues/317)
+
 ## Next meeting is 30 October 2019
 ### Review: These issues should be done by now (hopefully):
 * Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309), but may need someone to check work.
