@@ -2,6 +2,7 @@
 
 ## Next meeting is 12 November 2019
 * Any important updates/questions from last week (that are not covered in the list below)?
+* Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309)
 * Check papers issue: (issue [295](https://github.com/lizzieinvancouver/ospree/issues/295))
 * BB perc issue: (issue [310](https://github.com/lizzieinvancouver/ospree/issues/310))
 * Climate data: what should be done? (issue [311](https://github.com/lizzieinvancouver/ospree/issues/311))
