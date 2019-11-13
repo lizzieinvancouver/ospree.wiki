@@ -10,7 +10,7 @@
 * Updates on range work (issue [197](https://github.com/lizzieinvancouver/ospree/issues/197))
 * Retreat logistics and research goals update! Links in sidebar at right ...
 
-## Meeting is 30 October 2019
+## Meeting (30 October 2019)
 ### Review: These issues should be done by now (hopefully):
 * Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309), but may need someone to check work.
 * Species complex update (issue [308](https://github.com/lizzieinvancouver/ospree/issues/308))
