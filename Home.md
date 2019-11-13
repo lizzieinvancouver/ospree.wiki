@@ -1,9 +1,11 @@
 # Welcome to the ospree wiki!
 
 ## Next meeting is 12 November 2019
+* Any important updates from last week?
 * Climate data: what should be done? (issue [311](https://github.com/lizzieinvancouver/ospree/issues/311))
 * Budburst manuscript: sliding window (issue [317](https://github.com/lizzieinvancouver/ospree/issues/317))
 * Budburst ms: new figure ([see here](https://github.com/lizzieinvancouver/ospree/tree/bbculdesac/docs/budburst/figures/concept))
+* Retreat logistics and research goals update! Links in sidebar at right ...
 
 ## Meeting is 30 October 2019
 ### Review: These issues should be done by now (hopefully):
