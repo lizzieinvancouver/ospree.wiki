@@ -1,3 +1,8 @@
+## General
+* Using package xr in LaTeX to make refs communicate across your supp and main text
+* Paper reading!
+* WhereDataCodeLive!
+
 ## Phylogeny
 * [Wiki page to post to and review](https://github.com/lizzieinvancouver/ospree/wiki/Phylogeny-and-phenology)
 
