@@ -1,7 +1,6 @@
 ## To do before the retreat (logistics-wise)...
-* Volunteer or two to help with menu planning (would be great if one of the two is someone who did this before and is willing to do this again)
-* Does anyone want to drive their car to Sechelt in exchange for mileage (0.49/km)?
-* Anything else?
+* Dan and Deirdre will help with menu planning (thank you!)
+* The place has one king, two queen beds and 1 bunk bed so we'll need a couple volunteers to share a bed, and/or sleep on a couch, and a couple people to sleep on an air mattress -- Lizzie volunteers for air mattress sleeping and will bring hers! Please bring an air mattress and/or sleeping bag if you have one.
 
 ## The OSPREE retreat (November 2019 edition)
 
@@ -20,4 +19,4 @@ We'll be in Sechelt! On the sunshine coast (some [info here](https://www.airbnb.
 We'll be returning Saturday for most folks, details and final arrangements much closer to the date. 
 
 ### Logistics
-We'll be taking the lab car (whoo!), it seats 8 (including the driver). So we probably need a volunteer with a car (we can reimburse mileage). 
+We'll be taking the lab car (whoo!), it seats 8 (including the driver). Thanks to Darwin for volunteering to drive his car (we can reimburse mileage). 
