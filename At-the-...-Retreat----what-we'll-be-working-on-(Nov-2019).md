@@ -1,5 +1,5 @@
 ## General
-* Using [package xr in LaTeX](https://texfaq.org/FAQ-extref)to make refs communicate across your supp and main text
+* Using [package xr in LaTeX](https://texfaq.org/FAQ-extref) to make refs communicate across your supp and main text
 * Paper reading!
 * WhereDataCodeLive!
 
