@@ -1,6 +1,8 @@
 # Welcome to the ospree wiki!
 
-## Next meeting is 12 November 2019
+# Retreat 2019! .... 
+
+## Meeting (12 November 2019)
 * Any important updates/questions from last week (that are not covered in the list below)?
 * Thermal time [(issue here)](https://github.com/lizzieinvancouver/ospree/issues/309)
 * Check papers issue: (issue [295](https://github.com/lizzieinvancouver/ospree/issues/295))
