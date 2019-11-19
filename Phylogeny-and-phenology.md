@@ -1,5 +1,21 @@
 # They sound similar, but are they?
 
+## Notes on 19 November 2019 update ...
+Simple option -- get mean per species: days to bb ~ int + mean_photo + mean_force + mean_chill
+
+Most difficult option: days to bb ~ int[sp] + photo[sp] + force[sp] + chill[sp]
+
+These models (PMM) give overall lambda ... do we want to try to get a lambda for each predictor?
+
+How to visualize results ...
+
+Next tasks ...
+* Run the basic non-phylogeny model (days to bb ~ int[sp] + photo[sp] + force[sp] + chill[sp]) and plot coefs on tree.
+* Compare coef the  basic non-phylogeny model with phylogeny model.
+* Run phylogeny model without gymnosperms.
+
+## Notes pre-retreat November 2019
+
 Do PMM?
 
 Here is the [brms](https://cran.r-project.org/web/packages/brms/vignettes/brms_phylogenetics.html) vignette
