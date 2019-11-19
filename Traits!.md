@@ -1,3 +1,21 @@
+## Update on 19 November 2019
+- * Afternoon goal * -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
+- To date we have used TRY and BIEN. 
+- TRY has updated how they handle traits so perhaps we should re-think what traits we want and how we want them.
+- We talked about models ... (we ignore that traits vary within species due to chilling, forcing and photoperiod):
+
+bb ~ B_0 + B_1*chill + B_3*traitA + B_4*traitB or ...
+
+bb ~ B_0 + B_1*chill B_2*traitA B_3(chill*traitA) or ...
+
+bb ~ B_0[sp] + B_1*chill[sp]; extract these outputs and fit chill[sp] ~ traitA[sp] + traitB[sp] (this could have some issues!)
+
+or joint model:
+
+[sp] ~ traitA + traitB;
+
+bb ~ B_0[sp] + B_1*chill[sp]
+
 
 _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
@@ -7,7 +25,7 @@ Global climate change has altered the phenology and the selective pressures expe
 
 ## To do:
 
-1. Think about specific hypothesis for species responses
+1. Think about specific hypothesis for species responses -- ADD LINK here!
 	a. Make a list of relevant traits 
 2. Collect additional trait data
 	a. Clean TRY data
