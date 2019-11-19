@@ -1,10 +1,10 @@
 ## Update on 19 November 2019
-- * Afternoon goal * -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
+- *Afternoon goal* -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
 - To date we have used TRY and BIEN. 
 - TRY has updated how they handle traits so perhaps we should re-think what traits we want and how we want them.
 - We talked about models ... (we ignore that traits vary within species due to chilling, forcing and photoperiod):
 
-bb ~ B_0 + B_1*chill + B_3*traitA + B_4*traitB or ...
+$bb ~ B_0 + B_1*chill + B_3*traitA + B_4*traitB$ or ...
 
 bb ~ B_0 + B_1*chill B_2*traitA B_3(chill*traitA) or ...
 
