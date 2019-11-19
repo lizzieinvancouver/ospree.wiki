@@ -15,6 +15,8 @@
 
 ## Ranges
 * [Wiki page to add to and review here](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+* Visualize a couple species with climate data and overlay shape files
+* Run some models.... 
 
 ## Also!
 * [Performance data](https://github.com/lizzieinvancouver/ospree/wiki/Performance-Data)
