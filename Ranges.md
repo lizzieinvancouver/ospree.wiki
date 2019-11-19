@@ -1,5 +1,5 @@
 ## Chilling
-- (Chilling H1) No chilling across range? Small or non-existent chilling cue
+- (Chilling H1) No chilling across range? Small or non-existent chilling cue **All our species get chilling.**
 - (Chilling H2) High interannual variability in chilling across much of range then expect high chilling (low variability should be low chilling)
 - (Chilling H3) Magnitude of chilling cue should be below chilling in range, given semiconstant chilling across range (if not, check the data)
 - (Chilling H4) High variation in chilling across range? Expect chilling cues to vary (as above) across range, we think we could look at this for a few species (with lots of provenance studies).
@@ -7,10 +7,10 @@
 ## Forcing
 - (Forcing H1) High interannual variability in forcing across much of range then expect high chilling (low variability should be low chilling)
 - (Forcing H2) Magnitude of forcing cue should be below forcing in range, given semiconstant chilling across range (if not, check the data)
-- (Forcing H3) Otherwise may just be relationship between cues? (For example, imagine a situation where chilling cue is perhaps low for the range, but this is compensated for by high forcing.) 
+- (Forcing H3) Otherwise (if H1 not supported) may just be relationship between cues? (For example, imagine a situation where chilling cue is perhaps low for the range, but this is compensated for by high forcing.) 
 
 ## Photoperiod
-- (Photo H1) highest and lowest latitude ranges should have lower photoperiod cues (and those in between, e.g. Scandinavia) should have high photoperiod cues
+- (Photo H1) highest (24 hour days once temperatures reasonable) and lowest (equator) latitude ranges should have lower photoperiod cues (and those in between, e.g. Scandinavia) should have high photoperiod cues
 - (Photo H2) species with large north-south ranges (span a lot of latitude) should have higher photoperiod
 
 
