@@ -62,6 +62,28 @@ Database | Trait
 |             | Leaf dry mass                           
 |             | Leaf life span            
 
+Database | Trait
+------------ | -------------
+| TRY         |Leaf area                               
+|             | Leaf area per leaf dry mass                                     
+|             | Leaf carbon content per leaf nitrogen content       
+|             | Leaf dry mass per leaf fresh mass
+|             | Maximum whole plant height                           
+|             | Seed mass                                    
+|             | Stem wood density        
+|             | Whole plant growth form                    
+|             | Whole plant height                         
+|             | Stem dry mass per stem volume
+|             | Leaf dry mass                           
+|             | Leaf life span
+|             | Seed Number
+|             | Number of leaves
+|             | Wood density of wood fresh mass
+|             | Leaf vein density 
+|             | Leaf photosynthesis rate per leaf area
+|             | Stomata conductance
+|             | Stomata density
+|             | Stomata length     
 
 ## Papers we should read:
 1.Sun, S. C. and Frelich, L. E. (2011). Flowering phenology and height growth pattern are associated with maximum plant height, relative growth rate and stem tissue mass density in herbaceous grassland species. Journal of Ecology 99, 991-1000.
