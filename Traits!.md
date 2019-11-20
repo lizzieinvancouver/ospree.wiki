@@ -44,7 +44,7 @@ Global climate change has altered the phenology and the selective pressures expe
 2. Dealing with the redundancy in TRY traits e.g. Height, height at 20 years, plant height observed, maximum plant height etc.     
 
 ## Trait data (November 2019)
-BIEN contains trait data for 94 and try 96 out of the 110 species in the new species list. 
+BIEN contains trait data for 94 and TRY 96 out of the 110 species in the new species list. 
 
 Database | Trait
 ------------ | -------------
