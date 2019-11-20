@@ -43,6 +43,26 @@ Global climate change has altered the phenology and the selective pressures expe
     + Exclude experimental manipulations e.g. light or fertilizer addition
 2. Dealing with the redundancy in TRY traits e.g. Height, height at 20 years, plant height observed, maximum plant height etc.     
 
+## Trait data (November 2019)
+BIEN contains trait data for 94 and try 96 out of the 110 species in the new species list. 
+
+Database | Trait
+------------ | -------------
+| BIEN        | Flower pollination syndrome                         
+|             | Leaf area                               
+|             | Leaf area per leaf dry mass                                     
+|             | Leaf carbon content per leaf nitrogen content       
+|             | Leaf dry mass per leaf fresh mass
+|             | Maximum whole plant height                           
+|             | Seed mass                                    
+|             | Stem wood density        
+|             | Whole plant growth form                    
+|             | Whole plant height                         
+|             | Whole plant woodiness
+|             | Leaf dry mass                           
+|             | Leaf life span            
+
+
 ## Papers we should read:
 1.Sun, S. C. and Frelich, L. E. (2011). Flowering phenology and height growth pattern are associated with maximum plant height, relative growth rate and stem tissue mass density in herbaceous grassland species. Journal of Ecology 99, 991-1000.
 
