@@ -2,7 +2,8 @@
 * Using [package xr in LaTeX](https://texfaq.org/FAQ-extref) to make refs communicate across your supp and main text. [Basic notes are here ...](https://github.com/temporalecologylab/labgit/wiki/LaTeX)
 * Paper reading!
 
-## WhereDataCodeLive! Always a highlight of the holiday season, we'll be doing our usual 'WhereDataCodeLive' work at the retreat -- don't know what I mean? [Read up here](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/tempeco_DMP.pdf) and [check the template here](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/wheredatacodelive/Ze%20Template.pdf)
+## WhereDataCodeLive! 
+Always a highlight of the holiday season, we'll be doing our usual 'WhereDataCodeLive' work at the retreat -- don't know what I mean? [Read up here](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/tempeco_DMP.pdf) and [check the template here](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/wheredatacodelive/Ze%20Template.pdf)
 
 [Review your files here](https://drive.google.com/drive/folders/0B78cmbt261mmTHVJVzdZSFJGOWc) (Requires google drive access)
 
