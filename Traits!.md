@@ -26,13 +26,16 @@ Global climate change has altered the phenology and the selective pressures expe
 ## Hypotheses:
 
 Chilling:
+
 Species that budburst early under low chilling will exhibit traits associated with a faster growth strategy - high SLA, low C:N, and lower vein densities
 
 Forcing:
+
 Budburst under low forcing conditions will correlate with fast growth strategies - high SLA, low C:N, and lower vein densities
 
 Photoperiod:
-Budburst under low forcing conditions will correlate with fast growth strategies - high SLA, lower wood densities, and lower heights, lower stomata densities. 
+
+Budburst under low photoperiod conditions will correlate with fast growth strategies - high SLA, lower wood densities, and lower heights, lower stomata densities. 
 
 
 ## To do:
