@@ -23,6 +23,18 @@ _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
 Global climate change has altered the phenology and the selective pressures experienced by plant species worldwide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate species' ability to shift their temporal niche. Advances in budburst date, for example, may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be faster growing but possess traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these key climate factors with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
 
+## Hypotheses:
+
+Chilling:
+Species that budburst early under low chilling will exhibit traits associated with a faster growth strategy - high SLA, low C:N, and lower vein densities
+
+Forcing:
+Budburst under low forcing conditions will correlate with fast growth strategies - high SLA, low C:N, and lower vein densities
+
+Photoperiod:
+Budburst under low forcing conditions will correlate with fast growth strategies - high SLA, lower wood densities, and lower heights, lower stomata densities. 
+
+
 ## To do:
 
 1. Think about specific hypothesis for species responses -- ADD LINK here!
@@ -41,7 +53,8 @@ Global climate change has altered the phenology and the selective pressures expe
 1. How much should we minimize variation in study design?
     + Mature individuals in natural environments only
     + Exclude experimental manipulations e.g. light or fertilizer addition
-2. Dealing with the redundancy in TRY traits e.g. Height, height at 20 years, plant height observed, maximum plant height etc.     
+2. Dealing with the redundancy in TRY traits e.g. Height, height at 20 years, plant height observed, maximum plant height etc.
+3. Exclude species that has data for fewer than X traits.     
 
 ## Trait data (November 2019)
 BIEN contains trait data for 94 and TRY 96 out of the 110 species in the new species list. 
