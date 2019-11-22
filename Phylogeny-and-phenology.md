@@ -4,7 +4,7 @@
 
 The model with random species and phylogeneies on the slopes (and on the intercepts) drives the CIs of the fixed effects to overlap with zero (perhaps due to 'overparameterization'?). So not ideal.
 
-Modelling the intercept only phylogenetic models for the slopes coming from the main BB model, we find differential phylogenetic structure in the sensitivities to each cue: photoperiod (\alpha = 0.68) > forcing (\lambda = 0.37) > chilling (\lambda = 0.18).
+Modelling the intercept only phylogenetic models for the slopes coming from the main BB model, we find differential phylogenetic structure in the sensitivities to each cue: photoperiod (&alpha = 0.68) > forcing (&lambda = 0.37) > chilling (&lambda = 0.18).
 
 Next steps involve:
 - visualization of sensitivities in the phylogeny
