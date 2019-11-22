@@ -1,5 +1,20 @@
 # They sound similar, but are they?
 
+## Notes on 22 November 2019 update ...
+
+The model with random species and phylogeneies on the slopes (and on the intercepts) drives the CIs of the fixed effects to overlap with zero (perhaps due to 'overparameterization'?). So not ideal.
+
+Modelling the intercept only phylogenetic models for the slopes coming from the main BB model, we find differential phylogenetic structure in the sensitivities to each cue: photoperiod (\lambda = ) > forcing (\lambda = ) > chilling (\lambda = ).
+
+Next steps involve:
+- visualization of sensitivities in the phylogeny
+- fitting a model with species,phylo on the intercept and only species on the slopes
+
+Clarifications:
+We had doubts regarding the shapes of priors plotted together with lambdas. Here what BRMS does (priors plotted come from the priors in the model):
+
+
+
 ## Notes on 19 November 2019 update ...
 Simple option -- get mean per species: days to bb ~ int + mean_photo + mean_force + mean_chill
 
