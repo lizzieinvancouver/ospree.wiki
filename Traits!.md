@@ -16,6 +16,7 @@ or joint model:
 
 bb ~ B_0[sp] + B_1*chill[sp]
 
+To do Nov 22: run a model with species partially pooled with traits, may be able to include dataset ID.
 
 _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
