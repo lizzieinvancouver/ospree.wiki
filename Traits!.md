@@ -27,7 +27,7 @@ Global climate change has altered the phenology and the selective pressures expe
 
 - Species with an early budburst date (assuming a constant environment) will express a fast growth strategy, with lower investment in tissue, while late budbursting species express a slow growth strategies, that facilitates competitive abilities.
 
-- Chilling, forcing, and photoperiod effect phenology, suggesting that environmental variation is important. 
+- Chilling, forcing, and photoperiod affect phenology, suggesting that environmental variation is important. 
 
 - We assume species have evolved to have an optimal trait value.
 
