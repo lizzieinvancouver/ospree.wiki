@@ -120,4 +120,4 @@ Database | Trait
 
 5.Chave, J., Coomes, D., Jansen, S., Lewis, S. L., Swenson, N. G., and Zanne, A. E. (2009). Towards a worldwide wood economics spectrum. Ecology Letters 12, 351-366.
 
-6. Wright, I. J., Westoby, M., Reich, P. B., Oleksyn, J., Ackerly, D. D., Baruch, Z., … Villar, R. (2004). The worldwide leaf economics spectrum. Nature, 428, 821–827. 
+6.Wright, I. J., Westoby, M., Reich, P. B., Oleksyn, J., Ackerly, D. D., Baruch, Z., … Villar, R. (2004). The worldwide leaf economics spectrum. Nature, 428, 821–827. 
