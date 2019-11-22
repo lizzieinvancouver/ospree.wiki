@@ -1,6 +1,7 @@
 # Welcome to the ospree wiki!
 
-# Retreat 2019! .... 
+## Retreat 2019! (November 19-23)
+* What we worked on is reviewed [here](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019))
 
 ## Meeting (12 November 2019)
 * Any important updates/questions from last week (that are not covered in the list below)?
