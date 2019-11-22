@@ -21,24 +21,31 @@ _Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
 # How do functional traits relate to phenological responses under variable climate conditions? 
 
-Global climate change has altered the phenology and the selective pressures experienced by plant species worldwide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate species' ability to shift their temporal niche. Advances in budburst date, for example, may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be faster growing but possess traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these key climate factors with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
+Global climate change has altered the phenology and the selective pressures experienced by plant species worldwide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate species' ability to shift their temporal niche. Advances in budburst date, for example, may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be slower growing but possess traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these climate factors for budburst with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
 
 ## Hypotheses:
 
-Chilling:
+- Species with an early budburst date (assuming a constant environment) will express a fast growth strategy, with lower investment in tissue, while late budbursting species express a slow growth strategies, that facilitates competitive abilities.
 
-Species that budburst early under low chilling will exhibit traits associated with a faster growth strategy - high SLA, low C:N, and lower vein densities
+- Chilling, forcing, and photoperiod effect phenology, suggesting that environmental variation is important. 
 
-Forcing:
+- We assume species have evolved to have an optimal trait value.
 
-Budburst under low forcing conditions will correlate with fast growth strategies - high SLA, low C:N, and lower vein densities
+- The chilling coefficient is a function of traits and environment (defined generally as the abiotic and biotic): chill coef= f(traits, envir)
 
-Photoperiod:
+Questions:
+Are there additional functional traits that covary with phenology and are likely to impact woody species responses to changes in key climate factors, particularly forcing, chilling, and photoperiod. 
 
-Budburst under low photoperiod conditions will correlate with fast growth strategies - high SLA, lower wood densities, and lower heights, lower stomata densities. 
+What is the relationship between SLA (or trait x) and the species specific chilling (or forcing, or photoperiod) coefficient in the ospree model?
+
+##Climate change scenario:
+Chilling will go down, forcing will go up, photoperiod will stay the same.
 
 
 ## To do:
+i. Using BIEN data to explore whether there are likely to be any trends
+     - graph traits with budburst 
+     - can we colour points by treatments?
 
 1. Think about specific hypothesis for species responses -- ADD LINK here!
 	a. Make a list of relevant traits 
@@ -46,7 +53,7 @@ Budburst under low photoperiod conditions will correlate with fast growth strate
 	a. Clean TRY data
 3. Narrow species list to match the available data
 4. Think of potential figures 
-5. Make a list of key papers we should read
+
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
