@@ -38,6 +38,50 @@ We had doubts regarding the shapes of priors plotted together with lambdas. Here
 #'   are reasonable and carefully chosen, as the result will depend heavily on
 #'   the priors. In particular, avoid using default priors.`
 
+## Update from Lizzie on whether brms models scale phylogeny (as pgls does in caper). 
+Short answer -- seems like, yes it does. Estimates from brms model are most similar to pgls with lambda allowed to vary. Interestingly, caper estimates a larger lambda than brms does (below code from Lizzie's file pglsbrms.R on her laptop; not on OSPREE repo) ...
+
+`library(ape)`
+`library(caper)`
+`library(brms)`
+
+`# using brms vignette data `
+`phylo <- ape::read.nexus("https://paul-buerkner.github.io/data/phylo.nex")`
+`data_simple <- read.table(`
+  `"https://paul-buerkner.github.io/data/data_simple.txt", `
+  `header = TRUE`
+`)`
+`head(data_simple)`
+
+`# run pgls models with and without allow lambda to vary`
+`datsimp <- comparative.data(phylo, data_simple, phylo, vcv=TRUE, vcv.dim=3)`
+`pgls.varlam <- pgls(phen ~ cofactor, data=datsimp, lambda='ML', delta='ML')`
+`pgls.basic <- pgls(phen ~ cofactor, data=datsimp)`
+
+`summary(pgls.varlam)`
+`summary(pgls.basic)`
+
+`# brms simple phylo model`
+`A <- ape::vcv.phylo(phylo)`
+
+`model_simple <- brm(`
+  `phen ~ cofactor + (1|phylo), data = data_simple, `
+  `family = gaussian(), cov_ranef = list(phylo = A),`
+  `prior = c(`
+    `prior(normal(0, 10), "b"),`
+    `prior(normal(0, 50), "Intercept"),`
+    `prior(student_t(3, 0, 20), "sd"),`
+    `prior(student_t(3, 0, 20), "sigma")`
+  `)`
+`)`
+
+`summary(model_simple)`
+
+`plot(model_simple, N = 2, ask = FALSE)`
+
+`# website says: The so called phylogenetic signal (often symbolize by lambda) can be computed with the hypothesis method and is roughly lambda=0.7 for this example.`
+`hyp <- "sd_phylo__Intercept^2 / (sd_phylo__Intercept^2 + sigma^2) = 0"`
+`(hyp <- hypothesis(model_simple, hyp, class = NULL))`
 
 ## Notes on 19 November 2019 update ...
 Simple option -- get mean per species: days to bb ~ int + mean_photo + mean_force + mean_chill
