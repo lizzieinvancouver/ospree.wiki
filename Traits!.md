@@ -38,7 +38,7 @@ Are there additional functional traits that covary with phenology and are likely
 
 What is the relationship between SLA (or trait x) and the species specific chilling (or forcing, or photoperiod) coefficient in the ospree model?
 
-##Climate change scenario:
+## Climate change scenario:
 Chilling will go down, forcing will go up, photoperiod will stay the same.
 
 
