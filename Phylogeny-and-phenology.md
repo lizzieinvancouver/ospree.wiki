@@ -14,6 +14,30 @@ Clarifications:
 We had doubts regarding the shapes of priors plotted together with lambdas. Here what BRMS does (priors plotted come from the priors in the model):
 
 
+`Among others, \code{hypothesis} computes an evidence ratio
+#'   (\code{Evid.Ratio}) for each hypothesis. For a one-sided hypothesis, this
+#'   is just the posterior probability (\code{Post.Prob}) under the hypothesis
+#'   against its alternative. That is, when the hypothesis is of the form
+#'   \code{a > b}, the evidence ratio is the ratio of the posterior probability
+#'   of \code{a > b} and the posterior probability of \code{a < b}. In this
+#'   example, values greater than one indicate that the evidence in favor of
+#'   \code{a > b} is larger than evidence in favor of \code{a < b}. For an
+#'   two-sided (point) hypothesis, the evidence ratio is a Bayes factor between
+#'   the hypothesis and its alternative computed via the Savage-Dickey density
+#'   ratio method. That is the posterior density at the point of interest
+#'   divided by the prior density at that point. Values greater than one
+#'   indicate that evidence in favor of the point hypothesis has increased after
+#'   seeing the data. In order to calculate this Bayes factor, all parameters
+#'   related to the hypothesis must have proper priors and argument
+#'   \code{sample_prior} of function \code{brm} must be set to \code{"yes"}.
+#'   Otherwise \code{Evid.Ratio} (and \code{Post.Prob}) will be \code{NA}.
+#'   Please note that, for technical reasons, we cannot sample from priors of
+#'   certain parameters classes. Most notably, these include overall intercept
+#'   parameters (prior class \code{"Intercept"}) as well as group-level
+#'   coefficients. When interpreting Bayes factors, make sure that your priors
+#'   are reasonable and carefully chosen, as the result will depend heavily on
+#'   the priors. In particular, avoid using default priors.`
+
 
 ## Notes on 19 November 2019 update ...
 Simple option -- get mean per species: days to bb ~ int + mean_photo + mean_force + mean_chill
