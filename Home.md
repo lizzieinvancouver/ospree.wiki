@@ -18,10 +18,10 @@
 * Finish chilling code (Cat) 
 * Try to finish cleaning TRY (TRY team) 
 * limiting cues sent around (Lizzie) 
-* Nacho does phylogeny at species*level (Nacho)
+* Phylogeny at species-level (Nacho)
 * European ranges done (Nacho) 
-* Milestone for NA ranges
-* % budburst: Fitting to simulations
+* Goal for NA ranges (Dan)
+* % budburst: Fitting to simulations (Geoff)
 
 ## Meeting (12 November 2019)
 * Any important updates/questions from last week (that are not covered in the list below)?
