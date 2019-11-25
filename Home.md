@@ -1,7 +1,7 @@
 # Welcome to the ospree wiki!
 
 ## Plans for future OSPREE lab meetings
-* 4 December we'll goals/milestones for later December and mid-January and sign up for lab meetings next term
+* 4 December we'll set goals/milestones for later December and mid-January and sign up for lab meetings next term (please consult with your teams and have these ready **before** the meeting) and Lizzie will present short talk on budburst paper
 * Lab meetings will alternate across three formats: one week focused on one OSPREE project (e.g., phylogeny, traits, ranges, percent budburst), then one week with regular lab meetings, then one week focused on two OSPREE projects. Rinse and repeat. 
 
 ## Retreat 2019! (November 19-23)
