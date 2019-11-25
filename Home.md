@@ -1,7 +1,27 @@
 # Welcome to the ospree wiki!
 
+## Plans for future OSPREE lab meetings
+* 4 December we'll goals/milestones for later December and mid-January and sign up for lab meetings next term
+* Lab meetings will alternate across three formats: one week focused on one OSPREE project (e.g., phylogeny, traits, ranges, percent budburst), then one week with regular lab meetings, then one week focused on two OSPREE projects. Rinse and repeat. 
+
 ## Retreat 2019! (November 19-23)
+* Who attended? Dan B., Cat C., Mira G., Faith J., G. Legault, Deirdre L., Nacho M-C., Darwin S., Lizzie
 * What we worked on is reviewed [here](https://github.com/lizzieinvancouver/ospree/wiki/At-the-...-Retreat----what-we'll-be-working-on-(Nov-2019))
+* Discussed authorship on 23 November 2019 on ferry (Dan and Cat not present):
+1. percent budburst: uses best data from OSPREE, lead by Geoff (authorship is hard to know as much as may be very conceptual paper; milestone; everyone here agreed they would be okay not on it, except Geoff) 
+2. ranges: everyone at this retreat
+3. traits: everyone at this retreat 
+4. phylogeny: everyone at this retreat 
+5. performance -- set aside for now as not much OSPREE data (will probably advance outside of OSPREE framework, Lizzie will let everyone know)
+
+## Goals for 4 December
+* Finish chilling code (Cat) 
+* Try to finish cleaning TRY (TRY team) 
+* limiting cues sent around (Lizzie) 
+* Nacho does phylogeny at species*level (Nacho)
+* European ranges done (Nacho) 
+* Milestone for NA ranges
+* % budburst: Fitting to simulations
 
 ## Meeting (12 November 2019)
 * Any important updates/questions from last week (that are not covered in the list below)?
