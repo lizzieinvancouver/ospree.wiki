@@ -26,4 +26,5 @@ Always a highlight of the holiday season, we'll be doing our usual 'WhereDataCod
 * [Performance data](https://github.com/lizzieinvancouver/ospree/wiki/Performance-Data)
 * [Review our list of possible future directions](https://github.com/lizzieinvancouver/ospree/wiki/Future-directions)
 * Review any other future directions notes we have
+* There was a brief sub-discussion by the budburst ms team about writing up the declining sensitivities ([notes here](https://github.com/lizzieinvancouver/ospree/wiki/Statistical-artifacts-in-sensitivities))
 * Anything else?
