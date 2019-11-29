@@ -1,6 +1,6 @@
 ### Thoughts on what we want to do and what we could do
 * For it to be a happy paper ... we need a solution.
-* Re-do sliding windows and cheap method for FagSyl and BetPen
+* Re-do sliding windows and cheap method for FagSyl and BetPen (see issue #317)
 * Journals to consider: Biology Letters/TREE/Science/New Phytologist
 * Authors -- everyone who has been stuck listening about this: Ailene, Dan, Nacho, Cat, Lizzie
 * Propose to Isabelle to use process-based models to see what *would* happen if you did have a bigger effect of chilling; would you see changing sensitivities?
@@ -19,3 +19,4 @@
 * Declining sensitivities to temperature with climate change are not biological
 * Declining faith in declining sensitivities
 * Declining support for declining sensitivities
+* Temperatures effects are not declining with global warming
