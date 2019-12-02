@@ -1,3 +1,19 @@
+## Milestones
+
+## Short term Milestones
+- By Wednesday Dec 4: Run code and remove NA in TRY
+- Meet Monday Dec 9: Assigning tasks for break and data selection criteria 
+
+## Long term Milestones
+
+Mid January: 
+- Run preliminary analysis with mean values from bb analysis and model
+- Review literature on phenology and traits
+
+## Things to think about
+- accounting for phylogeny 
+- Overlap between BIEN and TRY 
+
 ## Update on 19 November 2019
 - *Afternoon goal* -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
 - To date we have used TRY and BIEN. 
