@@ -1,5 +1,6 @@
 ## Predictions on general range size?
 - Do we have any species with centroids in similar space and one small and one big range and see if there are effects?
+- See also photoperiod hypotheses
 
 ## Chilling
 - (Chilling H1) No chilling across range? Small or non-existent chilling cue **All our species get chilling.**
