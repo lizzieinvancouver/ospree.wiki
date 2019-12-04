@@ -1,3 +1,5 @@
+## Predictions on general range size?
+
 ## Chilling
 - (Chilling H1) No chilling across range? Small or non-existent chilling cue **All our species get chilling.**
 - (Chilling H2) High interannual variability in chilling across much of range then expect high chilling (low variability should be low chilling)
