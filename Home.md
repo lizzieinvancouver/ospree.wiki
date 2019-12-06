@@ -1,17 +1,35 @@
 # Welcome to the ospree wiki!
 
+## Mid-December goals
+* Ranges: get North American shape files and get started on extraction code and send around shape files plots for NA and Europe! Make sure all European species are done.
+* Phylogeny: re-run without gymnosperms
+* Limiting cues: send around draft to co-authors
+* Traits: finish cleaning TRY
+* Chilling code: Hopefully done
+
+## 15 January 2020
+* Traits: present preliminary figure & agree on decisions made
+* Percent budburst
+* Ranges check-in: All North American & European data ready?
+
+## 22 January 2020
+* Phylogeny: Give talk that could be an outline of paper
+
+## 5 February 2020
+* Ranges: Preliminary models
+
 ## Plans for future OSPREE lab meetings
 * 4 December we'll set goals/milestones for later December and mid-January and sign up for lab meetings next term (please consult with your teams and have these ready **before** the meeting) and Lizzie will present short talk on budburst paper
 * **Lab meetings in Spring 2020** will alternate across three formats: one week focused on one OSPREE project (e.g., phylogeny, traits, ranges, percent budburst), then one week with regular lab meetings, then one week focused on two OSPREE projects. Rinse and repeat. [Read up on git milestones here](https://help.github.com/en/github/managing-your-work-on-github/about-milestones). When it's your team's week you should arrive with an update, questions and a new set of issues and milestones you'll next be working on.  
 
-## Goals for 4 December
-* Finish chilling code (Cat) 
-* Try to finish cleaning TRY (TRY team) 
-* limiting cues sent around (Lizzie) 
-* Phylogeny at species-level (Nacho)
-* European ranges done (Nacho) 
+## Meeting on 4 December 2019
+* Finish chilling code (Cat, working on it, should be done before Christmas break, will email everyone when ready -- REMEMBER TO UPDATE YOUR MODEL RESULTS then!)
+* Try to finish cleaning TRY (TRY team, working on it, need to split across computers) 
+* limiting cues sent around (Lizzie, no -- sorry -- next week!) 
+* Phylogeny at species-level (Done!but need to update)
+* European ranges done (Nacho, close!) 
 * Goal for NA ranges (Dan)
-* % budburst: Fitting to simulations (Geoff)
+* % budburst: Fitting to simulations (Geoff, no, but next goal is to solve scaling issue, see issue [(#306)](https://github.com/lizzieinvancouver/ospree/issues/306)
 
 ## Retreat 2019! (November 19-23)
 * Who attended? Dan B., Cat C., Mira G., Faith J., G. Legault, Deirdre L., Nacho M-C., Darwin S., Lizzie
