@@ -7,6 +7,9 @@
 * Traits: finish cleaning TRY
 * Chilling code: Hopefully done
 
+# Lab meetings in Spring 2020
+We will alternate across three formats: one week focused on one OSPREE project (e.g., phylogeny, traits, ranges, percent budburst), then one week with regular lab meetings, then one week focused on two OSPREE projects. Rinse and repeat. [Read up on git milestones here](https://help.github.com/en/github/managing-your-work-on-github/about-milestones). When it's your team's week you should arrive with an update, questions and a new set of issues and milestones you'll next be working on.  
+
 ## 15 January 2020
 * Traits: present preliminary figure & agree on decisions made
 * Percent budburst
@@ -18,9 +21,6 @@
 ## 5 February 2020
 * Ranges: Preliminary models
 
-## Plans for future OSPREE lab meetings
-* 4 December we'll set goals/milestones for later December and mid-January and sign up for lab meetings next term (please consult with your teams and have these ready **before** the meeting) and Lizzie will present short talk on budburst paper
-* **Lab meetings in Spring 2020** will alternate across three formats: one week focused on one OSPREE project (e.g., phylogeny, traits, ranges, percent budburst), then one week with regular lab meetings, then one week focused on two OSPREE projects. Rinse and repeat. [Read up on git milestones here](https://help.github.com/en/github/managing-your-work-on-github/about-milestones). When it's your team's week you should arrive with an update, questions and a new set of issues and milestones you'll next be working on.  
 
 ## Meeting on 4 December 2019
 * Finish chilling code (Cat, working on it, should be done before Christmas break, will email everyone when ready -- REMEMBER TO UPDATE YOUR MODEL RESULTS then!)
