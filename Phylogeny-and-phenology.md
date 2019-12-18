@@ -1,6 +1,42 @@
 # They sound similar, but are they?
 See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issues/297).
 
+## Refs
+
+Some good refs (older, hopefully people can add newer):
+
+Davies et al. 2013, Journal of Ecology, Phylogenetic conservatism in plant phenology
+
+Munguia-Rosas et al. 2011, ELE, Meta-analysis of phenotypic selection on flowering phenology suggests that early flowering plants are favoured -- this paper has a lot of issues: they think that they found selection for earlier-flowering but it disappears when corrected for phylogeny so that means we just have a massive bias in the species we study -- I think this is an important point in the phenology literature where so much is focused on Fagus for example, anyway (I can send a marked up PDF) and it is prevalent in the literature so worth citing.
+
+Ackerly et al. 2009, PNAS, Conservatism and diversification of plant functional traits: Evolutionary rates versus phylogenetic signal -- always good to cite and re-read when thinking on signal
+
+Bolmgren & Cowan 2008, Oikos, Time - size tradeoffs: a phylogenetic comparative study of flowering time, plant height and seed mass in a north-temperate flora (really good paper)
+
+Kochmer & Handel, 1986, EcoMonographs, Contraints and competition in the evolution of flowering phenology -- classic, original work on this topic (but for flowering)
+
+Willis et al. 2008, PNAS, Phylogenetic patterns of species loss in Thoreau's woods are driven by climate change -- just a classic to cite about phylogenetic signal and phenology
+
+Zohner et al. 2017, ELE, Spring predictability explains different leaf‐out strategies in the woody floras of North America, Europe and East Asia -- my recollection is this paper is a bit wonky, but we should re-read and see how/if our results contrast
+
+## Notes from Lizzie (17 Dec 2019)
+
+In 'Phylogenetic conservatism in plant phenology' (Davies 2013, Journal of Ecology) we try to tackle phylogenetic signal in phenology across sites it's still a little unsatisfying. The more recent paper by Rafferty (2017, A global test for phylogenetic signal in shifts in ﬂowering time under climate change, Journal of Ecology) using identical data and questionable methods is even less satisfying.
+
+So we have a big chance here to model the cues, instead of the resulting phenotype and I think we should really push that (does anyone know of a similar study that does this? For example, growth per g of nitrogen or such?). One way I suggest we do this is by including both:
+(a) phylogenetic signal on the cues (which we have).
+(b) phylogenetic signal on the outcome of the cues -- that is, we could calculate budburst day given our model (maybe a model without phylogeny?) under perhaps two scenarios: 
+	(b1) High chill, long-ish photoperiod, and moderate forcing (regular scenario)
+	(b2) Low chill, shorter photoperiod, higher forcing (climate change scenario)
+The trick will be first, which model to use to calculate these values and how to keep the paper then logically consistent. 
+
+Some questions we need to answer:
+(A) How do we approach wanting to use species-level output from the models and wanting to fit phylogenetically-informed models? I think our current approach of using phylo-corrected and uncorrected models is fine, but we should discuss.
+(B) How do we want to pitch this paper? About phenology? About moving beyond phenotypes?
+(C) Do we want to compare North America and Europe somehow? 
+(D) Do we want to add any traits or range stuff?
+(E) Can people add refs? Especially recent refs and refs about leafout and budburst? We also should have some refs on WITHIN-species variation.
+
 ## Notes on 22 November 2019 update ...
 
 The model with random species and phylogeneies on the slopes (and on the intercepts) drives the CIs of the fixed effects to overlap with zero (perhaps due to 'overparameterization'?). So not ideal.
