@@ -31,7 +31,7 @@ Some models to guide these notes:
 
 (3) bb ~ alpha + phylogeny
 
-A big idea with phylogeny in eco-evo lit is that phylogeny acts a latent parameter to suck up excess variation. So, it would interesting to test this (assuming we see low phylogenetic signal in our models, do we? which would mean we can sort of assume we have most of the relevant predictors -- see eqn 1): if we drop predictors from our model do estimates hold? For example, if we compare eqn (1) to eqn (2) does forcing effect stay somewhat similar? (Or even eqn (2) versus (3)?) We expect they would *if* phylogeny is acting as the latent parameter we expect it should.
+A big idea with phylogeny in eco-evo lit is that phylogeny acts a latent parameter to suck up excess variation by accounting for important stuff you didn't measure (the idea being that that important stuff correlates with the phylogeny). So, it would interesting to test this (assuming we see low phylogenetic signal in our models, do we? which would mean we can sort of assume we have most of the relevant predictors -- see eqn 1): if we drop predictors from our model do estimates hold? For example, if we compare eqn (1) to eqn (2) does forcing effect stay somewhat similar? (Or even eqn (2) versus (3)?) We expect they would *if* phylogeny is acting as the latent parameter we expect it should (but Lizzie notes that here it's experimental treatments, not species traits or such, so it's pretty messy).
 
 Talking with JD he also suggested we can plot estimated BB from of eqn 1 (i.e., plug in values for force/chill/photo and get bb dates) on phylogenetic tree and that it's not circular (but then he said he wanted to think on this more). And also plot chill, force, photo estimates from this model. 
 
