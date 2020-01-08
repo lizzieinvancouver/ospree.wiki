@@ -5,6 +5,8 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 
 Some good refs (older, hopefully people can add newer):
 
+Austen et al. 2017, New Phyt, [Paradox of early flowering](https://nph.onlinelibrary.wiley.com/doi/epdf/10.1111/nph.14580)
+
 Davies et al. 2013, Journal of Ecology, Phylogenetic conservatism in plant phenology
 
 Munguia-Rosas et al. 2011, ELE, Meta-analysis of phenotypic selection on flowering phenology suggests that early flowering plants are favoured -- this paper has a lot of issues: they think that they found selection for earlier-flowering but it disappears when corrected for phylogeny so that means we just have a massive bias in the species we study -- I think this is an important point in the phenology literature where so much is focused on Fagus for example, anyway (I can send a marked up PDF) and it is prevalent in the literature so worth citing.
@@ -18,6 +20,18 @@ Kochmer & Handel, 1986, EcoMonographs, Contraints and competition in the evoluti
 Willis et al. 2008, PNAS, Phylogenetic patterns of species loss in Thoreau's woods are driven by climate change -- just a classic to cite about phylogenetic signal and phenology
 
 Zohner et al. 2017, ELE, Spring predictability explains different leaf‐out strategies in the woody floras of North America, Europe and East Asia -- my recollection is this paper is a bit wonky, but we should re-read and see how/if our results contrast
+
+## More notes from Lizzie (8 Jan 2020, from chatting with J. Davies on 30 Dec 2019)
+
+Some models to guide these notes:
+
+(1) bb ~ alpha + forcing + chill + photo + phylogeny
+(2) bb ~ alpha + force + phylogeny
+(3) bb ~ alpha + phylogeny
+
+A big idea with phylogeny in eco-evo lit is that phylogeny acts a latent parameter to suck up excess variation. So, it would interesting to test this (assuming we see low phylogenetic signal in our models, do we? which would mean we can sort of assume we have most of the relevant predictors -- see eqn 1): if we drop predictors from our model do estimates hold? For example, if we compare eqn (1) to eqn (2) does forcing effect stay somewhat similar? (Or even eqn (2) versus (3)?) We expect they would *if* phylogeny is acting as the latent parameter we expect it should.
+
+Talking with JD he also suggested we can plot estimated BB from of eqn 1 (i.e., plug in values for force/chill/photo and get bb dates) on phylogenetic tree and that it's not circular (but then he said he wanted to think on this more). And also plot chill, force, photo estimates from this model. 
 
 ## Notes from Lizzie (17 Dec 2019)
 
