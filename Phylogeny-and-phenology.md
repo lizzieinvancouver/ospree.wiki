@@ -1,6 +1,18 @@
 # They sound similar, but are they?
 See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issues/297).
 
+## List of tasks for March meeting on phylogenies
+
+- Compare coefficients across models and species subsets
+
+- Consider exploring other metrics of phylogenetic signal (e.g. unbiased Blomberg's K) 
+
+- Fit a PMM model at the generic level, where species variation is analogous to intra-specific variation in Joly et al. (2019). Doing this would help determining if varying estimates across species subsets has to do with the statistical power of the analyses. 
+
+- Explore simulations (i.e. simulate BM traits, collapse terminal branches, compute H2, repeat) to better understand how PMM is affected by polytomies.
+
+
+
 ## Refs
 
 Some good refs (older, hopefully people can add newer):
