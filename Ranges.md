@@ -34,3 +34,16 @@
 
 Estimate, Est.Error
 Intercept      (-9.87,      8.67)   meanSDchill     (0.54,      0.38)   meanSDforce     (0.01,      0.07)  
+
+
+## Update For March 2020
+- We went back and used an unsatisfying lit. review to revise our hypotheses and clarify our assumptions.
+Assumptions:
+* Chilling matters, and the window over which we choose to calculate it will influence results.
+* Late season frost is a constraint of spring phenology
+* Inter-specific variation in cue sensitivity swamps local adaptation (this seems more true in N.A. than EU.
+
+Hypotheses:
+* Higher photoperiod sensitivity ~ range geography (higher latitude range centriod with great NS range extent).
+* High intra-annual variation in one temperature cue ~high sensitivity to the other.
+* Also, does high range geography correlate with higher chilling as a few papers state.
