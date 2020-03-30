@@ -38,6 +38,7 @@ Intercept      (-9.87,      8.67)   meanSDchill     (0.54,      0.38)   meanSDfo
 
 ## Update For March 2020
 - We went back and used an unsatisfying lit. review to revise our hypotheses and clarify our assumptions.
+
 Assumptions:
 * Chilling matters, and the window over which we choose to calculate it will influence results.
 * Late season frost is a constraint of spring phenology
