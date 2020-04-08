@@ -1,12 +1,10 @@
 # Welcome to the ospree wiki!
 
 ## 8 April 2020 lab meeting
-Ranges:
-* Check in on issues: [330](https://github.com/lizzieinvancouver/ospree/issues/330) and [346](https://github.com/lizzieinvancouver/ospree/issues/346) and [197](https://github.com/lizzieinvancouver/ospree/issues/197)
+* Ranges:Check in on issues: [330](https://github.com/lizzieinvancouver/ospree/issues/330) and [346](https://github.com/lizzieinvancouver/ospree/issues/346) and [197](https://github.com/lizzieinvancouver/ospree/issues/197)
 * Progress on issue [366](https://github.com/lizzieinvancouver/ospree/issues/366)
-Phylogeny next week
-
-Issues with papers
+* Phylogeny next week -- tasks!
+* Issues with papers
 
 ## Mid-December goals
 * Ranges: get North American shape files and get started on extraction code and send around shape files plots for NA and Europe! Make sure all European species are done.
