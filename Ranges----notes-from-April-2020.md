@@ -1,0 +1,6 @@
+## Assumptions & constraints
+We assume that budburst cues help species avoid losing tissue to frost. Cues should thus be constrained to help plants:
+* Avoid leafing out in the winter (chilling)
+* Avoid leafing out too early in the spring (maybe chilling, primarily forcing and photoperiod)
+We also note that because these constraints occur within a community of species there will still be variability in these cues -- that is, some competitively inferior species will likely risk frost damage to leaf out before other species that are superior resource competitors. 
+
