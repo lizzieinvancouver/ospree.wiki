@@ -7,3 +7,5 @@ Also:
 * Inter-specific variation in cue sensitivity swamps local adaptation (this seems more true in N.A. than Europe).
 
 A little on our methods can be found in issue [#197](https://github.com/lizzieinvancouver/ospree/issues/197)
+
+Need to better connect why we use climate data to ranges of species (geography)
