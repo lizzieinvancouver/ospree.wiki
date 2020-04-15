@@ -1,4 +1,8 @@
 # Welcome to the ospree wiki!
+## 15 April 2020 lab meeting
+* Quick check in on cleaning: [issue 322](https://github.com/lizzieinvancouver/ospree/issues/322), [issue 354](https://github.com/lizzieinvancouver/ospree/issues/354), issues 358-364
+* Phylogenetic mixed models
+* A link that may or may not work [here](http://collabedit.com/qxxh5)
 
 ## 8 April 2020 lab meeting
 * Ranges:Check in on issues: [330](https://github.com/lizzieinvancouver/ospree/issues/330) and [346](https://github.com/lizzieinvancouver/ospree/issues/346) and [197](https://github.com/lizzieinvancouver/ospree/issues/197)
