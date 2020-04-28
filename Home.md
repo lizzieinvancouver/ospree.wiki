@@ -3,7 +3,7 @@
 * Welcome our new lab server -- midge (who needs a better name)
 
 ## 29 April 2020
-* Looking ahead -- next week is Nacho?
+* [Looking ahead -- next week is Nacho?](https://github.com/temporalecologylab/labgit/wiki/Current-lab-meeting-schedule)
 * The traits team requests your help (Lizzie)
 * Data check up!
 
