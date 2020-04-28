@@ -1,4 +1,12 @@
 # Welcome to the ospree wiki!
+## Someday
+* Welcome our new lab server -- midge (who needs a better name)
+
+## 29 April 2020
+* Looking ahead -- next week is Nacho?
+* The traits team requests your help (Lizzie)
+* Data check up!
+
 ## 15 April 2020 lab meeting
 * Quick check in on cleaning: [issue 322](https://github.com/lizzieinvancouver/ospree/issues/322), [issue 354](https://github.com/lizzieinvancouver/ospree/issues/354), issues 358-364
 * Phylogenetic mixed models
