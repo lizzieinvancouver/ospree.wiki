@@ -19,7 +19,7 @@ Some good refs (older, hopefully people can add newer):
 
 Austen et al. 2017, New Phyt, [Paradox of early flowering](https://nph.onlinelibrary.wiley.com/doi/epdf/10.1111/nph.14580)
 
-Davies et al. 2013, Journal of Ecology, Phylogenetic conservatism in plant phenology
+Davies et al. 2013, Journal of Ecology, Phylogenetic conservatism in plant phenology (Lizzie is biased but she thinks this paper does a good job of discussing why and how it's hard to separate geography from phenology and what that matters to assessing the phlyogenetic signal)
 
 Munguia-Rosas et al. 2011, ELE, Meta-analysis of phenotypic selection on flowering phenology suggests that early flowering plants are favoured -- this paper has a lot of issues: they think that they found selection for earlier-flowering but it disappears when corrected for phylogeny so that means we just have a massive bias in the species we study -- I think this is an important point in the phenology literature where so much is focused on Fagus for example, anyway (I can send a marked up PDF) and it is prevalent in the literature so worth citing.
 
@@ -31,7 +31,13 @@ Kochmer & Handel, 1986, EcoMonographs, Contraints and competition in the evoluti
 
 Willis et al. 2008, PNAS, Phylogenetic patterns of species loss in Thoreau's woods are driven by climate change -- just a classic to cite about phylogenetic signal and phenology
 
-Zohner et al. 2017, ELE, Spring predictability explains different leaf‐out strategies in the woody floras of North America, Europe and East Asia -- my recollection is this paper is a bit wonky, but we should re-read and see how/if our results contrast
+[A global test for phylogenetic signal in shifts in flowering time under climate change](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.12701) -- this paper does their stats wrong to the point that the findings are almost definitely wrong, but it's another good example of why to care about phylogeny and phenology
+
+[Zohner et al. 2017, ELE, Spring predictability explains different leaf‐out strategies in the woody floras of North America](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.12746), Europe and East Asia -- here's how Montgomery et al. 2020 review this paper: "There is growing evidence that suggests interannual spring temperature variability (STV) influences regional strategies in phenology (40). Species from areas with high STV have higher chilling requirements to ward against inappropriate leafing and subsequent frost damage (40). In addition, research suggests that regions with warmer, earlier springs house species with greater extent of photoperiodic control (29). Both high chilling re- quirements and photoperiodic control will constrain phenologi- cal shifts in response to climate change."
+
+Note the methods for Zohner paper refer back to a lot of other phenology papers; which refer to "Bayesian models for comparative analysis integrating phylogenetic uncertainty" https://bmcevolbiol.biomedcentral.com/articles/10.1186/1471-2148-12-102 This paper is about multiple trees, which I don't think is critical to our analysis, I can't tell if they then apply PGLS or PMM....
+
+[Zohner et al. 2016](https://www.nature.com/articles/nclimate3138) is also relevant I think
 
 ## More notes from Lizzie (15 Feb 2020, from chatting with J. Davies today)
 - Lizzie's take-home: I am not sure how useful our small subsets of data are (e.g., these 30 species we like the data from as they have multiple studies or such) -- these seemed useful for the budburst paper, but may be more confusing than we want here because we could instead be using natural cuts along the phylogeny. 
