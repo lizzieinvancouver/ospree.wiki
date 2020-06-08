@@ -13,7 +13,7 @@ We think it would be good to:
 * Then do climate of cues (the climate-cues across the ranges we have now) 
 * Then do some models of OSPREE-estimated cues x climate-range-estimated cues
 
-Our hypotheses [see slides from spring here](https://drive.google.com/file/d/1REk-__3XUF0IITLZEBOhjKzm4-BzCtR0/view)
+Our hypotheses ([see slides from spring here](https://drive.google.com/file/d/1REk-__3XUF0IITLZEBOhjKzm4-BzCtR0/view))
 * We like our latitude ones as sort of null or current models out in the lit
 * Otherwise we basically predict that species should have forcing cues, but if there is high variation in forcing then you need more cues (High variability in one cue should lead to dependence of other cues) ... this hypothesis could come from two places 
 * We discussed a two step hypothesis where if one cue is variable, you should have another cue but only if that cue is reliable (i.e., only add chilling if chilling is consistently met (low variance) most years)
