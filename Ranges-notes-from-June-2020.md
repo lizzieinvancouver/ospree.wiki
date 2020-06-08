@@ -1,4 +1,25 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+## Meetings 8-10 June 2020
+### Tasks for 9 June 2020
+* Cat posts a species list with NA versus Europe info
+* Cat keeps working on joint model and changes range estimates to be done as fixed effects by species (not partial pooling, for now at least)
+* Lizzie does main OSPREE models but splits the slopes for NA and Europe species 
+* Nacho keeps working on the climate but adds a few things (see below)
+* Dan makes a diagram or fake data or something to explain why our current metrics (mean and SD of each year across range for each year) likely capture spatial and interannual variation
+* Dan manipulates posteriors to look at NA/Europe and also all cues by latitude
+
+We think it would be good to:
+* Do cues x latitude models and see what we find
+* Then do climate of cues (the climate-cues across the ranges we have now) 
+* Then do some models of OSPREE-estimated cues x climate-range-estimated cues
+
+Our hypotheses:
+* We like our latitude ones as sort of null or current models out in the lit
+* Otherwise we basically predict that species should have forcing cues, but if there is high variation in forcing then you need more cues (High variability in one cue should lead to dependence of other cues) ... this hypothesis could come from two places 
+* We discussed a two step hypo
+
+Are we talking inter-annual or spatial variation? <br>
+We decided maybe
 
 ## Assumptions & constraints
 We assume that budburst cues help species avoid losing tissue to frost. Cues should thus be constrained to help plants:
