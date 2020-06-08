@@ -27,7 +27,7 @@ We decided to add these two metrics to our climate data so we can test how frost
 * STV (take mean of each month's minimum from March-May, then take SD over years)
 * Calculate date of last day before (July 1?) of -5C *and* accumulated GDD before them (Jan 1 to that date)
 
-## Assumptions & constraints
+## Assumptions & constraints (last updated April 2020)
 We assume that budburst cues help species avoid losing tissue to frost. Cues should thus be constrained to help plants:
 * Avoid leafing out in the winter (use chilling for this `generally`)
 * Avoid leafing out too early in the spring (maybe chilling, primarily forcing and photoperiod)
