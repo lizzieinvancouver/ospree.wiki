@@ -18,10 +18,10 @@ Our hypotheses ([see slides from spring here](https://drive.google.com/file/d/1R
 * Otherwise we basically predict that species should have forcing cues, but if there is high variation in forcing then you need more cues (High variability in one cue should lead to dependence of other cues) ... this hypothesis could come from two places 
 * We discussed a two step hypothesis where if one cue is variable, you should have another cue but only if that cue is reliable (i.e., only add chilling if chilling is consistently met (low variance) most years)
 
-Are we talking inter-annual or spatial variation? <br>
+**Are we talking inter-annual or spatial variation?** <br>
 We decided maybe **both!** You can both evolve multiple cues to deal with interannual variation or to deal with climate variation across a range (so maybe your range covers the Mediterranean and you don't need chilling, but you have it because it works in the part of your range in Germany). We think this means you could model using the max(var(temporal), var(spatial)) as the predictor. 
 
-We spent a while talking about Zohner ... Zohner's hypothesis should depend on within year variability (not between years) because it is getting at warmth, then frost, right? 
+We spent a while talking about Zohner ... **Zohner's STV hypothesis **should depend on within year variability (not between years) because it is getting at warmth, then frost, right? 
 
 We decided to add these two metrics to our climate data so we can test how frost and STV compare to what we're looking at:
 * STV (take mean of each month's minimum from March-May, then take SD over years)
