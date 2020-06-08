@@ -13,13 +13,19 @@ We think it would be good to:
 * Then do climate of cues (the climate-cues across the ranges we have now) 
 * Then do some models of OSPREE-estimated cues x climate-range-estimated cues
 
-Our hypotheses:
+Our hypotheses [see slides from spring here](https://drive.google.com/file/d/1REk-__3XUF0IITLZEBOhjKzm4-BzCtR0/view)
 * We like our latitude ones as sort of null or current models out in the lit
 * Otherwise we basically predict that species should have forcing cues, but if there is high variation in forcing then you need more cues (High variability in one cue should lead to dependence of other cues) ... this hypothesis could come from two places 
-* We discussed a two step hypo
+* We discussed a two step hypothesis where if one cue is variable, you should have another cue but only if that cue is reliable (i.e., only add chilling if chilling is consistently met (low variance) most years)
 
 Are we talking inter-annual or spatial variation? <br>
-We decided maybe
+We decided maybe **both!** You can both evolve multiple cues to deal with interannual variation or to deal with climate variation across a range (so maybe your range covers the Mediterranean and you don't need chilling, but you have it because it works in the part of your range in Germany). We think this means you could model using the max(var(temporal), var(spatial)) as the predictor. 
+
+We spent a while talking about Zohner ... Zohner's hypothesis should depend on within year variability (not between years) because it is getting at warmth, then frost, right? 
+
+We decided to add these two metrics to our climate data so we can test how frost and STV compare to what we're looking at:
+* STV (take mean of each month's minimum from March-May, then take SD over years)
+* Calculate date of last day before (July 1?) of -5C *and* accumulated GDD before them (Jan 1 to that date)
 
 ## Assumptions & constraints
 We assume that budburst cues help species avoid losing tissue to frost. Cues should thus be constrained to help plants:
@@ -65,5 +71,3 @@ expansion
 * Quintero and Wiens: What determines the climatic niche width of species? The role of spatial and temporal climatic variation in three vertebrate clades ... seems to maybe test our question of "how climatic niche breadths of localities (i.e. temporal variation) are related to overall species climatic niche breadths (i.e. temporal and spatial variation)"
 
 * Stevens et al. 1989: "It is suggested that the greater annual range of climatic conditions to which individuals in high-latitude environments are exposed relative to what low-latitude organisms face has favored the evolution of broad climatic tolerances in high-latitude species. This broad tolerance of individuals from high latitudes has led to wider latitudinal extent in the geographical range of high-latitude species than of lower-latitude species."
-## Our hypotheses .... 
-[Most recent are here](https://drive.google.com/file/d/1REk-__3XUF0IITLZEBOhjKzm4-BzCtR0/view)
