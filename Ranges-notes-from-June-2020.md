@@ -1,7 +1,7 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 ## Meetings 8-10 June 2020
 ### Tasks for 9 June 2020
-* Cat posts a species list with NA versus Europe info
+* Cat posts a [species list](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/ranges/speciesbycontinent.txt) with NA versus Europe info
 * Cat keeps working on joint model and changes range estimates to be done as fixed effects by species (not partial pooling, for now at least)
 * Lizzie does main OSPREE models but splits the slopes for NA and Europe species 
 * Nacho keeps working on the climate but adds a few things (see below)
