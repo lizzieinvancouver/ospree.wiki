@@ -26,12 +26,12 @@ and photoperiod trade off
 expansion
 
 ### Other papers
-* Montgomery et al. 2020 finds ... and says:
+* [Montgomery et al. 2020](https://www.pnas.org/content/117/19/10397) finds ... and says:
 > There is growing evidence that suggests interannual spring temperature variability (STV) influences regional strategies in phenology (40). Species from areas with high STV have higher chilling requirements to ward against inappropriate leafing and subsequent frost damage (40). In addition, research suggests that regions with warmer, earlier springs house species with greater extent of photoperiodic control (29). Both high chilling requirements and photoperiodic control will constrain phenological shifts in response to climate change. Species with such constraints might be less able to take advantage of a longer active season but would likely also be less vulnerable to frost damage. Strong effects of geographic–climatic history mean that the effects of climate change on phenology of mixed species communities will be more difficult to predict....
 
 > We also found differences in effect size of warming among plant functional types and in relation to the species range (using center of geographic range in midcontinent as a proxy). Evergreen species had a lower effect size than deciduous species (Fig. 3; F1,1143 = 20.4, P < 0.0001). Within functional groups, species from more northern, colder climates advanced budburst more in response to warming (Fig. 3; F1,1143 = 10.4, P < 0.0013); low sample sizes within functional groups suggest this latter result should be considered cautiously.
 
-* Zohner et al. 2017 (Spring predictability...)
+* Zohner et al. 2017 (Spring predictability... [link to Zohner paper](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.12746))
 
 > Temperate woody plants face a trade‐off between early carbon gain (early leaf expansion) and avoidance of frost damage (late leaf expansion) (Cannell 1997). In regions with an unpredictable winter progression, plants should have evolved ‘safe’ leaf‐out strategies allowing them to delay leaf unfolding until the risk of frost damage has passed (Lechowicz 1984; Körner & Basler 2010). This leads to the expectation that in such regions, chilling requirements should be high because this would help plants to avoid precocious bud development under early warm spells. In contrast, in regions with a predictable advent of spring, warming cues should be sufficient to guide leaf‐out into frost‐free periods (Körner & Basler 2010). 
 
