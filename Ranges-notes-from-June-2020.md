@@ -1,7 +1,10 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+## Next meetings are 8-10 July 2020! (8:30-10:30)
+
 ## Meetings 8-10 June 2020
 ### Tasks for 10+ June 2020
 * Dan adds model lines to his latitude data plots ... 
+* Dan looks at range extent and variability for the European data
 * Cat and Nacho working on NA climate
 * Cat keeps working on joint models
 * Lizzie works on which species go in model and how 
