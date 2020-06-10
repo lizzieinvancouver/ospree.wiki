@@ -1,5 +1,6 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 ## Next meetings are 8-10 July 2020! (8:30-10:30)
+* Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
 ## Meetings 8-10 June 2020
 ### Tasks for 10+ June 2020
@@ -14,7 +15,6 @@
 * Maps of cues across ranges -- climate means (trying to understand how how much does latitude --mean-midpoint, max, min, extent -- predicts climate temporal variability)
 * Does temporal variability predicts spatial variability? If so, we can skip over looking at spatial versus temporal variability so much. 
 * Try to understand what latitude extent captures also ...
-* Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
 ### Tasks for 9 June 2020
 * Cat posts a [species list](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/ranges/speciesbycontinent.txt) with NA versus Europe info
