@@ -1,5 +1,18 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 ## Meetings 8-10 June 2020
+### Tasks for 10+ June 2020
+* Dan adds model lines to his latitude data plots ... 
+* Cat and Nacho working on NA climate
+* Cat keeps working on joint models
+* Lizzie works on which species go in model and how 
+* Dan cleans up the ranges folder 
+* Which climate to plot? GDD, GDD.lastfrost, SDev.Tmins, mean.chill.utah, mean.chill.portions
+* Maps of cues across ranges -- climate temporal variability (trying to understand how how much does latitude --mean-midpoint, max, min, extent -- predicts climate temporal variability)
+* Maps of cues across ranges -- climate means (trying to understand how how much does latitude --mean-midpoint, max, min, extent -- predicts climate temporal variability)
+* Does temporal variability predicts spatial variability? If so, we can skip over looking at spatial versus temporal variability so much. 
+* Try to understand what latitude extent captures also ...
+* Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
+
 ### Tasks for 9 June 2020
 * Cat posts a [species list](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/ranges/speciesbycontinent.txt) with NA versus Europe info
 * Cat keeps working on joint model and changes range estimates to be done as fixed effects by species (not partial pooling, for now at least)
