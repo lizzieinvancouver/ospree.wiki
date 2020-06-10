@@ -6,7 +6,7 @@
 ### Tasks for 10+ June 2020
 * Dan adds model lines to his latitude data plots ... 
 * Dan looks at range extent and variability for the European data
-* Cat and Nacho working on NA climate
+* Cat and Nacho working on NA climate; and Nacho makes plots -- see below!
 * Cat keeps working on joint models
 * Lizzie works on which species go in model and how 
 * Dan cleans up the ranges folder 
