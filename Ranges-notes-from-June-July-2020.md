@@ -3,6 +3,8 @@
 * Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
 ## To do for 9 July 2020
+** Everyone! Clean up your files in analyses/ranges **
+
 * Nacho makes one big map encompassing all ranges for the variables we're looking at
 * Nacho checks on weird patterning in the SD maps (northern areas showing stairstep pattern)
 * Nacho checks coloring on GDD.lastfrost plots (quantile plots)
@@ -13,7 +15,6 @@
 * Someday -- Cat will try some trouble-shooting tweaks for joint models
 * Lizzie works on issue #379
 * Dan will make some figures relating to hypothes from the data we have
-*** Everyone! Clean up your files in analyses/ranges **
 * Discuss tomorrow -- one big map of Europe and NA and look at the ranges cut in or out. 
 
 
