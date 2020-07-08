@@ -3,7 +3,7 @@
 * Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
 ## To do for 9 July 2020
-** Everyone! Clean up your files in analyses/ranges **
+**Everyone!** Clean up your files in analyses/ranges
 
 * Nacho makes one big map encompassing all ranges for the variables we're looking at
 * Nacho checks on weird patterning in the SD maps (northern areas showing stairstep pattern)
