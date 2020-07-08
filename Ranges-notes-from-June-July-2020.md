@@ -3,6 +3,7 @@
 * Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
 ## To do for 9 July 2020
+* Nacho makes one big map encompassing all ranges for the variables we're looking at
 * Nacho checks on weird patterning in the SD maps (northern areas showing stairstep pattern)
 * Nacho checks coloring on GDD.lastfrost plots (quantile plots)
 * Nacho makes plots by latitude for all variables (for European and, eventually, NA spp)
