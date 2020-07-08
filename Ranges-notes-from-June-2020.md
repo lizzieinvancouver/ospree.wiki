@@ -2,6 +2,20 @@
 ## Next meetings are 8-10 July 2020! (8:30-10:30)
 * Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
+## Meetings 8-10 July 2020
+* Dan showed plots that temporal and spatial variability don't necessarily go in the same direction 
+* Nacho made amazing plots for European species, but wants to check some weird issues in the SD plots (northern areas showing stairstep pattern)
+* We discussed at the end asking everyone to clean stuff
+* STV (Zohner) SD of the mean minimum of March-May (higher STV is lower predicatbility) ... Our MeanTmin is Mean tmin across March-May (upper right of SDS and lower left of Means should be the same), but looking quickly GDD versus last frost does not agree 
+* Cat has been doing a ton of work on the joint models -- we talked about some changes to trouble-shoot
+* Lizzie works on issue #379
+* Nacho checks coloring on GDD.lastfrost plots
+* Nacho plots Cat's NA climate data -- see climoutput folder (Cat will merge the files into one per species and report back)
+* Cat helps review Nacho's code (Get_range_ospree_full.R)
+* Dan will make some figures from the data we have!
+
+* Discuss tomorrow -- one big map of Europe and NA and look at the ranges cut in or out. 
+
 ## Meetings 8-10 June 2020
 ### Tasks for 10+ June 2020
 * Dan adds model lines to his latitude data plots ... 
