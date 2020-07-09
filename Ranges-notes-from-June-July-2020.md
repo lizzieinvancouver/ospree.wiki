@@ -2,6 +2,15 @@
 ## Next meetings are 8-10 July 2020! (8:30-10:30)
 * Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
 
+Tasks for next ...
+* Nacho does NA maps
+
+Nacho's maps
+* SDev.Tmins mean -- average (across years) of the SD of the minimum temperatures (get SD of each year and then take mean) ... months should be March 1 - May 31 
+* MeanTmins std dev -- SD of meanTmins (similar to STV we believe) 
+* MeanTmins std dev -- Nacho will check on Turkey having a stripe
+* Temporal versus spatial (geo) means (see fig) Temp_vs_Geo_climatevar_EUsps of the climate variables -- these are NOT correlated; some weird outlier species -- are they same ones across figures and which are they?
+
 ## To do for 9 July 2020
 **Everyone!** Clean up your files in analyses/ranges
 
