@@ -1,20 +1,33 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
-## Next meetings are 8-10 July 2020! (8:30-10:30)
-* Next meeting we look at plots and then we should be able to do the (cheap) models _the next day!_ ... 
+## Next meeting is 22 July 2020! (9am PDT // noon EDT // 6pm Spain)
 
-Tasks for next ...
+Tasks done before next meeting
+* Nacho figures out what is up with MeanTmins std dev in Turkey or at least re-colors so we can see variation there
 * Nacho does NA maps
+* Dan does cheap cue plots with means (instead of SD) and all cue x climate plots for NA
+* Dan does the cue x geographic plots for all species (do altogether and also break out Europe and NA)... try Cat's code for upper/lower 10% (these are the lat centroid, lat min and lat max by cue plots)
+* Lizzie works on issue #379 -- and comes up with new flags for this paper...
+* Cat makes some joint model progress
 
-Nacho's maps
+Tasks done at next meeting
+* Try to frame paper a little... a few notes from last meeting on that
+* Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
+* Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell
+
+## Notes from 9 July 2020
+Nacho's maps (continental_climate_variation.png)
 * SDev.Tmins mean -- average (across years) of the SD of the minimum temperatures (get SD of each year and then take mean) ... months should be March 1 - May 31 
 * MeanTmins std dev -- SD of meanTmins (similar to STV we believe) 
 * MeanTmins std dev -- Nacho will check on Turkey having a stripe
-
 
 Nacho's correlation plots
 * Temporal versus spatial (geo) means (see fig) Temp_vs_Geo_climatevar_EUsps of the climate variables -- these are NOT correlated; some weird outlier species -- are they same ones across figures and which are they?
 * Spatial correlations (Climate vs latitude_geo.means) -- stronger correlations here, but in part because we used fixed calendar windows where you will see geographic trends (if we capture post-spring in western Europe climate is stable, if we capture shoulder-season in Scandinavia it looks variable)
 * Temporal correlations (Climate vs latitude_temp.means) -- show two groups of species (would be interesting to know what they are) 
+
+Dan's plots:
+* Not much evidence of our hypothesis
+* Looked at range_startend_cues.pdf and decided we should continue to do these as they are informative (and range_size_cues.pdf, but decided those metrics less important)
 
 ## To do for 9 July 2020
 **Everyone!** Clean up your files in analyses/ranges
@@ -28,7 +41,7 @@ Nacho's correlation plots
 * Cat helps review Nacho's code (Get_range_ospree_full.R)
 * Someday -- Cat will try some trouble-shooting tweaks for joint models
 * Lizzie works on issue #379
-* Dan will make some figures relating to hypothes from the data we have
+* Dan will make some figures relating to hypotheses from the data we have
 * Discuss tomorrow -- one big map of Europe and NA and look at the ranges cut in or out. 
 
 
