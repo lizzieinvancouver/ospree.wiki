@@ -3,16 +3,17 @@
 
 Tasks done before next meeting
 * Nacho figures out what is up with MeanTmins std dev in Turkey or at least re-colors so we can see variation there
-* Nacho does NA maps
+* Nacho does NA (North American) maps
 * Dan does cheap cue plots with means (instead of SD) and all cue x climate plots for NA
 * Dan does the cue x geographic plots for all species (do altogether and also break out Europe and NA)... try Cat's code for upper/lower 10% (these are the lat centroid, lat min and lat max by cue plots)
-* Lizzie works on issue #379 -- and comes up with new flags for this paper...
+* Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 * Cat makes some joint model progress
 
 Tasks TO DO at next meeting
-* Try to frame paper a little... a few notes from last meeting on that
+* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
 * Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
+* Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
 
 ## Meetings 8-9 July 2020 
 
@@ -21,6 +22,8 @@ Nacho's maps (continental_climate_variation.png)
 * SDev.Tmins mean -- average (across years) of the SD of the minimum temperatures (get SD of each year and then take mean) ... months should be March 1 - May 31 
 * MeanTmins std dev -- SD of meanTmins (similar to STV we believe) 
 * MeanTmins std dev -- Nacho will check on Turkey having a stripe
+* We discussed how low GDD before last frost is and how little geographic variation it has, suggests our climate-by-fixed-months approach could be very bad for asking geographic questions. 
+* Also discussed how rare false springs may be, could be really important to species but rare enough that hard to estimate with just 60 or so years of climate data.
 
 Nacho's correlation plots
 * Temporal versus spatial (geo) means (see fig) Temp_vs_Geo_climatevar_EUsps of the climate variables -- these are NOT correlated; some weird outlier species -- are they same ones across figures and which are they?
