@@ -9,7 +9,7 @@ Tasks done before next meeting
 * Lizzie works on issue #379 -- and comes up with new flags for this paper...
 * Cat makes some joint model progress
 
-Tasks done at next meeting
+Tasks TO DO at next meeting
 * Try to frame paper a little... a few notes from last meeting on that
 * Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell
