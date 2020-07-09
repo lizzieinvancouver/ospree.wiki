@@ -9,7 +9,12 @@ Nacho's maps
 * SDev.Tmins mean -- average (across years) of the SD of the minimum temperatures (get SD of each year and then take mean) ... months should be March 1 - May 31 
 * MeanTmins std dev -- SD of meanTmins (similar to STV we believe) 
 * MeanTmins std dev -- Nacho will check on Turkey having a stripe
+
+
+Nacho's correlation plots
 * Temporal versus spatial (geo) means (see fig) Temp_vs_Geo_climatevar_EUsps of the climate variables -- these are NOT correlated; some weird outlier species -- are they same ones across figures and which are they?
+* Spatial correlations (Climate vs latitude_geo.means) -- stronger correlations here, but in part because we used fixed calendar windows where you will see geographic trends (if we capture post-spring in western Europe climate is stable, if we capture shoulder-season in Scandinavia it looks variable)
+* Temporal correlations (Climate vs latitude_temp.means) -- show two groups of species (would be interesting to know what they are) 
 
 ## To do for 9 July 2020
 **Everyone!** Clean up your files in analyses/ranges
