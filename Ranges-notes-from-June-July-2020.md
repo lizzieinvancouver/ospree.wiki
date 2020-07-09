@@ -14,7 +14,9 @@ Tasks done at next meeting
 * Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell
 
-## Notes from 9 July 2020
+## Meetings 8-9 July 2020 
+
+### Notes 9 July 2020
 Nacho's maps (continental_climate_variation.png)
 * SDev.Tmins mean -- average (across years) of the SD of the minimum temperatures (get SD of each year and then take mean) ... months should be March 1 - May 31 
 * MeanTmins std dev -- SD of meanTmins (similar to STV we believe) 
@@ -29,23 +31,7 @@ Dan's plots:
 * Not much evidence of our hypothesis
 * Looked at range_startend_cues.pdf and decided we should continue to do these as they are informative (and range_size_cues.pdf, but decided those metrics less important)
 
-## To do for 9 July 2020
-**Everyone!** Clean up your files in analyses/ranges
-
-* Nacho makes one big map encompassing all ranges for the variables we're looking at
-* Nacho checks on weird patterning in the SD maps (northern areas showing stairstep pattern)
-* Nacho checks coloring on GDD.lastfrost plots (quantile plots)
-* Nacho makes plots by latitude for all variables (for European and, eventually, NA spp)
-* Cat will merge the files into one per species and report back to Nacho
-* Nacho plots Cat's NA climate data -- see climoutput folder
-* Cat helps review Nacho's code (Get_range_ospree_full.R)
-* Someday -- Cat will try some trouble-shooting tweaks for joint models
-* Lizzie works on issue #379
-* Dan will make some figures relating to hypotheses from the data we have
-* Discuss tomorrow -- one big map of Europe and NA and look at the ranges cut in or out. 
-
-
-## Meetings 8-10 July 2020
+### 8 July 2020
 * Dan showed plots that temporal and spatial variability don't necessarily go in the same direction 
 * Nacho made amazing plots for European species, but wants to check some weird issues in the SD plots (northern areas showing stairstep pattern)
 * STV (Zohner) SD of the mean minimum of March-May (higher STV is lower predicatbility) ... Our MeanTmin is Mean tmin across March-May (upper right of SDS and lower left of Means should be the same), but looking quickly GDD versus last frost does not agree 
