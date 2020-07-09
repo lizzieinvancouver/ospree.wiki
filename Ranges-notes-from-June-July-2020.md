@@ -24,7 +24,7 @@ Nacho's maps (continental_climate_variation.png)
 
 Nacho's correlation plots
 * Temporal versus spatial (geo) means (see fig) Temp_vs_Geo_climatevar_EUsps of the climate variables -- these are NOT correlated; some weird outlier species -- are they same ones across figures and which are they?
-* Spatial correlations (Climate vs latitude_geo.means) -- stronger correlations here, but in part because we used fixed calendar windows where you will see geographic trends (if we capture post-spring in western Europe climate is stable, if we capture shoulder-season in Scandinavia it looks variable)
+* Spatial correlations (Climate vs latitude_geo.means) -- stronger correlations here, but in part because we used fixed calendar windows where you will see geographic trends (e.g., for some min temp variables, if we capture post-spring in western Europe climate is stable, if we capture shoulder-season in Scandinavia it looks variable)
 * Temporal correlations (Climate vs latitude_temp.means) -- show two groups of species (would be interesting to know what they are) 
 
 Dan's plots:
