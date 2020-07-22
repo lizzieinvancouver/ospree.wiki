@@ -8,6 +8,13 @@ Tasks to do before next meeting:
 * Lizzie and Dan work on intraspecific variation model
 * Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 
+Tasks TO DO at next meeting
+* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
+* Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
+* Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
+* Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
+* Side point: Calendar time adds a lot of spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
+
 ## Notes from 22 July 2020
 
 Discussed: *If* we think we should find trends, then what could dilute a signal? 
@@ -23,11 +30,7 @@ We also reviewed:
 * Someday: For Dan's cheap plots -- try Cat's code for upper/lower 10% (these are the lat centroid, lat min and lat max by cue plots)
 * Someday: Cat makes more joint model progress
 
-Tasks TO DO at next meeting
-* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
-* Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
-* Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
-* Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
+
 
 ## Meetings 8-9 July 2020 
 
