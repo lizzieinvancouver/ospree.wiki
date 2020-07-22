@@ -1,13 +1,27 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
-## Next meeting is 22 July 2020! (9am PDT // noon EDT // 6pm Spain)
 
-Tasks done before next meeting
-* Nacho figures out what is up with MeanTmins std dev in Turkey or at least re-colors so we can see variation there
-* Nacho does NA (North American) maps
-* Dan does cheap cue plots with means (instead of SD) and all cue x climate plots for NA
-* Dan does the cue x geographic plots for all species (do altogether and also break out Europe and NA)... try Cat's code for upper/lower 10% (these are the lat centroid, lat min and lat max by cue plots)
+## Next meeting is 5 August 2020! (9am PDT // noon EDT // 6pm Spain)
+
+Tasks to do before next meeting:
+* Nacho plots STV x GDD last frost
+* Figure out NA climate data snags and re do all plots
+* Lizzie and Dan work on intraspecific variation model
 * Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
-* Cat makes some joint model progress
+
+## Notes from 22 July 2020
+
+Discussed: *If* we think we should find trends, then what could dilute a signal? 
+* High intraspecific variation.... 
+* Phylogenetic effects
+* Multivariate space that has shaped the cue system that our hypotheses do not cover. 
+* What about community effects? If we think it's community effects, could we not point out that we have major clusters of species in our force x climate plots and -- if they co-occur -- doesn't this suggest that they are using different cues? Could we estimate range overlap and see if cues diverge (or would this be very tricky since small range species would be much more likely to overlap)? We need to remember to write up what we have found before going too far down another path. 
+
+We also reviewed:
+* Nacho worked on out what is up with MeanTmins std dev in Turkey or at least re-colors so we can see variation there: See STV_colorscale.png (re-colored so we can see variation there) - yes there is still a gradient
+* Dan made cheap cue plots with means (instead of SD) and all cue x climate plots for NA -- not much there, but need to update
+* Dan made the cue x geographic plots for all species (break out Europe and NA, need to add altogether) -- not much but need to update 
+* Someday: For Dan's cheap plots -- try Cat's code for upper/lower 10% (these are the lat centroid, lat min and lat max by cue plots)
+* Someday: Cat makes more joint model progress
 
 Tasks TO DO at next meeting
 * Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
