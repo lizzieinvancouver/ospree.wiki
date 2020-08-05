@@ -1,10 +1,11 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 
-## Next meeting is 5 August 2020! (9am PDT // noon EDT // 6pm Spain)
+## Next meeting is 19 August 2020! (9am PDT // noon EDT // 6pm Spain)
 
 Tasks to do before next meeting:
 * Nacho plots STV x GDD last frost
-* Figure out NA climate data snags and re do all plots
+* Figure out NA climate data snags and re do all plots (email everyone before)
+* Dan does new models (and emails everyone before)
 * Lizzie and Dan work on intraspecific variation model
 * Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 
@@ -14,6 +15,11 @@ Tasks TO DO at next meeting
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
 * Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
 * Side point: Calendar time adds a lot of spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
+
+## Notes from 5 August 2020!
+* Multi-cue: If you have variable forcing across range (or across time at one site) and high chilling then you want a high photoperiod cue ... we would then expect a chill cue ~ chillinrange x GDDuntillastfrost (Dan predicts it as a super-additive). You can make the same argument for forcing cues: force ~ chillinrange x GDDuntillastfrost. We decided to just run them (it's only four models, run NA and Europe separately for now). 
+* Discussed population model, decided nested is best and plan for Lizzie to figure out species with >1 pop and >3 (or 4) pops and email to Dan to work on more.
+
 
 ## Notes from 22 July 2020
 
