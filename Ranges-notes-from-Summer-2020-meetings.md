@@ -2,10 +2,23 @@
 
 ## Next meeting is 19 August 2020! (9am PDT // noon EDT // 6pm Spain)
 
+## Next meetings are 9-10 September
+* We need clean data by 26 August 2020 (this is all on Nacho, is there any way we can help?) 
+
+## Notes from 19 August 2020
+
+* Figure out what is up with LOW variation in plots STV x GDD last frost for Europe
+* Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots (email everyone before))
+* Remake the continental_cues.pdf with current data...
+* Dan: make the cheap plots nicer and check out the cluster of species in Europe with the same temp.mean variation
+* Dan does new (multi-parameter) models using just mean estimates from posteriors
+* More on intraspecific variation model [Issue on intraspecific model](https://github.com/lizzieinvancouver/ospree/issues/382) ... 
+* Dan will also look at population effects across continents (using posteriors and grouping by NA versus European spp.)
+
 Tasks to do before next meeting:
 * Nacho plots STV x GDD last frost
 * Figure out NA climate data snags and re do all plots (email everyone before)
-* Dan does new models (and emails everyone before)
+* Dan does new (multi-parameter) models (and emails everyone before)
 * Lizzie and Dan work on intraspecific variation model
 * Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 
