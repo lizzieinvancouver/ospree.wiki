@@ -5,22 +5,17 @@
 ## Next meetings are 9-10 September
 * We need clean data by 26 August 2020 (this is all on Nacho, is there any way we can help?) 
 
-## Notes from 19 August 2020
+Tasks to do before next meeting:
 
-* Figure out what is up with LOW variation in plots STV x GDD last frost for Europe
-* Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots (email everyone before))
-* Remake the continental_cues.pdf with current data...
+* Nacho and Cat: Add a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them
+* Nacho: Figure out what is up with LOW variation in plots STV x GDD last frost for Europe
+* Nacho: Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots -- email everyone when ready so we check them out in advance)
+* Dan: Remake the continental_cues.pdf with current data...
 * Dan: make the cheap plots nicer and check out the cluster of species in Europe with the same temp.mean variation
 * Dan does new (multi-parameter) models using just mean estimates from posteriors
-* More on intraspecific variation model [Issue on intraspecific model](https://github.com/lizzieinvancouver/ospree/issues/382) ... 
+* Dan (and Lizzie a little, maybe Cat helps too?) do more on intraspecific variation model [see notes in this issue](https://github.com/lizzieinvancouver/ospree/issues/382) ... 
 * Dan will also look at population effects across continents (using posteriors and grouping by NA versus European spp.)
 
-Tasks to do before next meeting:
-* Nacho plots STV x GDD last frost
-* Figure out NA climate data snags and re do all plots (email everyone before)
-* Dan does new (multi-parameter) models (and emails everyone before)
-* Lizzie and Dan work on intraspecific variation model
-* Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 
 Tasks TO DO at next meeting
 * Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
@@ -28,6 +23,16 @@ Tasks TO DO at next meeting
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
 * Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
 * Side point: Calendar time adds a lot of spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
+
+## Notes from 19 August 2020
+* Discussed a few things, main one to remember is that if we decide to estimate some of our climate models WITHIN species (using pop data) we need a plan for minimum data for it before we query OSPREE.
+
+Reviewed these tasks...
+* Nacho plots STV x GDD last frost
+* Figure out NA climate data snags and re do all plots (email everyone before)
+* Dan does new (multi-parameter) models (and emails everyone before)
+* Lizzie and Dan work on intraspecific variation model
+* Lizzie works on issue #379 -- and comes up with new flags for this paper...finalizes methods
 
 ## Notes from 5 August 2020!
 * Multi-cue: If you have variable forcing across range (or across time at one site) and high chilling then you want a high photoperiod cue ... we would then expect a chill cue ~ chillinrange x GDDuntillastfrost (Dan predicts it as a super-additive). You can make the same argument for forcing cues: force ~ chillinrange x GDDuntillastfrost. We decided to just run them (it's only four models, run NA and Europe separately for now). 
