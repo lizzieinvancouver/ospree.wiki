@@ -1,8 +1,6 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 
-## Next meeting is 19 August 2020! (9am PDT // noon EDT // 6pm Spain)
-
-## Next meetings are 9-10 September
+## Next meetings are 9-10 September! (9am PDT // noon EDT // 6pm Spain)
 * We need clean data by 26 August 2020 (this is all on Nacho, is there any way we can help?) 
 
 Tasks to do before next meeting:
