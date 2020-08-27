@@ -5,7 +5,7 @@
 
 Tasks to do before next meeting:
 
-* Nacho and Cat: Add a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them
+* Nacho and Cat: Add a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them 
 * Nacho: Figure out what is up with LOW variation in plots STV x GDD last frost for Europe
 * Nacho: Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots -- email everyone when ready so we check them out in advance) - this should be done! (by Cat 27 August 2020)
 * Dan: Remake the continental_cues.pdf with current data...
