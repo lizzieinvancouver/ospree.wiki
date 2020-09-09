@@ -1,12 +1,29 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 
-## Next meetings are 9-10 September! (9am PDT // noon EDT // 6pm Spain)
-* We need clean data by 26 August 2020 (this is all on Nacho, is there any way we can help?) 
+## Meetings are 9-10 September! (9am PDT // noon EDT // 6pm Spain)
+* Cat's issues with strips at a certain longitude are just visualization issue (looks fine in QGIS)
+* Nacho figured out what is up with LOW variation in plots STV x GDD last frost for Europe -- was a coding error
+* (Cat) Look at which cues are really common -- can we subset to one value of a cue and run model on other cues; look at covariation between cues and populations and remove some population effects from the model. Current file we think is: models_stanforranges.R
+* Finalize methods species selection (https://github.com/lizzieinvancouver/ospree/issues/379)
+* SD(Tmin means) which is STV -- Nacho will update his STV versus GDD plot and check Dan's stuff see cheap_modling.R 
+* Question -- do temporal and spatial variability do NOT correlate (Lizzie will work on this today: use Synthesis_climate_EUsps_corr and Synthesis_climate_NAMsps csv ... Nacho will point Lizzie to some R files)
+* Side-side point: Calendar time adds spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
+
+Paper should be about:
+* Cue versus geographic range and cue versus climate
+* and ....
+
+Tasks TO DO on Thursday .... 
+* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
+* Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
+* Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
+* Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
+* Side-side point: Calendar time adds spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
+
 
 Tasks to do before next meeting:
 
 * Nacho and Cat: Add a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them 
-* Nacho: Figure out what is up with LOW variation in plots STV x GDD last frost for Europe
 * Nacho: Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots -- email everyone when ready so we check them out in advance) - this should be done! (by Cat 27 August 2020)
 * Dan: Remake the continental_cues.pdf with current data...
 * Dan: make the cheap plots nicer and check out the cluster of species in Europe with the same temp.mean variation
@@ -14,13 +31,6 @@ Tasks to do before next meeting:
 * Dan (and Lizzie a little, maybe Cat helps too?) do more on intraspecific variation model [see notes in this issue](https://github.com/lizzieinvancouver/ospree/issues/382) ... 
 * Dan will also look at population effects across continents (using posteriors and grouping by NA versus European spp.)
 
-
-Tasks TO DO at next meeting
-* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
-* Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
-* Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
-* Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
-* Side point: Calendar time adds a lot of spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
 
 ## Notes from 19 August 2020
 * Discussed a few things, main one to remember is that if we decide to estimate some of our climate models WITHIN species (using pop data) we need a plan for minimum data for it before we query OSPREE.
