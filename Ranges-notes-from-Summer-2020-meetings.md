@@ -3,7 +3,7 @@
 ## Meetings are 9-10 September! (9am PDT // noon EDT // 6pm Spain)
 * Cat's issues with strips at a certain longitude are just visualization issue (looks fine in QGIS)
 * Nacho figured out what is up with LOW variation in plots STV x GDD last frost for Europe -- was a coding error
-* (Cat) Look at which cues are really common -- can we subset to one value of a cue and run model on other cues; look at covariation between cues and populations and remove some population effects from the model. Current file we think is: models_stanforranges.R
+* (Cat) Look at which cues are really common -- can we subset to one value of a cue and run model on other cues; look at covariation between cues and populations and remove some population effects from the model. Current file we think is: models_stanforranges.R (and [see this issue](https://github.com/lizzieinvancouver/ospree/issues/382))
 * Finalize methods species selection (https://github.com/lizzieinvancouver/ospree/issues/379)
 * SD(Tmin means) which is STV -- Nacho will update his STV versus GDD plot and check Dan's stuff see cheap_modling.R 
 * Question -- do temporal and spatial variability do NOT correlate (Lizzie will work on this today: use Synthesis_climate_EUsps_corr and Synthesis_climate_NAMsps csv ... Nacho will point Lizzie to some R files)
