@@ -6,7 +6,7 @@
 * Dan will start a document: [using cheap approach but with model lines](https://github.com/lizzieinvancouver/ospree/issues/384)
 * Cat will work on issue #379 (and see next point) and also continue work on [pop model](https://github.com/lizzieinvancouver/ospree/issues/382)
 * Lizzie and Cat will work on species selection (https://github.com/lizzieinvancouver/ospree/issues/379)... Lizzie can write it up once Cat confirms it's working
-* Lizzie will update plots to answer question -- do temporal and spatial variability correlate?
+* Lizzie will update plots to answer question -- do temporal and spatial variability correlate? (done)
 * Lizzie will get a meeting with Ben Cook (not 22 Sep, best for Dan Monday (not 3pm EDT) or Thursday 11 onward, or Tuesday at 11-1pm, but busy at 1pm) 
 * Plot geographic_influence by continent (Dan)
 * Compare answers using just two datasets (one from each continent.... use a study with max species on each continent --[see this issue](https://github.com/lizzieinvancouver/ospree/issues/385))
