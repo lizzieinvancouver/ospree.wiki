@@ -1,6 +1,6 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 
-Tasks before next meeting: 
+## Tasks before next meeting: 
 * Nacho will update the synthesis file for n(sample size) where n is all non-NA and non-zero files (or effectively NA, e.g., 180 days for last frost). 
 * Nacho will write [how we did spatial/temporal](https://github.com/lizzieinvancouver/ospree/issues/383)
 * Dan will start a document: [using cheap approach but with model lines](https://github.com/lizzieinvancouver/ospree/issues/384)
