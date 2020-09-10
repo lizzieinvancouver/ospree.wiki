@@ -1,62 +1,39 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
-## Next meeting is XX (9am PDT // noon EDT // 6pm Spain)
 
-* Nacho will write this up ... 
-* Start a document: cheap approach but plot line and credible intervals and put in a document (Dan)
-* start with clim_{x} -- that is for one site (x) we have 37 years (i...n=37)
-* geo is mean{clim_{x}} ... SD{clim_{x}} over i:37 years ... then take average of those
-* temp is mean{clim_{x...n=max(sites)}} over the years ... then calculate the mean and SD of those cells
-* But, we will change the names NOW! (Cat changes for NAm and Nacho changes for Eur)
-* update the synthesis file for n(sample size) where n is all non-NA and non-zero files (or effectively NA, e.g., 180 days for last frost). 
+Tasks before next meeting: 
+* Nacho will update the synthesis file for n(sample size) where n is all non-NA and non-zero files (or effectively NA, e.g., 180 days for last frost). 
+* Nacho will write [how we did spatial/temporal](https://github.com/lizzieinvancouver/ospree/issues/383)
+* Dan will start a document: [using cheap approach but with model lines](https://github.com/lizzieinvancouver/ospree/issues/384)
+* Cat will work on issue #379 (and see next point) and also continue work on [pop model](https://github.com/lizzieinvancouver/ospree/issues/382)
+* Lizzie and Cat will work on species selection (https://github.com/lizzieinvancouver/ospree/issues/379)... Lizzie can write it up once Cat confirms it's working
+* Lizzie will update plots to answer question -- do temporal and spatial variability correlate?
+* Lizzie will get a meeting with Ben Cook (not 22 Sep, best for Dan Monday (not 3pm EDT) or Thursday 11 onward, or Tuesday at 11-1pm, but busy at 1pm) 
+* Plot geographic_influence by continent (Dan)
+* Compare answers using just two datasets (one from each continent.... use a study with max species on each continent --[see this issue](https://github.com/lizzieinvancouver/ospree/issues/385))
 
-* SDev.Tmins -- gives idea of temporal variation *within each year*
-`means.years <- aggregate(dat, by=list(Year = dat$year), FUN = mean, na.rm=T)   `
-`SDs.years <- aggregate(dat, by=list(Year = dat$year), FUN = sd, na.rm=T)   `
-`means.sites <- aggregate(dat, by=list(Year = dat$ID), FUN = mean, na.rm=T)   `
-`SDs.sites <- aggregate(dat, by=list(Year = dat$ID), FUN = sd, na.rm=T)`
+## Next meeting is TBA (9am PDT // noon EDT // 6pm Spain)
+
 
 ## Meeting notes from are 9-10 September
 
 * Nacho checked his work versus Dan's (previously: geo.mean and geo.sd was taking means across geographic cells, where each cell was already averaged for years ... so the Zohner-equivalent would be geo.STV)
 * Cat's issues with strips at a certain longitude are just visualization issue (looks fine in QGIS so probably is fine)
 * Nacho figured out what is up with LOW variation in plots STV x GDD last frost for Europe -- was a coding error and is fixed now
-* (Cat) Look at which cues are really common -- can we subset to one value of a cue and run model on other cues; look at covariation between cues and populations and remove some population effects from the model. Current file we think is: models_stanforranges.R (and [see this issue](https://github.com/lizzieinvancouver/ospree/issues/382))
-* Finalize methods species selection (https://github.com/lizzieinvancouver/ospree/issues/379)
-* SD(Tmin means) which is STV -- Nacho will update his STV versus GDD plot and check Dan's stuff see cheap_modling.R 
-* Question -- do temporal and spatial variability do NOT correlate (Lizzie will work on this today: use Synthesis_climate_EUsps_corr and Synthesis_climate_NAMsps csv ... Nacho will point Lizzie to some R files)
-* Side-side point: Calendar time adds spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
 
-Paper should be about:
-* Cue versus geographic range and cue versus climate
-* and ....
+We also ...
+* Discussed the paper -- we have a null results cue paper and a interesting things about climate variability etc. paper, they could be merged or separated, and one could be the focus (to merge it seems like cues should be focux?)
+* We discussed that a good null results cues paper would hinge on  ... (1) Knowing why we differ from Zohner and/or (2) Sort of related to 1 figure out a population or phylogeny effect.... Can we group within NA by climate rubicon?
+* more reasons our findings might differ: we have a weird subset of species for each continent (but that's hard to test) ... STV is more different across continents... and it doesn't correlate that much with GDDlast frost
 
-
-
-Tasks TO DO on Thursday .... 
-* Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
+Try to frame paper a little... a few notes from last meeting on that.. are the next bullet points
 * Paper has any 2 of the 3 pieces (cue versus geographic range, geographic range stuff versus climate, cue versus climate) or all 3?
 * Maybe questioning some basic hypotheses people have and believe but never test (chilling is higher where its colder, STV captures plant-important variation in last frost... we found GDD last frost was not related to STV as best we can tell)
 * Side point: Temporal and spatial variability do NOT correlate (at least in Europe)
 * Side-side point: Calendar time adds spatial variation that may not be biologically meaningful (compare variation in some of our metrics with GDD to last frost)
 
-
-Tasks to do before next meeting:
-* Null results cues paper would hinge on  ... (1) Knowing why we differ from Zohner and/or (2) Sort of related to 1 figure out a population or phylogeny effect.... Can we group within NA by climate rubicon?
-
-* Plot geographic_influence by continent 
-* Compare answers using just two datasets (one from each continent.... use a study with max continent -- Dan does this)
-* Or the reason is we have a weird subset of species for each continent (but that's hard to test)
-* Contact Ben to help us ... (not 22 Sep, best for Dan Monday (not 3pm EDT) or Thursday 11 onward, or Tuesday at 11-1pm, but busy at 1pm) 
-* STV is more different across continents... and it doesn't correlate that much with GDDlast frost
-
-* Nacho and Cat: Add a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them 
-* Nacho: Make (and look at) continental_climate_variation.png for NAM also (still need to do: Figure out NA climate data snags and re do all plots -- email everyone when ready so we check them out in advance) - this should be done! (by Cat 27 August 2020)
-* Dan: Remake the continental_cues.pdf with current data...
-* Dan: make the cheap plots nicer and check out the cluster of species in Europe with the same temp.mean variation
+Other stuff done/ticked off by this meeting:
+* Nacho and Cat: Added a few species see [issue here](https://github.com/lizzieinvancouver/ospree/issues/379) or make notes on why NOT to add them. 
 * Dan does new (multi-parameter) models using just mean estimates from posteriors: Ran in lmer and did not show much.
-* Dan (and Lizzie a little, maybe Cat helps too?) do more on intraspecific variation model [see notes in this issue](https://github.com/lizzieinvancouver/ospree/issues/382) ... 
-* Dan will also look at population effects across continents (using posteriors and grouping by NA versus European spp.)
-
 
 ## Notes from 19 August 2020
 * Discussed a few things, main one to remember is that if we decide to estimate some of our climate models WITHIN species (using pop data) we need a plan for minimum data for it before we query OSPREE.
