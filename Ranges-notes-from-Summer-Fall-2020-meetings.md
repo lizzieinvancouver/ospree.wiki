@@ -1,4 +1,5 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+## Next meeting is TBA (9am PDT // noon EDT // 6pm Spain)
 
 ## Tasks before next meeting: 
 * Nacho will update the synthesis file for n(sample size) where n is all non-NA and non-zero files (or effectively NA, e.g., 180 days for last frost). 
@@ -11,8 +12,17 @@
 * Plot geographic_influence by continent (Dan)
 * Compare answers using just two datasets (one from each continent.... use a study with max species on each continent --[see this issue](https://github.com/lizzieinvancouver/ospree/issues/385))
 
-## Next meeting is TBA (9am PDT // noon EDT // 6pm Spain)
-
+## Meeting notes with Ben (29 Sep 2020)
+- Many of our hypotheses depend on variability, but there are multiple scales of variability 
+- Challenge is disentangling: spatial or within-year or year-to-year variability
+- What is the window for chilling? Should we do chill until last frost? Should we calculate all as values relative to GDD?
+- SDS-Europe figures represent the storm track -- Scandinavia and Europe -- and Oceanic versus continental 
+- But all will be sensitive to the climate that you choose ... but how much of a change you'll see depends on how big a difference it is. 
+- For min temps, the ocean influence is probably more important in winter and spring. Incoming energy is really low so climate is dominated by incoming air flows. 
+- NAM plots are all about the jet stream (where does it move around do you get bigger year to year variation)
+- He'd have to look, but he thinks temperature variability is higher in NAM compared to Europe because even if you shift the jet stream around it's still coming off the Atlantic. Could look at SD of monthly temperatures from CRU for Europe and  
+- The bridge that is not built yet is how are these variables related? We're assuming chill and forcing are separate. 
+- Can you pick species that cover the same climate space in Europe as in North America? (Can we somehow normalize the climate space?) 
 
 ## Meeting notes from are 9-10 September
 
