@@ -12,6 +12,14 @@
 * Plot geographic_influence by continent (Dan)
 * Compare answers using just two datasets (one from each continent.... use a study with max species on each continent --[see this issue](https://github.com/lizzieinvancouver/ospree/issues/385))
 
+## Meet with Ben (1 Oct 2020, with just Lizzie)
+- First question: are we averaging grid cells or are we weighting by area? For species that cover a broad latitudinal range, if you don’t weight the average by the size of the gridcells, then your answer is more heavily weighted by what’s happening at the higher grid cells.
+- At first blush, spatial (mean at each location, then SD across space) and temporal variability (SD across years at each site, mean of SDs over space) is fine
+- We walked through GDD to last frost, he thinks the two metrics make sense. 
+- Concerns about weighting by density etc.. Address by looking at certain species? Or sample points within the range (sample 10,000 times and draw the points on x axis over and over to see if it’s robust)?
+- What’s the null model? 
+- Can we start with a set of species that are really similar? And a subset of species that have really different ranges (and we know their ranges are characteristic of their densities)?
+
 ## Meeting notes with Ben (29 Sep 2020)
 - Many of our hypotheses depend on variability, but there are multiple scales of variability 
 - Challenge is disentangling: spatial or within-year or year-to-year variability
