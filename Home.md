@@ -1,6 +1,8 @@
 # Welcome to the ospree wiki!
-## Someday
-* Welcome our new lab server -- midge (who needs a better name)
+## November retreat!
+* Traiters before the retreat! (1) combine BIEN and TRY, (2) all agree hypotheses, (3) subset to the species for analyses, (4) decide on a team name (‘traits are great’ the ‘great traits’)
+* Phylo -- need to decide on analyses, before retreat is the dream!
+* Rangers aim to ... have a paper outline started before (and done by the end)
 
 ## 29 April 2020
 * [Looking ahead -- next week is Nacho?](https://github.com/temporalecologylab/labgit/wiki/Current-lab-meeting-schedule)
