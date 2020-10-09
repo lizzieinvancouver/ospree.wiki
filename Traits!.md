@@ -56,14 +56,15 @@ The structural economic spectrum draws on the known relationships between the ge
 
 - Chilling, forcing, and photoperiod affect phenology, suggesting that environmental variation is important. 
 
-- We assume species have evolved to have an optimal trait value.
-
 - The chilling coefficient is a function of traits and environment (defined generally as the abiotic and biotic): chill coef= f(traits, envir)
 
 Questions:
 Are there additional functional traits that covary with phenology and are likely to impact woody species responses to changes in key climate factors, particularly forcing, chilling, and photoperiod. 
 
 What is the relationship between SLA (or trait x) and the species specific chilling (or forcing, or photoperiod) coefficient in the ospree model?
+
+Assumptions
+- We assume species have evolved to have an optimal trait value.
 
 ## Climate change scenario:
 Chilling will go down, forcing will go up, photoperiod will stay the same.
