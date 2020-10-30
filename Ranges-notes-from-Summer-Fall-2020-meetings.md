@@ -1,6 +1,13 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
 ## Next meeting is TBA (9am PDT // noon EDT // 6pm Spain)
 
+## Meeting on 30 October 2020 (everyone including Ranger Ben)
+* Subsample to the species with really different ranges and see if this changes 
+* Better design would be same range sizes, different locations... and if that did not back it up, then the cues are shaped by the range
+* Our response variable is very noisy (Ben says this is what he meant by 'lack of biology on the climate side of things')
+* It could be local adaptation, it could be phylogeny, it could be that when a species leaf/flower matters more (early versus late species) or the cues are really complex or it's the temperature from X thousand years ago that matters
+* Do some pairwise species comparisons (do all species and look at differences in ranges) to get the biggest comparisons 
+
 ## Tasks before next meeting: 
 * Nacho will update the synthesis file for n(sample size) where n is all non-NA and non-zero files (or effectively NA, e.g., 180 days for last frost). 
 * Nacho will write [how we did spatial/temporal](https://github.com/lizzieinvancouver/ospree/issues/383)
