@@ -6,6 +6,15 @@
 - Finalize hypotheses
 - Clean and subset data
 
+## Cleaning the data:
+1. Fix typos try species names
+2. Remove columns in try that we don't need right now, there is tons of weather data and factors regarding site conditions
+3. Remove data from experiments where they manipulated factors that might change trails: fert additions, temp manip, chamber studies
+4. Check that the BIEN data is standardized in its trait units, lat/long
+5. Remove any dup data
+6. Subset to only deciduous species
+7. Subset to spp. with sufficient data, focus on leaf economic traits and SSD (one of the only wood economic traits)
+
 ## Long term Milestones
 
 Mid December: 
