@@ -33,37 +33,26 @@ In presenting the wood economic spectrum, Chave et al (2009) discuss the ecologi
 The structural economic spectrum draws on the known relationships between the geometry of branches and resource acquisition, mechanical support, reproduction, and competitive abilities. Using new terrestrial laser scanning (TLS), three dimensional images of tree crown structure can be used to measure traits like branching angles, crown aspect ratio, crown depth/height/width, and crown density. Although data is still relatively limited, the authors found tree height, diameter at breast height, crown area, and branching angles were all correlated with each other. Further correlations were observed for crown related traits, including crown aspect ratio, relative crown width, and path fraction. 
 
 ## Hypotheses:
-
-- Species with an early budburst date (assuming a constant environment) will express a fast growth strategy, with lower investment in tissue, while late budbursting species express a slow growth strategies, that facilitates competitive abilities.
-
-- Chilling, forcing, and photoperiod affect phenology, suggesting that environmental variation is important. 
-
-- The chilling coefficient is a function of traits and environment (defined generally as the abiotic and biotic): chill coef= f(traits, envir)
-
-Questions:
-Are there additional functional traits that covary with phenology and are likely to impact woody species responses to changes in key climate factors, particularly forcing, chilling, and photoperiod. 
-
-What is the relationship between SLA (or trait x) and the species specific chilling (or forcing, or photoperiod) coefficient in the ospree model?
-
 Assumptions
 - We assume species have evolved to have an optimal trait value.
 
-## Climate change scenario:
-Chilling will go down, forcing will go up, photoperiod will stay the same.
+Species responses to cues result in trade-offs in growth in terms of their productivity or competitive ability, as evidenced by their suites of traits
+1. Chilling: 
+* Species with high chilling requirements will have traits associated with greater competitive abilities -- requiring longer periods to accumulate chilling and budburst.
+* Will relate to leaf traits, competition for light, and wood structure:
+     \beta_{C}=\alpha_{C}+ SLA + LDMC + height + wood strength
 
+2. Forcing:
+* Species with low forcing requirements will express traits related to greater frost tolerance and productivity through faster resource acquisition
+* Will relate to traits that infer leaf value and photosynthesis:
 
-## To do:
-i. Using BIEN data to explore whether there are likely to be any trends
-     - graph traits with budburst 
-     - can we colour points by treatments?
+     \beta_{F}=\alpha_{F}+ SLA + LDMC + NC + PhR
 
-1. Think about specific hypothesis for species responses -- ADD LINK here!
-	a. Make a list of relevant traits 
-2. Collect additional trait data
-	a. Clean TRY data
-3. Narrow species list to match the available data
-4. Think of potential figures 
+3. Photoperiod:
+* Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities
+* Will relate to leaf and traits associated with competion for light
 
+     \beta_{P}=\alpha_{P}+ SLA + NC + PhR + height
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
