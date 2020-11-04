@@ -1,40 +1,22 @@
 ## Milestones
 
 ## Short term Milestones
-- By Wednesday Dec 4: Run code and remove NA in TRY
-- Meet Monday Dec 9: Assigning tasks for break and data selection criteria 
+- Make test data to test for issues with identifiability 
+- Test for correlations between cues (checking previous issues to see if done before)
+- Finalize hypotheses
+- Clean and subset data
 
 ## Long term Milestones
 
-Mid January: 
+Mid December: 
 - Run preliminary analysis with mean values from bb analysis and model
-- Review literature on phenology and traits
+- Finalize dataset 
+
 
 ## Things to think about
 - accounting for phylogeny 
 - Overlap between BIEN and TRY 
 
-## Update on 19 November 2019
-- *Afternoon goal* -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
-- To date we have used TRY and BIEN. 
-- TRY has updated how they handle traits so perhaps we should re-think what traits we want and how we want them.
-- We talked about models ... (we ignore that traits vary within species due to chilling, forcing and photoperiod):
-
-bb ~ B_0 + B_1*chill + B_3*traitA + B_4*traitB or ...
-
-bb ~ B_0 + B_1*chill B_2*traitA B_3(chill*traitA) or ...
-
-bb ~ B_0[sp] + B_1*chill[sp]; extract these outputs and fit chill[sp] ~ traitA[sp] + traitB[sp] (this could have some issues!)
-
-or joint model:
-
-[sp] ~ traitA + traitB;
-
-bb ~ B_0[sp] + B_1*chill[sp]
-
-To do Nov 22: run a model with species partially pooled with traits, may be able to include dataset ID.
-
-_Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
 
 # How do functional traits relate to phenological responses under variable climate conditions? 
 
@@ -148,3 +130,27 @@ Database | Trait
 5.Chave, J., Coomes, D., Jansen, S., Lewis, S. L., Swenson, N. G., and Zanne, A. E. (2009). Towards a worldwide wood economics spectrum. Ecology Letters 12, 351-366.
 
 6.Wright, I. J., Westoby, M., Reich, P. B., Oleksyn, J., Ackerly, D. D., Baruch, Z., … Villar, R. (2004). The worldwide leaf economics spectrum. Nature, 428, 821–827. 
+
+## Archived notes from past retreats:
+
+## Update on 19 November 2019
+- *Afternoon goal* -- add info on traits and hypothesis (or links) here and we review what we'd like to do if we can and what we should try to do at retreat!
+- To date we have used TRY and BIEN. 
+- TRY has updated how they handle traits so perhaps we should re-think what traits we want and how we want them.
+- We talked about models ... (we ignore that traits vary within species due to chilling, forcing and photoperiod):
+
+bb ~ B_0 + B_1*chill + B_3*traitA + B_4*traitB or ...
+
+bb ~ B_0 + B_1*chill B_2*traitA B_3(chill*traitA) or ...
+
+bb ~ B_0[sp] + B_1*chill[sp]; extract these outputs and fit chill[sp] ~ traitA[sp] + traitB[sp] (this could have some issues!)
+
+or joint model:
+
+[sp] ~ traitA + traitB;
+
+bb ~ B_0[sp] + B_1*chill[sp]
+
+To do Nov 22: run a model with species partially pooled with traits, may be able to include dataset ID.
+
+_Deirdre Loughnan & Darwin Sodhi  on January 31, 2019_
