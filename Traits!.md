@@ -52,7 +52,7 @@ Species responses to cues result in trade-offs in growth in terms of their produ
 * Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities
 * Will relate to leaf and traits associated with competion for light
 
-     $\beta_{P}=\alpha_{P}+ SLA + NC + PhR + height$
+     $$\beta_{P}=\alpha_{P}+ SLA + NC + PhR + height$$
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
