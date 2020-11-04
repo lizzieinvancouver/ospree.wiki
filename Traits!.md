@@ -36,23 +36,25 @@ The structural economic spectrum draws on the known relationships between the ge
 Assumptions
 - We assume species have evolved to have an optimal trait value.
 
-Species responses to cues result in trade-offs in growth in terms of their productivity or competitive ability, as evidenced by their suites of traits
+Species responses to cues result in trade-offs in growth in terms of their productivity or competitive ability, as evidenced by their suites of traits.
+
 1. Chilling: 
-* Species with high chilling requirements will have traits associated with greater competitive abilities -- requiring longer periods to accumulate chilling and budburst.
+* Species with high chilling requirements will have traits associated with greater protection from harsh conditions and higher competitive abilities, but requiring longer periods to accumulate chilling and days to budburst.
 * Will relate to leaf traits, competition for light, and wood structure:
-     $\beta_{C}=\alpha_{C}+ SLA + LDMC + height + wood strength$
+
+     b_chill = a_chill + SLA + LDMC + height + wood strength
 
 2. Forcing:
-* Species with low forcing requirements will express traits related to greater frost tolerance and productivity through faster resource acquisition
+* Species with low forcing requirements will express traits related to frost tolerance and high productivity through faster resource acquisition
 * Will relate to traits that infer leaf value and photosynthesis:
 
-     $\beta_{F}=\alpha_{F}+ SLA + LDMC + NC + PhR$
+     b_force = a_force + SLA + LDMC + NC + PhR
 
 3. Photoperiod:
 * Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities
-* Will relate to leaf and traits associated with competion for light
+* Will relate to leaf and traits associated with competition for light
 
-     $$\beta_{P}=\alpha_{P}+ SLA + NC + PhR + height$$
+     b_photo= a_photo + SLA + NC + PhR + height
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
