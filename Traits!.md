@@ -40,19 +40,19 @@ Species responses to cues result in trade-offs in growth in terms of their produ
 1. Chilling: 
 * Species with high chilling requirements will have traits associated with greater competitive abilities -- requiring longer periods to accumulate chilling and budburst.
 * Will relate to leaf traits, competition for light, and wood structure:
-     \beta_{C}=\alpha_{C}+ SLA + LDMC + height + wood strength
+     $\beta_{C}=\alpha_{C}+ SLA + LDMC + height + wood strength$
 
 2. Forcing:
 * Species with low forcing requirements will express traits related to greater frost tolerance and productivity through faster resource acquisition
 * Will relate to traits that infer leaf value and photosynthesis:
 
-     \beta_{F}=\alpha_{F}+ SLA + LDMC + NC + PhR
+     $\beta_{F}=\alpha_{F}+ SLA + LDMC + NC + PhR$
 
 3. Photoperiod:
 * Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities
 * Will relate to leaf and traits associated with competion for light
 
-     \beta_{P}=\alpha_{P}+ SLA + NC + PhR + height
+     $\beta_{P}=\alpha_{P}+ SLA + NC + PhR + height$
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
