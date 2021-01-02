@@ -39,18 +39,18 @@ Note the methods for Zohner paper refer back to a lot of other phenology papers;
 
 [Zohner et al. 2016](https://www.nature.com/articles/nclimate3138) is also relevant I think
 
-## More notes from Lizzie (15 Feb 2020, from chatting with J. Davies today)
+## More notes from Lizzie (15 Feb 2020, from chatting with J. Davies today and some notes from Nacho's email on 26 Feb 2020)
 - Lizzie's take-home: I am not sure how useful our small subsets of data are (e.g., these 30 species we like the data from as they have multiple studies or such) -- these seemed useful for the budburst paper, but may be more confusing than we want here because we could instead be using natural cuts along the phylogeny. 
 
 - JD suggests we fit models where we: Prune the tree to get rid of polytomies. Prune to genus, fit the phylogeny and genus in PMM -- treat species as intraspecific noise (do not include 'species' as random effect or anything). If it's a power issue, we expect the mean estimate to be the same here -- but the noise to go up. (You can also iteratively prune taxa, but that's a pain with complicated models.) _Otherwise ..._
 
-- With few species h2 for photoperiod is strong, suggesting deep evolutionary constraints ... but h2 weakens as you add species, that is, as you look within genera species appear highly variable -- this could be true or could be because phylogeny is less accurate towards the tips.
+- With few species h2 for photoperiod is strong, suggesting deep evolutionary constraints ... but h2 weakens as you add species, that is, as you look within genera species appear highly variable -- this could be true or could be because phylogeny is less accurate towards the tips. _Nacho says, "Not necessarily true (photo strengthens with fewer species) - with the HQ subset of species, photo goes down again..."_
 
 - We don't know how h2 term in PMM is affected by polytomies (we do know how Blomberg's K is affected by polytomies)
 
-- If you want to go deep into the PMM: Simulate a trait down the tree (with Brownian motion), see what happens in PMM when you collapse terminal nodes, randomly resolve them etc. and see what happens. 
+- If you want to go deep into the PMM: Simulate a trait down the tree (with Brownian motion), see what happens in PMM when you collapse terminal nodes, randomly resolve them etc. and see what happens. (This is cool, but not manuscript-relevant agree Nacho and Lizzie.)
 
-- Are the effects of force/photo/chill estimates fairly consistent across different data subsets? If so, we could say the model is robust at this level but the h2 is variable and thus we should be careful to interpret these (as many do). 
+- Are the effects of force/photo/chill estimates fairly consistent across different data subsets? If so, we could say the model is robust at this level but the h2 is variable and thus we should be careful to interpret these (as many do). _Nacho says, "I think this is the case indeed and guess we should make this point in the paper."_
 
 - Note to self: Given how BRMS works, it's hard (impossible) to run models without species (use species means) but with phylogeny
 
