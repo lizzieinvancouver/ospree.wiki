@@ -1,30 +1,30 @@
 ## Milestones
 
-## Short term Milestones
-- Make test data to test for issues with identifiability 
-- Test for correlations between cues (checking previous issues to see if done before)
-- Finalize hypotheses (done!)
-- Clean and subset data
-
-## Cleaning the data:
-1. Fix typos try species names (Mira)
-2. Remove columns in try that we don't need right now, there is tons of weather data and factors regarding site conditions (Faith) 
-3. Remove data from experiments where they manipulated factors that might change trails: fert additions, temp manip, chamber studies (Faith) 
-4. Check that the BIEN data is standardized in its trait units, lat/long (Deirdre & Darwin)
-5. Remove any dup data
-6. Subset to only deciduous species (Try - Mira, BIEN - Deirdre)
-7. Subset to spp. with sufficient data, focus on leaf economic traits and SSD (one of the only wood economic traits)
+## Short term Milestones for January
+- Look for the same trends as with the leaf economic spectrum
+- Double check that duplicate data is correctly removed
+- Run the single trait joint model with informative priors & on the real data
 
 ## Long term Milestones
 
-Mid December: 
-- Run preliminary analysis with mean values from bb analysis and model
-- Finalize dataset 
+March: 
+- Tentative model and results
+
+April:
+- Paper outline
+- Tables and figures
+
+June:
+- Draft of paper
+
+September:
+- Draft ready for submission
 
 
 ## Things to think about
 - accounting for phylogeny 
-- Overlap between BIEN and TRY 
+- creating a joint models for more than one trait
+- overlap between BIEN and TRY 
 
 
 # How do functional traits relate to phenological responses under variable climate conditions? 
