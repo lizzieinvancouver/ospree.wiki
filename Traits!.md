@@ -7,8 +7,11 @@
 
 ## Long term Milestones
 
-March: 
+February: 
 - Tentative model and results
+
+March:
+- Finalize results and figures
 
 April:
 - Paper outline
