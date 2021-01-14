@@ -29,6 +29,8 @@ September:
 - creating a joint models for more than one trait
 - overlap between BIEN and TRY 
 
+# LES team: Deirdre, Lizzie, Mira, Cat
+# Joint model: Faith, Darwin, Geoff, Dan,   
 
 # How do functional traits relate to phenological responses under variable climate conditions? 
 
