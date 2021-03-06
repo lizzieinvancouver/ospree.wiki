@@ -29,9 +29,6 @@ September:
 - creating a joint models for more than one trait
 - overlap between BIEN and TRY 
 
-# LES team: Deirdre, Lizzie, Mira, Cat
-# Joint model: Faith, Darwin, Geoff, Dan,   
-
 # How do functional traits relate to phenological responses under variable climate conditions? 
 
 Global climate change has altered the phenology and the selective pressures experienced by plant species worldwide. Recent work has focused on identifying the climatic drivers of phenological responses, with little attention given to other functional traits that may covary or even facilitate species' ability to shift their temporal niche. Advances in budburst date, for example, may also select for traits associated with greater frost tolerance, such as leaf thickness, and slower growth. In contrast, species with later budburst dates are thought to be slower growing but possess traits associated with greater tolerance of competition, such as greater height. In this study we will combine budburst data from growth chamber studies of chilling, forcing, and photoperiod to test the relative importance of these climate factors for budburst with global functional traits data to predict budburst date of woody species. Through this analysis, we aim to develop a more mechanistic understanding of how suites of functional traits respond to changes in climate and the likely responses in the functional diversity of forest communities in the future. 
