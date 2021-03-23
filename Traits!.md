@@ -1,22 +1,18 @@
 ## Traits Journal Club: Thursdays at 1 or 2 pm, alternating
 
 Week 1: 
-Leader:
-Ettinger et al. 2020 (the budburst ms)
+- Ettinger et al. 2020 (the budburst ms)
 
 Week 2:
-Leader:
-Lizzie's grant proposal (funcphen2017)
-Wolkovich & Cleland 2014
+- Lizzie's grant proposal (funcphen2017)
+- Wolkovich & Cleland 2014
 
 Week 3:
-Leader:
-Wolkovich & Cleland 2014
+- Wolkovich & Cleland 2014
 
 Week 4:
-Leader:
-Dennis 2003
-2nd paper TDB
+- Dennis 2003
+- 2nd paper TDB
 
 ## Milestones
 
