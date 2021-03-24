@@ -55,28 +55,21 @@ In presenting the wood economic spectrum, Chave et al (2009) discuss the ecologi
 The structural economic spectrum draws on the known relationships between the geometry of branches and resource acquisition, mechanical support, reproduction, and competitive abilities. Using new terrestrial laser scanning (TLS), three dimensional images of tree crown structure can be used to measure traits like branching angles, crown aspect ratio, crown depth/height/width, and crown density. Although data is still relatively limited, the authors found tree height, diameter at breast height, crown area, and branching angles were all correlated with each other. Further correlations were observed for crown related traits, including crown aspect ratio, relative crown width, and path fraction. 
 
 ## Hypotheses:
-Assumptions
-- We assume species have evolved to have an optimal trait value.
-
-Species responses to cues result in trade-offs in growth in terms of their productivity or competitive ability, as evidenced by their suites of traits.
-
-1. Chilling: 
-* Species with high chilling requirements will have traits associated with greater protection from harsh conditions and higher competitive abilities, but requiring longer periods to accumulate chilling and days to budburst.
-* Will relate to leaf traits, competition for light, and wood structure:
-
-     b_chill = a_chill + SLA + LDMC + height + wood strength
-
-2. Forcing:
-* Species with low forcing requirements will express traits related to frost tolerance and high productivity through faster resource acquisition
-* Will relate to traits that infer leaf value and photosynthesis:
-
-     b_force = a_force + SLA + LDMC + NC + PhR
-
-3. Photoperiod:
-* Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities
-* Will relate to leaf and traits associated with competition for light
-
-     b_photo= a_photo + SLA + NC + PhR + height
+1. Chilling
+Species with high chilling requirements will have traits associated with greater protection from harsh conditions and higher competitive abilities, but requiring longer periods to ac- cumulate chilling and days to budburst.
+- SLA should positively correlate with increasing chill requirements since leaves with large SLA are less frost tolerant
+- Height should positively correlate since there will be more competition for light
+- Seed mass may negatively correlate, as later species have less time for seed development
+2. Forcing
+Species with low forcing requirements will express traits related to frost tolerance and high productivity through faster resource acquisition.
+- Leaves should have smaller SLA because smaller, thicker leaves are more frost tolerant • Shorter in height, as there is less competition for light prior to canopy closure
+- Seed mass may be greater as there is more time for seed development
+- LNC will be greater and is a proxy for photosynthetic rates
+3. Photoperiod
+Species with high photoperiod requirements will budburst later and should have traits associated with greater competitive abilities.
+- SLA should positively correlate with increasing photoperiod requirements
+- Height should positively correlate since there will be more competition for light
+- LNC will be lower in later budbursting species
 
 ## Potential figures
 1. Conceptual figure of how traits vary with forcing, chilling, & photoperiod.
