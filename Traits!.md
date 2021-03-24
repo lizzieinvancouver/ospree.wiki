@@ -1,18 +1,18 @@
 ## Traits Journal Club: Thursdays at 1 or 2 pm, alternating
 
-Week 1: 
+Week 1: Thursday April 1 
 - Ettinger et al. 2020 (the budburst ms)
 
-Week 2:
+Week 2: Wednesday April 7 
 - Lizzie's grant proposal (funcphen2017)
 - Wolkovich & Cleland 2014
 
-Week 3:
+Week 3: Thursday April 15
 - Wolkovich & Cleland 2014
 
-Week 4:
+Week 4: Wednesday April 21
 - Dennis 2003
-- 2nd paper TDB
+- Finalize outline
 
 ## Milestones
 
