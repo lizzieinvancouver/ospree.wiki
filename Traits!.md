@@ -5,7 +5,7 @@ Week 1: Thursday April 1
 
 Week 2: Wednesday April 7 
 - Lizzie's grant proposal (funcphen2017)
-- Wolkovich & Cleland 2014
+- Wolkovich & Ettinger 2014
 
 Week 3: Thursday April 15
 - Wolkovich & Cleland 2014
