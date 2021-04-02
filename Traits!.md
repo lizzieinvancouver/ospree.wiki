@@ -14,6 +14,8 @@ Week 3: Thursday April 15
 Week 4: Wednesday April 21
 TBD
 
+[Notes from the meetings](https://docs.google.com/document/d/1GX91DJ6GImquex8iUi9jZc-uYyr4qHA_SzUCbJ0dOlM/edit )
+
 ## Milestones
 
 ## Short term Milestones for the end of March and April:
