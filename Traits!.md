@@ -4,15 +4,15 @@ Week 1: Thursday April 1
 - Ettinger et al. 2020 (the budburst ms)
 
 Week 2: Wednesday April 7 
-- Lizzie's grant proposal (funcphen2017)
 - Wolkovich & Ettinger 2014
-
-Week 3: Thursday April 15
 - Wolkovich & Cleland 2014
 
-Week 4: Wednesday April 21
+Week 3: Thursday April 15
 - Dennis 2003
 - Finalize outline
+
+Week 4: Wednesday April 21
+TBD
 
 ## Milestones
 
