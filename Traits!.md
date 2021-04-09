@@ -1,4 +1,4 @@
-## Traits Journal Club: Thursdays at 1 or 2 pm, alternating
+## Traits Journal Club: Thursdays at 1 or Wednesdays at 12 pm, alternating
 
 Week 1: Thursday April 1 
 - Ettinger et al. 2020 (the budburst ms)
