@@ -1,4 +1,12 @@
 [The main (original) wiki page](https://github.com/lizzieinvancouver/ospree/wiki/Ranges)
+## Update as of April 14 2021
+* Fix North America models
+* Decide how to visualize these model and do it
+* Conceptual figure or simulations about why intra-annual variation select for strong secondary cues?
+* Flesh out (flush out?) the gg2lf vs stv comparison idea and make some graphics for it
+* write paper
+* win Nobel prize for it
+
 ## Next meeting is TBA (9am PDT // noon EDT // 6pm Spain)
 
 ## Meeting on 30 October 2020 (everyone including Ranger Ben)
