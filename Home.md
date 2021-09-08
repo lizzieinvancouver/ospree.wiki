@@ -1,10 +1,12 @@
 # Welcome to the ospree wiki!
 
 ## 8 September 2021
-## Phylo -- left off working on simulations and models that are fitting for simulated data and OSPREE! Geoff's recent additions did not produce divergent transitions, but we need to ensure everyone's version is producing the same values. 
+## Phylo
+* left off working on simulations and models that are fitting for simulated data and OSPREE! Geoff's recent additions did not produce divergent transitions, but we need to ensure everyone's version is producing the same values. 
 * Geoff's additions are relatively minor (1) easier to change the priors in the R code vs Stan (2) line 67 fixed issue with finding a place for model to start (3) set boundaries on the lambdas. 
 
-## Rangers -- unclear if the grid cell weighting was fixed, joint-ish models were fit and we started to extract output. 
+## Rangers
+* unclear if the grid cell weighting was fixed, joint-ish models were fit and we started to extract output. 
 * Simulations tasks 
 * Population vs species plot to summarize Cat's models (may be already done) 
 * next meeting ideally pick up making the concept figure and start thinking about the paper writing
