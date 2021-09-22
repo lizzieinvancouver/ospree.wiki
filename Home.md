@@ -1,5 +1,10 @@
 # Welcome to the ospree wiki!
 
+## 22 September 2021 (Equinox)
+## Phylo
+* Nacho presented new results from our new PMM model (see docs folder)
+* Methods (Geoff wrote up [new methods](https://github.com/lizzieinvancouver/pmm/blob/master/notes/pmm%20methods.pdf))
+
 ## 8 September 2021
 ## Phylo
 * left off working on simulations and models that are fitting for simulated data and OSPREE! Geoff's recent additions did not produce divergent transitions, but we need to ensure everyone's version is producing the same values. 
