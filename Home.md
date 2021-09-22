@@ -3,7 +3,10 @@
 ## 22 September 2021 (Equinox)
 ## Phylo
 * Nacho presented new results from our new PMM model (see docs folder)
+* lambda is weaker for chilling and photoperiod; forcing is highest lambda
+* sigma^2 should be interpreted alongside lambda and vice versa
 * Methods (Geoff wrote up [new methods](https://github.com/lizzieinvancouver/pmm/blob/master/notes/pmm%20methods.pdf))
+* Speaking of methods ... do we want this to be a hybrid methods/data paper or keep as empirical paper?
 
 ## 8 September 2021
 ## Phylo
