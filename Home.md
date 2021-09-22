@@ -12,7 +12,11 @@
 
 ## Rangers:
 * Methods write-ups!
-* Simulations -- [new data on variance in Betula pendula sites](https://github.com/lizzieinvancouver/ospree/issues/410#issuecomment-924450575)
+* Cat will check on her plots
+* North America versus Europe issues ... Cat will check on these. 
+* Simulations -- [new data on variance in Betula pendula sites](https://github.com/lizzieinvancouver/ospree/issues/410#issuecomment-924450575)... Lizzie will work on these.
+
+## Traitors
 
 
 ## 8 September 2021
