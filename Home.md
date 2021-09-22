@@ -5,10 +5,14 @@
 * Nacho presented new results from our new PMM model (see docs folder)
 * lambda is weaker for chilling and photoperiod; forcing is highest lambda
 * sigma^2 should be interpreted alongside lambda and vice versa
-* Methods (Geoff wrote up [new methods](https://github.com/lizzieinvancouver/pmm/blob/master/notes/pmm%20methods.pdf))
+* Methods (Geoff wrote up [new methods](https://github.com/lizzieinvancouver/pmm/blob/master/notes/pmm%20methods.pdf)) ... Add refs: Freckleton 2002, Housworth 2004 and check on sigma versus sigma^2
 * Speaking of methods ... do we want this to be a hybrid methods/data paper or keep as empirical paper? (Lizzie says pure methods would be a nightmare, may get harsh reviews and may get people who want us to use different data, may be asked to make it a package or such). Pitching this to an editor -- we can say, 'here are the cool questions we're asking, but we're also providing an important new extension of a major method.'
 * Next steps: Nacho has some notes on what additional (and better plots to make), run external analysis of model fit etc. (set model to 0 suggest Geoff). Meet with Jonathan/Will/Geoff on how to pitch paper (Nacho prepares summary talk)?
 * Tomorrow: Review sigmas and lambda together, look at plots of cues on tree.
+
+## Rangers:
+* Methods write-ups!
+* Simulations -- [new data on variance in Betula pendula sites](https://github.com/lizzieinvancouver/ospree/issues/410#issuecomment-924450575)
 
 
 ## 8 September 2021
