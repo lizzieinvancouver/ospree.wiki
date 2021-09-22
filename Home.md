@@ -14,7 +14,7 @@
 * Methods write-ups!
 * Cat will check on her plots
 * North America versus Europe issues ... Cat will check on these. 
-* Simulations -- [new data on variance in Betula pendula sites](https://github.com/lizzieinvancouver/ospree/issues/410#issuecomment-924450575)... Lizzie will work on these.
+* Simulations -- [new data on variance in Betula pendula sites](https://github.com/lizzieinvancouver/ospree/issues/410#issuecomment-924450575)... Lizzie will work on these. Geoff said unbalanced data does improve the model. 
 
 ## Traitors
 * Model issues: [overall issue update from asking Andrew/Jonah etc.](https://github.com/lizzieinvancouver/ospree/issues/424) and [update on our deadly slow model](https://discourse.mc-stan.org/t/simple-intercept-only-hierarchical-model-with-two-groups-deadly-slow-poor-convergence/24310/7)
