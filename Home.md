@@ -16,6 +16,11 @@
 * Where are we at with models? [See issue here](https://github.com/lizzieinvancouver/ospree/issues/409)
 * Nacho will work on conceptual figure; Cat's figures [here](https://github.com/lizzieinvancouver/ospree/blob/0cd639377bfe63ba9b089e374470c62868444d28/analyses/bb_analysis/figures/variancepartitioning.pdf)
 
+## Making progress!
+* Rangers: Deadline for outline, then get feedback in a week at a meeting in a week or two (lab meeting?)
+* Phylo: Meet with Will, JD, and decide on focus ... then schedule 1-2 follow-up 30 minute meetings with phylo-interested folks
+* Traitors: Meet next week; then meet every other week until the retreat ... aim to figure out how long things are taking (switch to mean trait values if taking forever)
+
 ## 22 September 2021 (Equinox)
 ## Phylo
 * Nacho presented new results from our new PMM model (see docs folder)
