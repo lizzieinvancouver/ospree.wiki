@@ -14,6 +14,7 @@
 ## Rangers 
 * Simulation code is started ... figure out why we're doing this; maybe also pull North American climate data? Let's see where we end up.
 * Where are we at with models? [See issue here](https://github.com/lizzieinvancouver/ospree/issues/409)
+* Nacho will work on conceptual figure; Cat's figures [here](https://github.com/lizzieinvancouver/ospree/blob/0cd639377bfe63ba9b089e374470c62868444d28/analyses/bb_analysis/figures/variancepartitioning.pdf)
 
 ## 22 September 2021 (Equinox)
 ## Phylo
