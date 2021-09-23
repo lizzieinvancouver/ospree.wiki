@@ -1,5 +1,20 @@
 # Welcome to the ospree wiki!
 
+## 23 September 2021
+## Traitors
+* Could we remove study? We ran the trait-only model (no joint model) and the model with study seemed to run a little better so we plan to move forward with study (though the answers are not that different for most species, so we could drop it).
+* Next up: Prior-predictive checks on the trait-only models *and* run the full model with real data. 
+* End of next week: Clean up models folder for traits so people can jump in on models and help, see where we're at.
+* Work on mean trait models (same as joint model but using mean trait values ... no trait model). Faith will keep of this (no issue yet).
+
+## Phylogeny
+* Working on cool figures 
+* Could use help once he has the draft code done: run through the code to make sure it looks good, help with figure suggestions and edits.
+
+## Rangers 
+* Simulation code is started ... figure out why we're doing this; maybe also pull North American climate data? Let's see where we end up.
+* Where are we at with models? [See issue here](https://github.com/lizzieinvancouver/ospree/issues/409)
+
 ## 22 September 2021 (Equinox)
 ## Phylo
 * Nacho presented new results from our new PMM model (see docs folder)
