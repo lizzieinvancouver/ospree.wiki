@@ -25,7 +25,7 @@ Rob Freckleton has a paper where he retrofits PGLS to try to do this (says Will,
 * No one says it out loud, but we call it lambda because it's a shrinkage term. 
 * It roughly varies between 0 and 1 and it's something you apply to.
 
-You have an overall estimate of each cue, and latent variation around that and asking if there is phylogenetic patterning in that variation. 
+Slight debate over how to interpret model (latent variation a la PGLS or GP model with species as grouping factor): You have an overall estimate of each cue, and latent variation around that and asking if there is phylogenetic patterning in that variation. 
 
 Jonathan suggested something about fixing something (the lambda?) such that the tree does not change. (Lizzie did not understand this. Will seemed to and talked about BRMS saying the sigma is not multiple across everything, and the overall structure of the phylogeny can affect the lambda values; so, for example, older phylogenies always look the same.) 
 
