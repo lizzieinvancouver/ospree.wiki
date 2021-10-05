@@ -4,7 +4,8 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 ## Notes from 5 October 2021 meeting
 With Nacho, Geoff, Lizzie, Will Pearse, Jonathan Davies
 
-How to pitch paper?
+**How to pitch paper?**
+
 Will says:
 * Frame as evolution of responses: focus on biology, evolutionary constraints on biology, some lineages do this, some do that. (Cold temperatures evolve more that warm, says Lizzie.) Sex up the method in this one! Counts as a sexy method since not many people can do this.	
 * Could easily be a hardcore methods paper, he thinks it could sail in at Methods. Said 'easily' a lot.
@@ -18,7 +19,7 @@ JD says:
 
 Rob Freckleton has a paper where he retrofits PGLS to try to do this (says Will, [here's the link](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13164))
 
-How to interpret lambda?
+**How to interpret lambda?**
 * Yes, you can definitely describe as Pagel's lambda.
 * Pagel's lambda is an operator, not a process.
 * No one says it out loud, but we call it lambda because it's a shrinkage term. 
