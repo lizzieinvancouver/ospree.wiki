@@ -9,6 +9,7 @@ Will says:
 * Frame as evolution of responses: focus on biology, evolutionary constraints on biology, some lineages do this, some do that. (Cold temperatures evolve more that warm, says Lizzie.) Sex up the method in this one! Counts as a sexy method since not many people can do this.	
 * Could easily be a hardcore methods paper, he thinks it could sail in at Methods. Said 'easily' a lot.
 * 'Phylogenetic natural history' (re-read Uyeda paper on this)
+
 JD says:
 * There's a challenge when you have species-specific evolving responses over the tree. Every trait might have a different response, but PGLS just squeezes everything, but sometimes we really need to unpack. (Similar to PWR -- letting each lineage and each trait and component of a trait have its time in the sun. (Highlighting these sort of data and they need a solution and we provide ONE solution ... don't say the solution, juts one resolution. )
 * A good example of this is phenology.
