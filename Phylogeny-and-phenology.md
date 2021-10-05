@@ -17,7 +17,7 @@ JD says:
 * Here we provide a new method to address this.
 * So the setup is to identify the challenge (in a broad way) and give phenology as an example. (Lizzie adds: You can tuck in at the end that even beyond this identified problem, lots of folks should be doing this.)
 
-Rob Freckleton has a paper where he retrofits PGLS to try to do this (says Will, [here's the link](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13164))
+Rob Freckleton has a paper where he retrofits PGLS to try to do this (says Will, [here's the link](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13164))... it's painful.
 
 **How to interpret lambda?**
 * Yes, you can definitely describe as Pagel's lambda.
