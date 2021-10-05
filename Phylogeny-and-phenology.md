@@ -1,6 +1,42 @@
 # They sound similar, but are they?
 See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issues/297).
 
+## Notes from 5 October 2021 meeting
+With Nacho, Geoff, Lizzie, Will Pearse, Jonathan Davies
+
+How to pitch paper?
+Will says:
+* Frame as evolution of responses: focus on biology, evolutionary constraints on biology, some lineages do this, some do that. (Cold temperatures evolve more that warm, says Lizzie.) Sex up the method in this one! Counts as a sexy method since not many people can do this.	
+* Could easily be a hardcore methods paper, he thinks it could sail in at Methods. Said 'easily' a lot.
+* 'Phylogenetic natural history' (re-read Uyeda paper on this)
+JD says:
+* There's a challenge when you have species-specific evolving responses over the tree. Every trait might have a different response, but PGLS just squeezes everything, but sometimes we really need to unpack. (Similar to PWR -- letting each lineage and each trait and component of a trait have its time in the sun. (Highlighting these sort of data and they need a solution and we provide ONE solution ... don't say the solution, juts one resolution. )
+* A good example of this is phenology.
+* Here we provide a new method to address this.
+* So the setup is to identify the challenge (in a broad way) and give phenology as an example. (Lizzie adds: You can tuck in at the end that even beyond this identified problem, lots of folks should be doing this.)
+
+Rob Freckleton has a paper where he retrofits PGLS to try to do this (says Will, [here's the link](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13164))
+
+How to interpret lambda?
+* Yes, you can definitely describe as Pagel's lambda.
+* Pagel's lambda is an operator, not a process.
+* No one says it out loud, but we call it lambda because it's a shrinkage term. 
+* It roughly varies between 0 and 1 and it's something you apply to.
+
+You have an overall estimate of each cue, and latent variation around that and asking if there is phylogenetic patterning in that variation. 
+
+Jonathan suggested something about fixing something (the lambda?) such that the tree does not change. (Lizzie did not understand this. Will seemed to and talked about BRMS saying the sigma is not multiple across everything, and the overall structure of the phylogeny can affect the lambda values; so, for example, older phylogenies always look the same.) 
+
+Will mentioned a new Ives paper (phylogenetic logistic regression) that has perhaps a new definition of lambda. (Yay! One more to rule them all.)
+
+JD suggested running this on the real data also I think (Geoff seemed to follow):
+	`fitContinuous(spetree, intercepts, model="lambda")`
+
+To do:
+- check residuals with this model (real data)
+- check the two outliers in the species chilling responses (drop them and make sure results are fairly robust)
+- make sure the plots are super interpretable (what to call them?)
+
 ## List of tasks for March meeting on phylogenies
 
 - Compare coefficients across models and species subsets
