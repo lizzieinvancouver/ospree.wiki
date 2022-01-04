@@ -1,3 +1,45 @@
+## Traitors manuscript writing:
+Notes from December 9, 2021:
+Q: How are plant phenological responses to the environment associated with common traits
+
+If strong associations:
+-phenology difficult to measure, traits easier to measure - can infer climate responses from easier to measure traits, save on effort and time
+- if associated with all traits within a "syndrome", suggests phenological responses the outcome/driven by the trade-off between competition and resource acquisition - move away from early vs late and focus on resource vs acquisition
+
+If weakly/not associated:
+- syndromes that are relevant to phenology should be revised/simplified
+-trade-offs driving phenology are not easily explained by the compeition/resource acquisition framework
+- phenology may be driven by phylogeny instead
+- plasticity - if looking at mean trait values; betatraitF * mu_trait_sp
+
+- Can we find citations for our species that they are resource vs competition sp.
+
+- could this be explained by ranges? phylogeny?
+- stochasticity 
+
+Abstract
+...and our results align with common syndromes. Future directions...more traits
+
+Evidence:
+* Data of plant traits (incl. our estimates of them) - sla, lnc, seed mass, height
+* Data on phenology
+* Data on cues/phenological responses
+* Model associating traits with cues/phenology
+* The model fits the data well (supplementary Fig
+* Check estimates against syndromes
+
+Figures:
+Fig 1. Posterior predictive trait plots - one for each trait, 4 panel plot
+Fig 2  Like fig 3a bb : lines are max, mid, min, y axis day of bb x = temperature - run different selection of temperatures to get the slopes, based on the range in the real data; simulating with the posterior values; 12 panels 3 cues x 4 traits
+Fig 3. 3D: chill temp, trait value, y= day to bb
+Fig 4. betaforce boxplot - different boxes different colours/traits, x= early vs late
+Fig 5. Plotting the beta that gets multiplied by the trait, for plotting syndromes, we want all traits on one figure
+-similar to 4, except cue on the x, and boxplots for each of the betas that reflect the effect of trait on cue
+Fig 6. y= external forcing value (not estimate), trait, with bb as the colour gradient - like a ripple that substitutes a 3D plot
+Supp. Fig 1.  Posterior pred plot (overall, y versus y_rep in bayesplot
+Supp. Fig 2. Day of bb vs cue estimates from the our model; like bb ms fig 2; y = betaCueSp mu plot to compare to OSPREE model
+
+
 ## Traits Journal Club: Thursdays at 1 or Wednesdays at 12 pm, alternating
 
 Week 1: Thursday April 1 
