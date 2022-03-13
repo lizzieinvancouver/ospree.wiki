@@ -1,5 +1,21 @@
 # Welcome to the ospree wiki!
 
+## 17 March 2022: St. Patrick's Day round-up!
+
+## Limiting cues 
+* A manuscript from a long, long time ago, I can still remember how ... 
+* Deadline for re-submission: 22 April 2022
+
+## Traitors
+
+## Rangers
+* [Oy, updated](https://github.com/lizzieinvancouver/ospree/commit/44da0c93c079e9fe958f648d8e37f6bdc393f400)
+
+## Phylogeny
+*  There’s been progress in the ms. writing (intro and methods mostly), which is moving slowly. I could use help with English refinement (Lizzie is doing a lot in this front) and with filling of missing refs in text.
+* Most of my work on the project over the last week/week and ½ has focused on re-running a new version of the model by Deirdre that includes a Cholesky decomposition and seems to speed the modelling procedure. While new muplots seem fine and closely match those of the previous approach, there are some strong departures for lambdas and sigmas estimations. Posteriors of lambda for forcing remain moderately high and informative, lambdas for chilling and photoperiod now seem to follow some sort of uniform distribution, which are pretty uninformative. I may need some feedback, discussion to better understand this, and to make sure we agree on how we interpret this new finding. Since priors do not seem to change in the code, this flat shapes for lambdas of chilling and photo should not have to do with that, but I wondered if the new code misses any specification of the VCV? I would be happy to meet whoever interested on the topic sometime next week? You can check this issue by comparing the new figures in analyses/phylogeny/figures (the new figures end with _deird). 
+* Lizzie and I agreed that for this ms. to still be novel and interesting it should be submitted soon, which we’ll aim to do at some point in May. For that I’ll aim to circulate some rough version of the ms. by the end of March for comments, edits, etc. 
+
 ## 23 September 2021
 ## Traitors
 * Could we remove study? We ran the trait-only model (no joint model) and the model with study seemed to run a little better so we plan to move forward with study (though the answers are not that different for most species, so we could drop it).
