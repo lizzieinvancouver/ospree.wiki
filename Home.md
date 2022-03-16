@@ -1,9 +1,9 @@
 # Welcome to the ospree wiki!
 
-## 17 March 2022: St. Patrick's Day round-up!
+## 16 March 2022: Almost St. Patrick's Day round-up!
 
 ## Limiting cues 
-* A manuscript from a long, long time ago, I can still remember how ... 
+* A manuscript from a long, long time ago, I can still remember how ... [link to ms folder](https://github.com/lizzieinvancouver/ospree/tree/bbculdesac/docs/limitingcues)
 * Deadline for re-submission: 22 April 2022
 
 ## Traitors
