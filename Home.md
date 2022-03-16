@@ -7,6 +7,7 @@
 * Deadline for re-submission: 22 April 2022
 
 ## Traitors
+* [Traitors Results](https://github.com/lizzieinvancouver/ospree/blob/master/docs/traits/Traitors_Sweave.pdf)
 
 ## Rangers
 * [Oy, updated data results are oy.](https://github.com/lizzieinvancouver/ospree/commit/44da0c93c079e9fe958f648d8e37f6bdc393f400)
