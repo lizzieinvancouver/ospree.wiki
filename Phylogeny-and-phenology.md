@@ -14,6 +14,7 @@ To do:
 * mv lamba=1 to supp
 * revise pg 11 (clarify what the variance is)
 * table of lambda=0
+* try to get delta running; if not evolve two traits with early and late burst and see if you capture them as separate sigmas
 
 Trouble with sigma is that it's just a rate, so it will vary depending on your natural units. But if they're all z-scored traits, then can we say anything? Jonathan still thinks no, they're meaningless. **But they're also the exciting part of the paper.** If you get different sigmas across the same tree with different z-scored traits, then the assumption that Brownian motion must be constant across the tree ... which is the result we have. (And why we wanted to fit the early vs. late-burst models).
 
