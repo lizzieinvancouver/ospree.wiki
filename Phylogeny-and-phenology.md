@@ -10,14 +10,18 @@ To do:
 * comparison of sigmas using posterior distributions
 * ask for help on getting lambda in PGLS explained vs our lambda (J goes on and on interaction) ...
 * Relatedly, expand the intro part on previous work on phenophylo as justification and PWR is a justification for lambdas on slopes (non-stationarity) [Side note: PWR could be used as a way to find out if you need to fit something like our PMM.]
-* change the gymno model for a model angio-gymno in main text
+* change the gymno model for a model angio-gymno in main text -- actually, decide on whether to include gymnos
+* on that note, check what the gymno experiments are like (Lizzie)
 * mv lamba=1 to supp
 * revise pg 11 (clarify what the variance is)
 * table of lambda=0
 * try to get delta running... (Lizzie/JD)
 * Or use the tree we have, evolve two traits with early and late burst and see if you capture them as separate sigmas in test code. (Lizzie/JD)
 
+
 Trouble with sigma is that it's just a rate, so it will vary depending on your natural units. But if they're all z-scored traits, then can we say anything? Jonathan still thinks no, they're meaningless. **But they're also the exciting part of the paper.** If you get different sigmas across the same tree with different z-scored traits, then the assumption that Brownian motion must be constant across the tree ... which is the result we have. (And why we wanted to fit the early vs. late-burst models).
+
+Writing notes from June 2022 meeting -- Nacho has a bunch. 
 
 
 ## Notes from 5 October 2021 meeting
