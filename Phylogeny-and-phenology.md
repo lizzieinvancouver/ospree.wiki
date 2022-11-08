@@ -4,6 +4,8 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 ## Notes from 8 November 2022 meeting
 With Nacho, Lizzie, Jonathan Davies
 
+_Reviewing our June 2022 meeting notes ... _
+
 To do:
 * plot cues vs intercepts (Lizzie)
 * maybe also plot cues vs. cues (Yann asked me ... Lizzie's task)
@@ -23,6 +25,8 @@ Trouble with sigma is that it's just a rate, so it will vary depending on your n
 
 Writing notes from June 2022 meeting -- Nacho has a bunch. 
 
+## June 2022 around IBS
+With Nacho, Lizzie and Jonathan ... lots of the early-late burst sims came out of this discussion, but Nacho has most of the notes. 
 
 ## Notes from 5 October 2021 meeting
 With Nacho, Geoff, Lizzie, Will Pearse, Jonathan Davies
