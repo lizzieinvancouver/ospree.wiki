@@ -18,7 +18,7 @@ To do:
 * revise pg 11 (clarify what the variance is)
 * table of lambda=0
 * try to get delta running... (Lizzie/JD)
-* Or use the tree we have, evolve two traits with early and late burst and see if you capture them as separate sigmas in test code. (Lizzie/JD)
+* Or use the tree we have, evolve two traits with early and late burst and see if you capture them as separate sigmas in test code. (Lizzie/JD) -- Done, see [issue here](https://github.com/lizzieinvancouver/pmm/issues/22)
 
 
 Trouble with sigma is that it's just a rate, so it will vary depending on your natural units. But if they're all z-scored traits, then can we say anything? Jonathan still thinks no, they're meaningless. **But they're also the exciting part of the paper.** If you get different sigmas across the same tree with different z-scored traits, then the assumption that Brownian motion must be constant across the tree ... which is the result we have. (And why we wanted to fit the early vs. late-burst models).
