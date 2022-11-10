@@ -12,7 +12,7 @@ To do:
 * comparison of sigmas using posterior distributions
 * ask for help on getting lambda in PGLS explained vs our lambda (J goes on and on interaction) ...
 * Relatedly, expand the intro part on previous work on phenophylo as justification and PWR is a justification for lambdas on slopes (non-stationarity) [Side note: PWR could be used as a way to find out if you need to fit something like our PMM.]
-* change the gymno model for a model angio-gymno in main text -- actually, decide on whether to include gymnos
+* drop gymnosperms as we do not have enough of them
 * on that note, check what the gymno experiments are like (Lizzie)
 * mv lamba=1 to supp
 * revise pg 11 (clarify what the variance is)
