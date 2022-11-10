@@ -4,7 +4,7 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 ## Notes from 8 November 2022 meeting
 With Nacho, Lizzie, Jonathan Davies
 
-_Reviewing our June 2022 meeting notes ... _
+_Reviewing our June 2022 meeting notes_
 
 To do:
 * plot cues vs intercepts (Lizzie)
