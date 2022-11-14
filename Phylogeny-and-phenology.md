@@ -7,8 +7,8 @@ With Nacho, Lizzie, Jonathan Davies
 _Reviewing our June 2022 meeting notes_
 
 To do:
-* plot cues vs intercepts (Lizzie)
-* maybe also plot cues vs. cues (Yann asked me ... Lizzie's task)
+* plot cues vs intercepts (Lizzie did [see here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/phylogeny/phylo_ospree_corplots.R))
+* maybe also plot cues vs. cues (Yann asked me ... Lizzie did [see here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/phylogeny/phylo_ospree_corplots.R))
 * comparison of sigmas using posterior distributions
 * ask for help on getting lambda in PGLS explained vs our lambda (J goes on and on interaction) ...
 * Relatedly, expand the intro part on previous work on phenophylo as justification and PWR is a justification for lambdas on slopes (non-stationarity) [Side note: PWR could be used as a way to find out if you need to fit something like our PMM.]
