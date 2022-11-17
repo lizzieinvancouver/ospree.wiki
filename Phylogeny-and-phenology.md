@@ -8,6 +8,8 @@ With Nacho, Will, Lizzie, Jonathan Davies
 * Plot posteriors of chill, photo, force lambda vs sigma
 * Check that the simulated output is similar when x is z-scored
 * What sort of lambda do we have here? Perhaps closest to Freckleton ... but it's on a correlation matrix (which no one does, not even) ... not a multiplier of the branch lengths (so not Pagel's lambda), not Ives (as he sets root trait to 0), Gallinat does it on multiple slopes and does not use a correlation matrix. But maybe we don't need to explain it ... Will can write a whole paper on it. 
+* Have Will read the math and see if he agrees ... 
+* 'Latent variable representing an interaction term' does seem a correct interpretation ... but maybe instead we say: 'we are looking at the evolution of response to environment,' and avoid 'interaction.'
 
 ## Notes from 8 November 2022 meeting
 With Nacho, Lizzie, Jonathan Davies
