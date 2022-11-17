@@ -7,6 +7,7 @@ With Nacho, Lizzie, Jonathan Davies
 _Reviewing our June 2022 meeting notes_
 
 To do:
+* work out variance difference per species with lambda estimated vs. lambda=0
 * plot cues vs intercepts (Lizzie did [see here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/phylogeny/phylo_ospree_corplots.R))
 * maybe also plot cues vs. cues (Yann asked me ... Lizzie did [see here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/phylogeny/phylo_ospree_corplots.R))
 * comparison of sigmas using posterior distributions
