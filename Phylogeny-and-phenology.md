@@ -7,7 +7,7 @@ With Nacho, Will, Lizzie, Jonathan Davies
 * We can interpret sigmas as a relative rate of evolution of the slope; it could be due to this model (constant rates) or late/early burst can also explain it 
 * Plot posteriors of chill, photo, force lambda vs sigma
 * Check that the simulated output is similar when x is z-scored
-* What sort of lambda do we have here: closest to Freckleton ... but it's on a correlation matrix (which no one does, not even) ... not a multiplier of the branch lengths (so not Pagel's lambda), not Ives (as he sets root trait to 0), Gallinat does it on multiple slopes and does not use a correlation matrix. 
+* What sort of lambda do we have here? Perhaps closest to Freckleton ... but it's on a correlation matrix (which no one does, not even) ... not a multiplier of the branch lengths (so not Pagel's lambda), not Ives (as he sets root trait to 0), Gallinat does it on multiple slopes and does not use a correlation matrix. But maybe we don't need to explain it ... Will can write a whole paper on it. 
 
 ## Notes from 8 November 2022 meeting
 With Nacho, Lizzie, Jonathan Davies
