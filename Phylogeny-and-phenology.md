@@ -1,6 +1,13 @@
 # They sound similar, but are they?
 See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issues/297).
 
+## Notes from 17 November 2022 meeting
+With Nacho, Will, Lizzie, Jonathan Davies
+
+* We can interpret sigmas as a relative rate of evolution of the slope; it could be due to this model (constant rates) or late/early burst can also explain it 
+* Plot posteriors of chill, photo, force lambda vs sigma
+* Check that the simulated output is similar when x is z-scored
+
 ## Notes from 8 November 2022 meeting
 With Nacho, Lizzie, Jonathan Davies
 
