@@ -7,7 +7,9 @@ With Nacho, Lizzie, Jonathan
 **Baby, werewolf, silver bullet**
 
 **Baby**: Ecological forecasting
+
 **Werewolf**: Species diversity/variability
+
 **Silver bullet**: PMM
 
 We discussed how the intro isn't quite sharp enough and realized we have a few too many werewolves. We have: species diversity/variability, multiple environmental cues and latent variability. That's a werewolf pack, as Nacho said. 
