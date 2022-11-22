@@ -4,10 +4,8 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 ## Notes from 21 November 2022 
 With Nacho, Lizzie, Jonathan 
 
-**Baby, werewolf, silver bullet**
-
-**Baby**: Ecological forecasting
-
+**Baby, werewolf, silver bullet**\\
+**Baby**: Ecological forecasting\\
 **Werewolf**: Species diversity/variability
 
 **Silver bullet**: PMM
