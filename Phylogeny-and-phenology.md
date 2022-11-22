@@ -4,10 +4,10 @@ See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issue
 ## Notes from 21 November 2022 
 With Nacho, Lizzie, Jonathan 
 
-**Baby, werewolf, silver bullet**  <br> 
-**Baby**: Ecological forecasting  <br> 
-**Werewolf**: Species diversity/variability
+**Baby, werewolf, silver bullet**  
 
+**Baby**: Ecological forecasting  <br> 
+**Werewolf**: Species diversity/variability  <br> 
 **Silver bullet**: PMM
 
 We discussed how the intro isn't quite sharp enough and realized we have a few too many werewolves. We have: species diversity/variability, multiple environmental cues and latent variability. That's a werewolf pack, as Nacho said. 
