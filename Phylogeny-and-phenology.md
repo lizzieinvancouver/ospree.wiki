@@ -1,6 +1,27 @@
 # They sound similar, but are they?
 See also this issue ... [here](https://github.com/lizzieinvancouver/ospree/issues/297).
 
+## Notes from 21 November 2022 
+With Nacho, Lizzie, Jonathan 
+
+**Baby, werewolf, silver bullet**
+
+**Baby**: Ecological forecasting
+**Werewolf**: Species diversity/variability
+**Silver bullet**: PMM
+
+We discussed how the intro isn't quite sharp enough and realized we have a few too many werewolves. We have: species diversity/variability, multiple environmental cues and latent variability. That's a werewolf pack, as Nacho said. 
+
+So we need to hone the intro to focus on:
+* the baby (good ecological forecasting with climate change) and prioritize one werewolf (species variability)
+
+That means things to add/focus are:
+* Regular Bayesian mixed effects models do not give good species-level estimates -- they are too influenced still by sampling bias (and variance) 
+* Alongside this, the original OSPREE paper (OG is Ettinger et al. 2020) is really focused the wrong question (which cue is biggest?) when it should be how do cues vary across species (so, instead of hiding it, we should highlight how much better this model is) 
+* Bring in ED or other forecasting models that show the importance of species/functional group diversity
+* Discussion: JD is already adding that the difference between cues is less than within one cue across species
+
+
 ## Notes from 17 November 2022 meeting
 With Nacho, Will, Lizzie, Jonathan Davies
 
